@@ -1496,8 +1496,8 @@
           "after_frames": [
             {
               "tiles": [
-                [ { "palette": 75, "tile": 16, "flip": 0 }, { "palette": 75, "tile": 17, "flip": 0 }, { "palette": 75, "tile": 17, "flip": 0 }, { "palette": 75, "tile": 16, "flip": 1 } ],
-                [ { "palette": 75, "tile": 18, "flip": 0 }, { "palette": 75, "tile": 19, "flip": 0 }, { "palette": 75, "tile": 19, "flip": 1 }, { "palette": 75, "tile": 18, "flip": 1 } ]
+                [ { "palette": 76, "tile": 128, "flip": 0 }, { "palette": 76, "tile": 129, "flip": 0 }, { "palette": 76, "tile": 129, "flip": 1 }, { "palette": 76, "tile": 128, "flip": 1 } ],
+                [ { "palette": 76, "tile": 130, "flip": 0 }, { "palette": 76, "tile": 131, "flip": 0 }, { "palette": 76, "tile": 131, "flip": 1 }, { "palette": 76, "tile": 130, "flip": 1 } ]
               ]
             }
           ]
@@ -1819,22 +1819,6 @@
               ]
             }
           ]
-        },
-        {
-          "before": {
-            "tiles": [
-              [ { "palette": 5, "tile": 336, "flip": 1 }, { "palette": 34, "tile": 273, "flip": 0 }, { "palette": 34, "tile": 273, "flip": 1 }, { "palette": 5, "tile": 336, "flip": 0 } ],
-              [ { "palette": 5, "tile": 337, "flip": 1 }, { "palette": 34, "tile": 275, "flip": 0 }, { "palette": 34, "tile": 276, "flip": 0 }, { "palette": 5, "tile": 337, "flip": 0 } ]
-            ]
-          },
-          "after_frames": [
-            {
-              "tiles": [
-                [ { "palette": 5, "tile": 336, "flip": 1 }, { "palette": 34, "tile": 280, "flip": 0 }, { "palette": 34, "tile": 280, "flip": 0 }, { "palette": 5, "tile": 336, "flip": 0 } ],
-                [ { "palette": 5, "tile": 337, "flip": 1 }, { "palette": 34, "tile": 281, "flip": 0 }, { "palette": 34, "tile": 281, "flip": 0 }, { "palette": 5, "tile": 337, "flip": 0 } ]
-              ]
-            }
-          ]
         }
       ]
     },
@@ -1959,9 +1943,9 @@
             {
               "tiles": [
                 [ { "palette": 140, "tile": 28, "flip": 1 }, { "palette": 140, "tile": 28, "flip": 1 }, { "palette": 140, "tile": 28, "flip": 1 }, { "palette": 140, "tile": 28, "flip": 1 } ],
-                [ { "palette": 140, "tile": 117, "flip": 0 }, { "palette": 140, "tile": 113, "flip": 0 }, { "palette": 140, "tile": 113, "flip": 0 }, { "palette": 140, "tile": 117, "flip": 1 } ],
-                [ { "palette": 140, "tile": 118, "flip": 0 }, { "palette": 140, "tile": 113, "flip": 0 }, { "palette": 140, "tile": 113, "flip": 0 }, { "palette": 140, "tile": 118, "flip": 1 } ],
-                [ { "palette": 140, "tile": 119, "flip": 0 }, { "palette": 140, "tile": 116, "flip": 0 }, { "palette": 140, "tile": 116, "flip": 1 }, { "palette": 140, "tile": 119, "flip": 1 } ]
+                [ { "palette": 140, "tile": 112, "flip": 0 }, { "palette": 140, "tile": 113, "flip": 0 }, { "palette": 140, "tile": 113, "flip": 0 }, { "palette": 140, "tile": 112, "flip": 1 } ],
+                [ { "palette": 140, "tile": 114, "flip": 0 }, { "palette": 140, "tile": 113, "flip": 0 }, { "palette": 140, "tile": 113, "flip": 0 }, { "palette": 140, "tile": 114, "flip": 1 } ],
+                [ { "palette": 140, "tile": 115, "flip": 0 }, { "palette": 140, "tile": 116, "flip": 0 }, { "palette": 140, "tile": 116, "flip": 1 }, { "palette": 140, "tile": 115, "flip": 1 } ]
               ]
             }
           ]
