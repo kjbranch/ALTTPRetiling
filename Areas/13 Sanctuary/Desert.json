@@ -1529,7 +1529,7 @@
     },
     {
       "name": "West 3 to 0",
-      "condition": "!w:s1 & !w:w",
+      "condition": "!w:s1 & !w:w & !w:lake",
       "background": "bg2",
       "screens": [
         {

@@ -3100,7 +3100,7 @@
     },
     {
       "name": "North 0 and East 4 to 0",
-      "condition": "true",
+      "condition": "n:c & !e:s2",
       "background": "bg2",
       "screens": [ ],
       "map": {
