@@ -2295,7 +2295,7 @@
     },
     {
       "name": "Ladder",
-      "condition": "",
+      "condition": "false",
       "background": "bg2",
       "screens": [
         {

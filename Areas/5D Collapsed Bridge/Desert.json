@@ -874,10 +874,10 @@
           "palettes": [
             [ null, null, null, null, null, null, null, null, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, null, null, null, null ],
             [ null, null, null, null, null, null, null, null, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, null, null, null, null ],
-            [ null, null, null, null, null, null, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, null, null, null, null ],
-            [ null, null, null, null, null, null, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, null, null, null, null ],
-            [ null, null, null, null, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, null, null ],
-            [ null, null, null, null, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, null, null ],
+            [ null, null, null, null, null, null, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, null, null ],
+            [ null, null, null, null, null, null, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, null, null ],
+            [ null, null, null, null, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8 ],
+            [ null, null, null, null, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8 ],
             [ null, null, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8 ],
             [ null, null, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8 ],
             [ 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8 ],
@@ -888,10 +888,10 @@
           "tiles": [
             [ null, null, null, null, null, null, null, null, 213, 213, 225, 60, 64, 53, 53, 53, 53, 53, 53, 53, null, null, null, null ],
             [ null, null, null, null, null, null, null, null, 213, 233, 226, 61, 64, 53, 53, 53, 53, 53, 53, 53, null, null, null, null ],
-            [ null, null, null, null, null, null, 213, 213, 233, 234, 108, 111, 112, 53, 53, 53, 54, 53, 53, 53, null, null, null, null ],
-            [ null, null, null, null, null, null, 213, 233, 235, 107, 111, 112, 53, 53, 53, 53, 53, 53, 53, 53, null, null, null, null ],
-            [ null, null, null, null, 213, 213, 233, 234, 108, 111, 112, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, null, null ],
-            [ null, null, null, null, 213, 233, 235, 107, 111, 112, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, null, null ],
+            [ null, null, null, null, null, null, 213, 213, 233, 234, 108, 111, 112, 53, 53, 53, 54, 53, 53, 53, 53, 53, null, null ],
+            [ null, null, null, null, null, null, 213, 233, 235, 107, 111, 112, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, null, null ],
+            [ null, null, null, null, 213, 213, 233, 234, 108, 111, 112, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53 ],
+            [ null, null, null, null, 213, 233, 235, 107, 111, 112, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53 ],
             [ null, null, 213, 213, 233, 234, 108, 111, 112, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53 ],
             [ null, null, 213, 233, 235, 107, 111, 112, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53 ],
             [ 236, 236, 236, 234, 108, 111, 112, 53, 53, 53, 55, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53 ],
@@ -902,10 +902,10 @@
           "flips": [
             [ null, null, null, null, null, null, null, null, 3, 3, 0, 0, 0, 0, 3, 0, 3, 0, 3, 0, null, null, null, null ],
             [ null, null, null, null, null, null, null, null, 3, 0, 0, 0, 2, 0, 2, 3, 2, 3, 2, 3, null, null, null, null ],
-            [ null, null, null, null, null, null, 3, 3, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 3, 0, null, null, null, null ],
-            [ null, null, null, null, null, null, 3, 0, 0, 0, 0, 0, 0, 0, 2, 3, 0, 0, 2, 3, null, null, null, null ],
-            [ null, null, null, null, 3, 3, 0, 0, 0, 0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, null, null ],
-            [ null, null, null, null, 3, 0, 0, 0, 0, 0, 0, 0, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, null, null ],
+            [ null, null, null, null, null, null, 3, 3, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 3, 0, 3, 0, null, null ],
+            [ null, null, null, null, null, null, 3, 0, 0, 0, 0, 0, 0, 0, 2, 3, 0, 0, 2, 3, 2, 3, null, null ],
+            [ null, null, null, null, 3, 3, 0, 0, 0, 0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0 ],
+            [ null, null, null, null, 3, 0, 0, 0, 0, 0, 0, 0, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3 ],
             [ null, null, 3, 3, 0, 0, 0, 0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0 ],
             [ null, null, 3, 0, 0, 0, 0, 0, 0, 0, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3, 2, 3 ],
             [ 1, 0, 1, 0, 0, 0, 0, 0, 3, 0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 0 ],
@@ -921,6 +921,7 @@
         "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, 0, 0, 0 ] ]
       }
     },
+    { "name": "East 4 and South 3", "condition": "e:s2 & s:s1", "background": "bg2", "screens": [ ] },
     {
       "name": "West 3",
       "condition": "w:s1",
