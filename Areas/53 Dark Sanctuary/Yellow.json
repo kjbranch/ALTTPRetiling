@@ -1820,7 +1820,7 @@
     },
     {
       "name": "North 3 and West 3 to 0",
-      "condition": "n:s1 & !w:s1",
+      "condition": "n:s1 & !w:s1 & !w:w & !w:lake",
       "background": "bg2",
       "screens": [
         {

@@ -884,7 +884,7 @@
     },
     {
       "name": "Blocked Water",
-      "condition": "e:s1",
+      "condition": "e:s1 & !e:horizontal-land-water",
       "background": "bg2",
       "screens": [
         {
