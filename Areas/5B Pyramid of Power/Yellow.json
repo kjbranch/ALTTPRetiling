@@ -3797,7 +3797,7 @@
     },
     {
       "name": "Mirror Point",
-      "condition": "",
+      "condition": "w1:light-and-mirror",
       "background": "bg2",
       "screens": [
         {
@@ -4687,7 +4687,7 @@
     },
     {
       "name": "West 2 3 and Mirror Point",
-      "condition": "",
+      "condition": "w2:s1 & w1:light-and-mirror",
       "background": "bg2",
       "screens": [
         {
