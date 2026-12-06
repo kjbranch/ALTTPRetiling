@@ -946,7 +946,7 @@
     },
     {
       "name": "East Vanilla",
-      "condition": "e:horizonal-water-land_2",
+      "condition": "e:horizonal-water-land_v2",
       "background": "bg2",
       "screens": [
         {
@@ -1170,7 +1170,7 @@
     },
     {
       "name": "East Vanilla and South 4",
-      "condition": "e:horizonal-water-land_2 & s:s2",
+      "condition": "e:horizonal-water-land_v2 & s:s2",
       "background": "bg2",
       "screens": [
         {
