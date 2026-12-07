@@ -13,7 +13,10 @@
     "horizontal-land-water",
     "split-house",
     "lake",
-    "light-and-mirror"
+    "light-and-mirror",
+    "horizonal-water-land_v2",
+    "horizonal-water-land_v3",
+    "vertical-water-land_v2"
   ],
   "edge_variant_aliases": {
     "c": ["closed"],
