@@ -1448,7 +1448,7 @@
     },
     {
       "name": "West Vanilla",
-      "condition": "w:horizonal-water-land_3",
+      "condition": "w:horizonal-water-land_v3",
       "background": "bg2",
       "screens": [
         {
