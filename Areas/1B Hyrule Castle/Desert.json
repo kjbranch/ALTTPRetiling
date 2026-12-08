@@ -2064,8 +2064,8 @@
             [ 217, 218, 217, 218, 217, 218, 217, 218, 217, 218, 235, 107, 111, 112, 53, 53 ],
             [ null, null, 215, 216, 215, 216, 215, 216, 215, 216, 225, 60, 64, 53, 53, 53 ],
             [ null, null, 217, 218, 217, 231, 242, 242, 242, 242, 226, 61, 64, 53, 53, 53 ],
-            [ null, null, null, null, 231, 232, 121, 121, 121, 121, 291, 60, 64, 53, 53, 53 ],
-            [ null, null, null, null, 232, 120, 54, 53, 53, 53, 226, 61, 64, 53, 53, 53 ],
+            [ null, null, null, null, 231, 232, 121, 121, 121, 121, 62, 60, 64, 53, 53, 53 ],
+            [ null, null, null, null, 232, 120, 54, 53, 53, 53, 63, 61, 64, 53, 53, 53 ],
             [ null, null, null, null, 120, 54, 53, 55, 53, 53, 291, 60, 64, 53, 53, 53 ],
             [ null, null, null, null, 84, 84, 83, 53, 53, 53, 226, 61, 64, 53, 53, 53 ],
             [ null, null, null, null, 70, 71, 119, 83, 53, 55, 291, 80, 82, 83, 53, 53 ],
@@ -2889,7 +2889,7 @@
     },
     {
       "name": "West 2 3",
-      "condition": "w2:s1",
+      "condition": "w2:s1 | w2:horizontal-land-water",
       "background": "bg2",
       "screens": [
         {
@@ -3114,7 +3114,7 @@
     },
     {
       "name": "West 1 0 and West 2 3",
-      "condition": "w1:c & w2:s1",
+      "condition": "w1:c & (w2:s1 | w2:horizontal-land-water)",
       "background": "bg2",
       "screens": [
         {
@@ -3389,6 +3389,281 @@
           [ 0, 0, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ 0, null, null, null, null, null, null, null ]
+        ]
+      }
+    },
+    {
+      "name": "West 2 Land Water",
+      "condition": "w2:horizontal-land-water",
+      "background": "bg2",
+      "screens": [
+        {
+          "position": [ 0, 106 ],
+          "size": [ 12, 18 ],
+          "palettes": [
+            [ null, null, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ],
+            [ null, null, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3, 3, 3, null, null, null, null ],
+            [ 3, 3, 3, 3, 3, 3, 3, 3, null, null, null, null ],
+            [ 3, 3, 3, 3, 3, 3, 3, 5, null, null, null, null ],
+            [ 3, 3, 3, 3, 3, 3, 5, 5, null, null, null, null ],
+            [ 3, 3, 3, 3, 3, 5, null, null, null, null, null, null ],
+            [ 3, 3, 3, 3, 3, 3, null, null, null, null, null, null ],
+            [ 3, 3, 3, 3, 3, 3, 3, 3, null, null, null, null ],
+            [ 3, 3, 3, 3, 3, 3, 3, 3, null, null, null, null ],
+            [ 3, 3, null, null, 3, 3, 3, 3, 3, 3, null, null ],
+            [ 3, 3, null, null, 3, 3, 3, 3, 3, 3, null, null ],
+            [ 3, 3, null, null, null, null, null, null, null, null, null, null ],
+            [ 3, 3, null, null, null, null, null, null, null, null, null, null ]
+          ],
+          "tiles": [
+            [ null, null, 373, 373, 373, 373, 373, 373, 373, 373, 373, 373 ],
+            [ null, null, 14, 373, 373, 373, 4, 12, 12, 12, 12, 12 ],
+            [ 373, 373, 373, 373, 373, 4, 16, 11, 11, 11, 11, 11 ],
+            [ 373, 373, 373, 373, 4, 16, 15, 144, 144, 144, 144, 144 ],
+            [ 373, 373, 373, 4, 16, 15, 108, 111, 141, 141, 141, 141 ],
+            [ 373, 373, 4, 16, 15, 107, 111, 113, 114, 114, 114, 114 ],
+            [ 373, 4, 16, 15, 108, 111, 113, 224, null, null, null, null ],
+            [ 12, 16, 15, 107, 111, 113, 224, 215, null, null, null, null ],
+            [ 11, 15, 108, 111, 113, 224, 215, 216, null, null, null, null ],
+            [ 144, 108, 111, 113, 224, 215, 217, 218, null, null, null, null ],
+            [ 141, 141, 83, 222, 215, 216, null, null, null, null, null, null ],
+            [ 320, 320, 293, 223, 236, 236, null, null, null, null, null, null ],
+            [ 461, 460, 461, 460, 457, 456, 234, 233, null, null, null, null ],
+            [ 141, 141, 141, 141, 141, 111, 107, 235, null, null, null, null ],
+            [ 53, 53, null, null, 53, 145, 111, 108, 234, 233, null, null ],
+            [ 53, 53, null, null, 53, 53, 145, 111, 108, 235, null, null ],
+            [ 54, 53, null, null, null, null, null, null, null, null, null, null ],
+            [ 53, 53, null, null, null, null, null, null, null, null, null, null ]
+          ],
+          "flips": [
+            [ null, null, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ],
+            [ null, null, 0, 3, 3, 3, 2, 2, 3, 2, 3, 2 ],
+            [ 3, 3, 3, 3, 3, 2, 1, 2, 3, 2, 3, 2 ],
+            [ 3, 3, 3, 3, 2, 1, 1, 0, 1, 0, 1, 0 ],
+            [ 3, 3, 3, 2, 1, 1, 0, 0, 0, 1, 0, 1 ],
+            [ 3, 3, 2, 1, 1, 0, 0, 0, 0, 1, 0, 1 ],
+            [ 2, 2, 1, 1, 0, 0, 0, 0, null, null, null, null ],
+            [ 3, 1, 1, 0, 0, 0, 0, 1, null, null, null, null ],
+            [ 3, 1, 0, 0, 0, 0, 1, 0, null, null, null, null ],
+            [ 1, 0, 0, 0, 0, 1, 0, 0, null, null, null, null ],
+            [ 0, 1, 2, 0, 1, 0, null, null, null, null, null, null ],
+            [ 1, 0, 1, 0, 0, 1, null, null, null, null, null, null ],
+            [ 0, 0, 0, 0, 0, 0, 1, 1, null, null, null, null ],
+            [ 1, 0, 1, 0, 1, 1, 1, 1, null, null, null, null ],
+            [ 3, 0, null, null, 0, 0, 1, 1, 1, 1, null, null ],
+            [ 2, 3, null, null, 0, 0, 0, 1, 1, 1, null, null ],
+            [ 0, 0, null, null, null, null, null, null, null, null, null, null ],
+            [ 0, 0, null, null, null, null, null, null, null, null, null, null ]
+          ]
+        },
+        {
+          "position": [ 53, 101 ],
+          "size": [ 3, 7 ],
+          "palettes": [ [ 3, 3, null ], [ 3, 3, 3 ], [ null, null, 3 ], [ 3, 3, null ], [ 3, 3, null ], [ null, 3, 3 ], [ null, 3, 3 ] ],
+          "tiles": [ [ 356, 356, null ], [ 24, 24, 358 ], [ null, null, 24 ], [ 358, 358, null ], [ 24, 24, null ], [ null, 358, 358 ], [ null, 357, 357 ] ],
+          "flips": [ [ 0, 1, null ], [ 1, 0, 1 ], [ null, null, 1 ], [ 1, 0, null ], [ 1, 0, null ], [ null, 1, 0 ], [ null, 0, 1 ] ]
+        }
+      ],
+      "map": {
+        "palettes": [
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ 113, null, null, null, null, null, null, null ],
+          [ 113, null, null, null, null, null, null, null ]
+        ],
+        "tiles": [
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ 159, null, null, null, null, null, null, null ],
+          [ 8, null, null, null, null, null, null, null ]
+        ],
+        "flips": [
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ 0, null, null, null, null, null, null, null ],
+          [ 0, null, null, null, null, null, null, null ]
+        ]
+      }
+    },
+    {
+      "name": "East 2 Land Water",
+      "condition": "e2:horizontal-land-water",
+      "background": "bg2",
+      "screens": [
+        { "position": [ 126, 94 ], "size": [ 2, 2 ], "palettes": [ [ 3, 3 ], [ 3, 3 ] ], "tiles": [ [ 53, 53 ], [ 84, 84 ] ], "flips": [ [ 0, 0 ], [ 0, 1 ] ] },
+        {
+          "position": [ 72, 101 ],
+          "size": [ 5, 7 ],
+          "palettes": [
+            [ 3, null, null, 3, 3 ],
+            [ 3, null, null, 3, 3 ],
+            [ 3, 3, 3, null, null ],
+            [ null, 3, 3, null, null ],
+            [ 3, 3, null, null, null ],
+            [ 3, 3, null, 3, 3 ],
+            [ null, null, null, 3, 3 ]
+          ],
+          "tiles": [
+            [ 356, null, null, 356, 356 ],
+            [ 24, null, null, 24, 24 ],
+            [ 373, 358, 358, null, null ],
+            [ null, 24, 24, null, null ],
+            [ 358, 358, null, null, null ],
+            [ 24, 24, null, 358, 358 ],
+            [ null, null, null, 357, 357 ]
+          ],
+          "flips": [
+            [ 1, null, null, 0, 1 ],
+            [ 0, null, null, 1, 0 ],
+            [ 3, 1, 0, null, null ],
+            [ null, 1, 0, null, null ],
+            [ 1, 0, null, null, null ],
+            [ 1, 0, null, 1, 0 ],
+            [ null, null, null, 0, 1 ]
+          ]
+        },
+        {
+          "position": [ 122, 96 ],
+          "size": [ 6, 28 ],
+          "palettes": [
+            [ 3, 3, null, null, 3, 3 ],
+            [ 3, 3, null, null, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ null, null, 3, 3, 3, 3 ],
+            [ null, null, 3, 3, 3, 3 ],
+            [ null, null, null, null, 3, 3 ],
+            [ null, null, null, null, 3, 3 ],
+            [ null, null, null, null, null, null ],
+            [ null, null, null, null, null, null ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ]
+          ],
+          "tiles": [
+            [ 458, 65, null, null, 70, 71 ],
+            [ 84, 459, null, null, 72, 73 ],
+            [ 70, 71, 76, 65, 74, 75 ],
+            [ 72, 73, 77, 78, 87, 88 ],
+            [ 74, 75, 66, 67, 70, 71 ],
+            [ 138, 138, 68, 69, 72, 73 ],
+            [ 11, 11, 6, 65, 74, 75 ],
+            [ 12, 12, 5, 6, 138, 138 ],
+            [ 373, 373, 4, 5, 11, 11 ],
+            [ 373, 373, 373, 4, 12, 12 ],
+            [ null, null, 373, 373, 373, 373 ],
+            [ null, null, 373, 373, 373, 373 ],
+            [ null, null, null, null, 373, 373 ],
+            [ null, null, null, null, 373, 373 ],
+            [ null, null, null, null, null, null ],
+            [ null, null, null, null, null, null ],
+            [ 373, 373, 373, 373, 373, 373 ],
+            [ 373, 373, 373, 373, 4, 12 ],
+            [ 373, 373, 373, 4, 16, 11 ],
+            [ 373, 373, 4, 16, 15, 144 ],
+            [ 4, 373, 17, 25, 136, 60 ],
+            [ 16, 12, 371, 25, 136, 61 ],
+            [ 15, 11, 11, 15, 108, 111 ],
+            [ 108, 144, 144, 108, 111, 112 ],
+            [ 141, 141, 141, 141, 112, 53 ],
+            [ 320, 320, 320, 320, 320, 320 ],
+            [ 461, 460, 461, 460, 461, 460 ],
+            [ 141, 141, 141, 141, 141, 141 ]
+          ],
+          "flips": [
+            [ 0, 0, null, null, 0, 0 ],
+            [ 0, 0, null, null, 0, 0 ],
+            [ 0, 0, 0, 0, 0, 0 ],
+            [ 0, 0, 0, 0, 0, 0 ],
+            [ 0, 0, 0, 0, 0, 0 ],
+            [ 0, 1, 0, 0, 0, 0 ],
+            [ 0, 1, 0, 0, 0, 0 ],
+            [ 0, 1, 0, 0, 0, 1 ],
+            [ 3, 3, 0, 0, 0, 1 ],
+            [ 3, 3, 3, 0, 0, 1 ],
+            [ null, null, 3, 3, 3, 3 ],
+            [ null, null, 3, 3, 3, 3 ],
+            [ null, null, null, null, 3, 3 ],
+            [ null, null, null, null, 3, 3 ],
+            [ null, null, null, null, null, null ],
+            [ null, null, null, null, null, null ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 2, 2 ],
+            [ 3, 3, 3, 2, 1, 2 ],
+            [ 3, 3, 2, 1, 1, 0 ],
+            [ 3, 3, 3, 1, 3, 0 ],
+            [ 0, 2, 0, 3, 1, 0 ],
+            [ 0, 2, 3, 1, 0, 0 ],
+            [ 1, 0, 1, 0, 0, 0 ],
+            [ 0, 1, 0, 1, 0, 0 ],
+            [ 1, 0, 1, 0, 1, 0 ],
+            [ 0, 0, 0, 0, 0, 0 ],
+            [ 1, 0, 1, 0, 1, 0 ]
+          ]
+        }
+      ],
+      "map": {
+        "palettes": [
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, 113 ],
+          [ null, null, null, null, null, null, null, 113 ]
+        ],
+        "tiles": [
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, 137 ],
+          [ null, null, null, null, null, null, null, 7 ]
+        ],
+        "flips": [
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, 0 ],
+          [ null, null, null, null, null, null, null, 0 ]
         ]
       }
     }
