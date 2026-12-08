@@ -12,7 +12,7 @@
   "layers": [
     {
       "name": "Main",
-      "condition": "e:horizonal-water-land_v3",
+      "condition": "true",
       "background": "bg2",
       "screens": [
         {
