@@ -12,7 +12,7 @@
   "layers": [
     {
       "name": "Main",
-      "condition": "s:vertical-water-land_v2",
+      "condition": "s:vertical-water-land-v2",
       "background": "bg2",
       "screens": [
         {
