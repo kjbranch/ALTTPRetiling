@@ -4678,7 +4678,7 @@
     },
     {
       "name": "North 2 Vanilla",
-      "condition": "n2:vertical-water-land_v2",
+      "condition": "n2:vertical-water-land-v2",
       "background": "bg2",
       "screens": [
         {
@@ -4987,7 +4987,7 @@
     },
     {
       "name": "North 2 Vanilla and North 1 0",
-      "condition": "n1:c & n2:vertical-water-land_v2",
+      "condition": "n1:c & n2:vertical-water-land-v2",
       "background": "bg2",
       "screens": [
         {
@@ -5008,7 +5008,7 @@
     },
     {
       "name": "North 2 Vanilla and East 1 3",
-      "condition": "e1:s1 & n2:vertical-water-land_v2",
+      "condition": "e1:s1 & n2:vertical-water-land-v2",
       "background": "bg2",
       "screens": [
         {
@@ -5153,7 +5153,7 @@
     },
     {
       "name": "East 2 Vanilla",
-      "condition": "e2:horizonal-water-land_v3",
+      "condition": "e2:horizontal-water-land-v3",
       "background": "bg2",
       "screens": [
         {
@@ -5438,7 +5438,7 @@
     },
     {
       "name": "East 2 Vanilla and South 2 4",
-      "condition": "s2:s2 & e2:horizonal-water-land_v3",
+      "condition": "s2:s2 & e2:horizontal-water-land-v3",
       "background": "bg2",
       "screens": [
         {

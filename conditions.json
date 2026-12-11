@@ -9,14 +9,14 @@
     "light-only",
     "land-water-land",
     "vertical-water-land",
-    "horizonal-water-land",
+    "horizontal-water-land",
     "horizontal-land-water",
     "split-house",
     "lake",
     "light-and-mirror",
-    "horizonal-water-land_v2",
-    "horizonal-water-land_v3",
-    "vertical-water-land_v2"
+    "horizontal-water-land-v2",
+    "horizontal-water-land-v3",
+    "vertical-water-land-v2"
   ],
   "edge_variant_aliases": {
     "c": ["closed"],
