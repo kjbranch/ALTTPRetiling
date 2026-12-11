@@ -1674,8 +1674,8 @@
       }
     },
     {
-      "name": "East 0 and South 4",
-      "condition": "e:c & s:s2 & !s:s1",
+      "name": "East 0 and South 1 or South 4",
+      "condition": "e:c & ((s:s2 & !s:s1) | s:w)",
       "background": "bg2",
       "screens": [
         {
@@ -1694,8 +1694,8 @@
             [ null, null, 3, 3, 3, 3 ],
             [ 3, 3, 3, 3, 3, 3 ],
             [ 3, 3, 3, 3, 3, 3 ],
-            [ null, null, null, null, 3, 3 ],
-            [ null, null, null, null, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
             [ null, null, null, null, 3, 3 ],
             [ null, null, null, null, 3, 3 ],
             [ null, null, null, null, 3, 3 ],
@@ -1714,8 +1714,8 @@
             [ null, null, 226, 61, 64, 53 ],
             [ 213, 213, 225, 60, 64, 53 ],
             [ 213, 233, 226, 61, 64, 53 ],
-            [ null, null, null, null, 112, 53 ],
-            [ null, null, null, null, 53, 53 ],
+            [ 233, 234, 108, 111, 112, 53 ],
+            [ 235, 107, 111, 112, 53, 53 ],
             [ null, null, null, null, 53, 53 ],
             [ null, null, null, null, 53, 53 ],
             [ null, null, null, null, 53, 53 ],
@@ -1734,8 +1734,8 @@
             [ null, null, 0, 0, 2, 0 ],
             [ 0, 0, 0, 0, 0, 0 ],
             [ 0, 0, 0, 0, 2, 0 ],
-            [ null, null, null, null, 0, 0 ],
-            [ null, null, null, null, 0, 0 ],
+            [ 0, 0, 0, 0, 0, 0 ],
+            [ 0, 0, 0, 0, 0, 0 ],
             [ null, null, null, null, 3, 0 ],
             [ null, null, null, null, 2, 3 ],
             [ null, null, null, null, 3, 0 ],
