@@ -6278,7 +6278,7 @@
     {
       "id": 368,
       "priority": false,
-      "collision": 16,
+      "collision": 17,
       "h_flippable": true,
       "v_flippable": false,
       "pixels": [
