@@ -5025,7 +5025,7 @@
     },
     {
       "name": "West 2 and East 2 Land Water",
-      "condition": "w2:horizontal-land-water & w2:horizontal-land-water",
+      "condition": "w2:horizontal-land-water & e2:horizontal-land-water",
       "background": "bg2",
       "screens": [
         {
