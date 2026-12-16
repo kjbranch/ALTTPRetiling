@@ -1743,7 +1743,13 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ],
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
-      }
+      },
+      "entrances": [
+        { "destination": 44, "kind": "door", "tiles": [ [ 46, 37 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 60, "kind": "door", "tiles": [ [ 47, 1 ] ] },
+        { "destination": 122, "kind": "pit", "tiles": [ [ 48, 25 ] ] },
+        { "destination": 384, "kind": "special", "tiles": [ [ 10, 10 ] ], "direction": "up" }
+      ]
     },
     {
       "name": "Normalized",

@@ -1743,7 +1743,14 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ],
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
-      }
+      },
+      "entrances": [
+        { "destination": 52, "kind": "door", "tiles": [ [ 31, 27 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 71, "kind": "door", "tiles": [ [ 12, 22 ] ], "door": "wooden" },
+        { "destination": 72, "kind": "door", "tiles": [ [ 27, 52 ] ], "door": "wooden" },
+        { "destination": 84, "kind": "door", "tiles": [ [ 52, 26 ] ], "door": "wooden" },
+        { "destination": 96, "kind": "door", "tiles": [ [ 51, 39 ] ] }
+      ]
     },
     {
       "name": "Thieves' Town",

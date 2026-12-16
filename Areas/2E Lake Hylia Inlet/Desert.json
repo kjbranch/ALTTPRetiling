@@ -444,7 +444,8 @@
         "palettes": [ [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ], [ 123, 113, 113, 113 ], [ 113, 113, 113, 113 ] ],
         "tiles": [ [ 17, 16, 63, 14 ], [ 84, 104, 93, 18 ], [ 3, 89, 158, 18 ], [ 24, 24, 92, 148 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 18, 4 ] ] } ]
     },
     {
       "name": "Normalized",
@@ -1870,7 +1871,8 @@
         "palettes": [ [ null, 113, 113, 113 ], [ null, null, 113, 113 ], [ null, null, null, null ], [ null, null, null, null ] ],
         "tiles": [ [ null, 38, 7, 5 ], [ null, null, 16, 14 ], [ null, null, null, null ], [ null, null, null, null ] ],
         "flips": [ [ null, 0, 0, 0 ], [ null, null, 0, 0 ], [ null, null, null, null ], [ null, null, null, null ] ]
-      }
+      },
+      "entrances": [ { "destination": 94, "tiles": [ [ 20, 7 ] ] } ]
     },
     {
       "name": "North 0",

@@ -444,7 +444,12 @@
         "palettes": [ [ 123, 123, 109, 123 ], [ 123, 109, 109, 123 ], [ 123, 109, 109, 123 ], [ 109, 113, 113, 123 ] ],
         "tiles": [ [ 12, 11, 15, 4 ], [ 6, 19, 3, 4 ], [ 11, 3, 20, 4 ], [ 18, 35, 36, 9 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "entrances": [
+        { "destination": 16, "kind": "door", "tiles": [ [ 3, 22 ] ], "exit_offset": [ 8, -8 ], "door": "wooden" },
+        { "destination": 73, "kind": "door", "tiles": [ [ 7, 7 ] ], "door": "wooden" },
+        { "destination": 103, "kind": "door", "tiles": [ [ 22, 18 ] ], "door": "wooden" }
+      ]
     }
   ]
 }

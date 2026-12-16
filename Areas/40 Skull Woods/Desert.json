@@ -1743,7 +1743,17 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ],
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
-      }
+      },
+      "entrances": [
+        { "destination": 40, "kind": "door", "tiles": [ [ 14, 32 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 41, "kind": "door", "tiles": [ [ 36, 36 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 42, "kind": "door", "tiles": [ [ 46, 37 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 43, "kind": "door", "tiles": [ [ 9, 12 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 118, "kind": "pit", "tiles": [ [ 48, 25 ] ] },
+        { "destination": 119, "kind": "pit", "tiles": [ [ 39, 37 ], [ 39, 36 ] ] },
+        { "destination": 120, "kind": "pit", "tiles": [ [ 49, 35 ], [ 49, 34 ] ] },
+        { "destination": 121, "kind": "pit", "tiles": [ [ 30, 15 ], [ 30, 14 ] ] }
+      ]
     },
     {
       "name": "Cutscene phase 1",

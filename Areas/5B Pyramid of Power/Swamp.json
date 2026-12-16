@@ -3446,7 +3446,12 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ],
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
-      }
+      },
+      "entrances": [
+        { "destination": 54, "kind": "door", "tiles": [ [ 14, 27 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 99, "kind": "door", "tiles": [ [ 23, 27 ] ] },
+        { "destination": 123, "kind": "pit", "tiles": [ [ 31, 0 ], [ 31, 1 ], [ 30, 0 ] ] }
+      ]
     }
   ]
 }
