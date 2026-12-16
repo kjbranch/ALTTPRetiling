@@ -1743,7 +1743,17 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ],
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
-      }
+      },
+      "entrances": [
+        { "destination": 19, "kind": "door", "tiles": [ [ 55, 36 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 20, "kind": "door", "tiles": [ [ 59, 15 ] ], "exit_offset": [ 8, -9 ] },
+        { "destination": 21, "kind": "door", "tiles": [ [ 43, 22 ] ], "exit_offset": [ 8, -9 ] },
+        { "destination": 24, "kind": "door", "tiles": [ [ 49, 28 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 25, "kind": "door", "tiles": [ [ 55, 22 ] ], "exit_offset": [ 8, -9 ] },
+        { "destination": 58, "kind": "door", "tiles": [ [ 52, 16 ] ], "exit_offset": [ 8, 7 ] },
+        { "destination": 59, "kind": "door", "tiles": [ [ 44, 3 ] ], "exit_offset": [ 8, 8 ] },
+        { "destination": 88, "kind": "door", "tiles": [ [ 58, 36 ] ] }
+      ]
     }
   ]
 }

@@ -1743,7 +1743,17 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ],
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
-      }
+      },
+      "entrances": [
+        { "destination": 19, "kind": "door", "tiles": [ [ 55, 36 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 20, "kind": "door", "tiles": [ [ 59, 15 ] ], "exit_offset": [ 8, -9 ] },
+        { "destination": 21, "kind": "door", "tiles": [ [ 43, 22 ] ], "exit_offset": [ 8, -9 ] },
+        { "destination": 24, "kind": "door", "tiles": [ [ 49, 28 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 25, "kind": "door", "tiles": [ [ 55, 22 ] ], "exit_offset": [ 8, -9 ] },
+        { "destination": 58, "kind": "door", "tiles": [ [ 52, 16 ] ], "exit_offset": [ 8, 7 ] },
+        { "destination": 59, "kind": "door", "tiles": [ [ 44, 3 ] ], "exit_offset": [ 8, 8 ] },
+        { "destination": 88, "kind": "door", "tiles": [ [ 58, 36 ] ] }
+      ]
     },
     {
       "name": "Normalized",
@@ -1804,7 +1814,7 @@
             [ 72, 73, 69, 292, 216, 224, null, null, null, null ],
             [ 74, 75, 65, 454, 213, 215, null, null, null, null ],
             [ 245, 246, 455, 213, 213, 213, null, null, null, null ],
-            [ 215, 216, 213, 213, 213, 213, null, null, null, null ],
+            [ 213, 213, 213, 213, 213, 213, null, null, null, null ],
             [ 213, 213, 213, 213, 213, 213, null, null, null, null ],
             [ 213, 213, 213, 213, 213, 213, 213, 213, null, null ],
             [ 213, 213, 213, 213, 213, 213, 213, 213, null, null ],
@@ -1838,7 +1848,7 @@
             [ 0, 0, 1, 1, 1, 1, null, null, null, null ],
             [ 0, 0, 1, 1, 3, 0, null, null, null, null ],
             [ 0, 0, 1, 3, 3, 3, null, null, null, null ],
-            [ 0, 0, 3, 3, 3, 3, null, null, null, null ],
+            [ 3, 3, 3, 3, 3, 3, null, null, null, null ],
             [ 3, 3, 3, 3, 3, 3, null, null, null, null ],
             [ 3, 3, 3, 3, 3, 3, 3, 3, null, null ],
             [ 3, 3, 3, 3, 3, 3, 3, 3, null, null ],

@@ -444,7 +444,8 @@
         "palettes": [ [ 113, 113, 124, 124 ], [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ] ],
         "tiles": [ [ 45, 45, 0, 1 ], [ 85, 65, 38, 38 ], [ 45, 17, 38, 38 ], [ 84, 84, 84, 84 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "entrances": [ { "destination": 2, "kind": "door", "tiles": [ [ 21, 3 ] ], "exit_offset": [ 8, -28 ], "door": "sanctuary" }, { "destination": 110, "kind": "door", "tiles": [ [ 3, 10 ] ] } ]
     },
     {
       "name": "Normalized",
@@ -1529,7 +1530,7 @@
     },
     {
       "name": "West 3 to 0",
-      "condition": "!w:s1 & !w:w",
+      "condition": "!w:s1 & !w:w & !w:lake",
       "background": "bg2",
       "screens": [
         {
@@ -1674,8 +1675,8 @@
       }
     },
     {
-      "name": "East 0 and South 4",
-      "condition": "e:c & s:s2 & !s:s1",
+      "name": "East 0 and South 1 or South 4",
+      "condition": "e:c & ((s:s2 & !s:s1) | s:w)",
       "background": "bg2",
       "screens": [
         {
@@ -1694,8 +1695,8 @@
             [ null, null, 3, 3, 3, 3 ],
             [ 3, 3, 3, 3, 3, 3 ],
             [ 3, 3, 3, 3, 3, 3 ],
-            [ null, null, null, null, 3, 3 ],
-            [ null, null, null, null, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
+            [ 3, 3, 3, 3, 3, 3 ],
             [ null, null, null, null, 3, 3 ],
             [ null, null, null, null, 3, 3 ],
             [ null, null, null, null, 3, 3 ],
@@ -1714,8 +1715,8 @@
             [ null, null, 226, 61, 64, 53 ],
             [ 213, 213, 225, 60, 64, 53 ],
             [ 213, 233, 226, 61, 64, 53 ],
-            [ null, null, null, null, 112, 53 ],
-            [ null, null, null, null, 53, 53 ],
+            [ 233, 234, 108, 111, 112, 53 ],
+            [ 235, 107, 111, 112, 53, 53 ],
             [ null, null, null, null, 53, 53 ],
             [ null, null, null, null, 53, 53 ],
             [ null, null, null, null, 53, 53 ],
@@ -1734,8 +1735,8 @@
             [ null, null, 0, 0, 2, 0 ],
             [ 0, 0, 0, 0, 0, 0 ],
             [ 0, 0, 0, 0, 2, 0 ],
-            [ null, null, null, null, 0, 0 ],
-            [ null, null, null, null, 0, 0 ],
+            [ 0, 0, 0, 0, 0, 0 ],
+            [ 0, 0, 0, 0, 0, 0 ],
             [ null, null, null, null, 3, 0 ],
             [ null, null, null, null, 2, 3 ],
             [ null, null, null, null, 3, 0 ],
@@ -1751,7 +1752,7 @@
     },
     {
       "name": "North 3 and West 3 to 0",
-      "condition": "n:s1 & !w:s1",
+      "condition": "n:s1 & !w:s1 & !w:w & !w:lake",
       "background": "bg2",
       "screens": [
         {

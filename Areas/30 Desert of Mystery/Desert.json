@@ -1725,7 +1725,7 @@
         ],
         "tiles": [
           [ 15, 45, 63, 45, 45, 45, 14, 0 ],
-          [ 65, 72, 68, 72, 15, 14, 16, 14 ],
+          [ 65, 72, 68, 72, 65, 18, 16, 14 ],
           [ 65, 15, 32, 45, 17, 16, 63, 14 ],
           [ 65, 65, 71, 15, 17, 38, 38, 18 ],
           [ 65, 65, 16, 17, 38, 38, 38, 18 ],
@@ -1743,7 +1743,15 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ],
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
-      }
+      },
+      "entrances": [
+        { "destination": 9, "kind": "door", "tiles": [ [ 18, 11 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 10, "kind": "door", "tiles": [ [ 28, 10 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 11, "kind": "door", "tiles": [ [ 8, 10 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 12, "kind": "door", "tiles": [ [ 18, 3 ] ], "exit_offset": [ 8, -8 ] },
+        { "destination": 77, "kind": "door", "tiles": [ [ 50, 18 ] ] },
+        { "destination": 114, "kind": "door", "tiles": [ [ 44, 6 ] ] }
+      ]
     },
     {
       "name": "Normalized",

@@ -442,9 +442,10 @@
       ],
       "map": {
         "palettes": [ [ 119, 119, 117, 119 ], [ 119, 119, 119, 119 ], [ 119, 119, 117, 119 ], [ 119, 119, 119, 119 ] ],
-        "tiles": [ [ 15, 20, 4, 136 ], [ 20, 86, 88, 14 ], [ 22, 20, 18, 19 ], [ 125, 31, 31, 124 ] ],
+        "tiles": [ [ 15, 20, 4, 12 ], [ 20, 86, 88, 14 ], [ 22, 20, 18, 19 ], [ 125, 31, 31, 124 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "entrances": [ { "destination": 89, "kind": "door", "tiles": [ [ 22, 18 ] ], "door": "wooden" } ]
     },
     {
       "name": "Normalized",
@@ -896,7 +897,12 @@
             [ null, null, 3, 0, null, null ]
           ]
         }
-      ]
+      ],
+      "map": {
+        "palettes": [ [ null, null, null, 119 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ null, null, null, 22 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "flips": [ [ null, null, null, 0 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
+      }
     },
     {
       "name": "East 4 to 0",

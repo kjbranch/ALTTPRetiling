@@ -1936,7 +1936,7 @@
       "background": "bg2",
       "screens": [
         {
-          "position": [ 20, 0 ],
+          "position": [ 42, 0 ],
           "size": [ 4, 6 ],
           "palettes": [ [ 3, 3, 3, 3 ], [ 3, 3, 3, 3 ], [ 3, 3, 3, 3 ], [ 3, 3, 3, 3 ], [ 3, 3, 3, 3 ], [ 3, 3, 3, 3 ] ],
           "tiles": [ [ 53, 53, 53, 53 ], [ 84, 84, 84, 84 ], [ 70, 71, 70, 71 ], [ 72, 73, 72, 73 ], [ 74, 75, 74, 75 ], [ 245, 246, 245, 246 ] ],
@@ -1944,9 +1944,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ null, 113, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ null, 45, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "flips": [ [ null, 0, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
+        "palettes": [ [ null, null, 113, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ null, null, 45, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "flips": [ [ null, null, 0, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
       }
     },
     {

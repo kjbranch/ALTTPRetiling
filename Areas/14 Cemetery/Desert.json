@@ -444,7 +444,12 @@
         "palettes": [ [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ], [ 113, 124, 124, 124 ], [ 113, 113, 113, 113 ] ],
         "tiles": [ [ 45, 45, 63, 45 ], [ 38, 16, 45, 17 ], [ 38, 5, 5, 5 ], [ 84, 84, 84, 84 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "entrances": [
+        { "destination": 82, "kind": "door", "tiles": [ [ 17, 5 ] ] },
+        { "destination": 91, "kind": "door", "tiles": [ [ 25, 11 ] ] },
+        { "destination": 129, "kind": "pit", "tiles": [ [ 4, 2 ] ] }
+      ]
     },
     {
       "name": "Normalized",
@@ -1039,7 +1044,7 @@
           "position": [ 0, 52 ],
           "size": [ 32, 12 ],
           "palettes": [
-            [ null, null, 3, 3, 3, 3, 5, 5, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 5, 5, 5, 5, 5, 5, 5, 5 ],
+            [ null, null, 3, 3, 3, 3, 5, 5, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 5, 5, 5, 5, 5, 5, 5, null ],
             [ null, null, 3, 3, 3, 3, 3, 5, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 5, 3, 3, 3, 3, 3, 3, 3 ],
             [ null, null, 3, 3, 3, 3, 3, 3, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 3, 3, 3, 3, 3, 3, 3, 3 ],
             [ null, null, 3, 3, 3, 3, 3, 3, 3, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3 ],
@@ -1053,7 +1058,7 @@
             [ 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 5, 5, 5, 5, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ]
           ],
           "tiles": [
-            [ null, null, 236, 236, 236, 233, 215, 216, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 215, 216, 215, 216, 215, 216, 215, 216 ],
+            [ null, null, 236, 236, 236, 233, 215, 216, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 215, 216, 215, 216, 215, 216, 215, null ],
             [ null, null, 456, 457, 456, 235, 233, 218, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 217, 233, 236, 236, 236, 236, 236, 236 ],
             [ null, null, 141, 141, 111, 108, 234, 233, 215, 216, 215, 216, 215, 216, 215, 216, 215, 216, 215, 216, 215, 216, 215, 216, 233, 235, 457, 456, 457, 456, 457, 456 ],
             [ null, null, 53, 53, 145, 111, 108, 235, 233, 218, 217, 218, 217, 218, 217, 218, 217, 218, 217, 218, 217, 218, 217, 233, 235, 108, 111, 141, 141, 141, 141, 141 ],
@@ -1067,7 +1072,7 @@
             [ 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 137, 61, 226, 217, 218, 217, 218, 217, 218, 226, 61, 64, 53, 53, 53, 53, 53, 53, 53, 53, 53 ]
           ],
           "flips": [
-            [ null, null, 1, 0, 1, 1, 0, 0, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0, 0, 0, 0, 0, 0, 0, 0 ],
+            [ null, null, 1, 0, 1, 1, 0, 0, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0, 0, 0, 0, 0, 0, 0, null ],
             [ null, null, 0, 0, 0, 1, 1, 0, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 0, 0, 0, 1, 0, 1, 0, 1 ],
             [ null, null, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ],
             [ null, null, 1, 1, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0 ],
@@ -1082,10 +1087,9 @@
           ]
         },
         {
-          "position": [ 32, 52 ],
-          "size": [ 12, 12 ],
+          "position": [ 32, 53 ],
+          "size": [ 12, 11 ],
           "palettes": [
-            [ 5, 5, 5, 5, 5, 5, 5, 5, null, null, null, null ],
             [ 3, 3, 3, 3, 3, 3, 3, 5, null, null, null, null ],
             [ 3, 3, 3, 3, 3, 3, 3, 3, 5, 5, 5, 5 ],
             [ 3, 3, 3, 3, 3, 3, 3, 3, 5, 5, 5, 3 ],
@@ -1099,7 +1103,6 @@
             [ 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ]
           ],
           "tiles": [
-            [ 215, 216, 215, 216, 215, 216, 215, 216, null, null, null, null ],
             [ 236, 236, 236, 236, 236, 236, 233, 218, null, null, null, null ],
             [ 457, 456, 457, 456, 457, 456, 235, 233, 215, 216, 215, 216 ],
             [ 141, 141, 141, 141, 141, 111, 108, 234, 217, 218, 217, 231 ],
@@ -1113,7 +1116,6 @@
             [ 53, 83, 119, 77, 78, 77, 69, 68, 69, 68, 6, 5 ]
           ],
           "flips": [
-            [ 0, 0, 0, 0, 0, 0, 0, 0, null, null, null, null ],
             [ 0, 1, 0, 1, 0, 1, 1, 0, null, null, null, null ],
             [ 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 ],
             [ 1, 0, 1, 0, 1, 1, 1, 1, 0, 0, 0, 1 ],
@@ -1625,8 +1627,8 @@
       }
     },
     {
-      "name": "North 3 and West 4",
-      "condition": "n:s1 & w:s2",
+      "name": "North 3 and West 4 or West 0",
+      "condition": "n:s1 & (w:s2 | w:c)",
       "background": "bg2",
       "screens": [ ],
       "map": {

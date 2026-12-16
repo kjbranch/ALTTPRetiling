@@ -1625,8 +1625,8 @@
       }
     },
     {
-      "name": "North 3 and West 4",
-      "condition": "n:s1 & w:s2",
+      "name": "North 3 and West 4 or West 0",
+      "condition": "n:s1 & (w:s2 | w:c)",
       "background": "bg2",
       "screens": [ ],
       "map": {

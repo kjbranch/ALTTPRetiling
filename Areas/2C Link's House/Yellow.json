@@ -444,7 +444,8 @@
         "palettes": [ [ 113, 113, 113, 113 ], [ 113, 109, 113, 113 ], [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ] ],
         "tiles": [ [ 17, 38, 38, 98 ], [ 24, 35, 8, 98 ], [ 45, 45, 17, 100 ], [ 24, 8, 7, 24 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "entrances": [ { "destination": 1, "kind": "door", "tiles": [ [ 11, 15 ] ], "exit_offset": [ 8, -8 ], "door": "wooden" } ]
     },
     {
       "name": "Normalized",
@@ -3041,7 +3042,7 @@
             [ null, null, null, null, null, null, 223, 137, 61, 136, 25, 17 ],
             [ null, null, null, null, null, null, 222, 145, 111, 108, 15, 11 ],
             [ null, null, null, null, null, null, 223, 55, 145, 111, 108, 144 ],
-            [ null, null, null, null, null, null, 222, 145, 54, 145, 141, 141 ],
+            [ null, null, null, null, null, null, 222, 53, 54, 145, 141, 141 ],
             [ null, null, null, null, null, null, 223, 55, 53, 53, 55, 53 ],
             [ null, null, 236, 236, 236, 236, 222, 54, 293, 320, 320, 320 ],
             [ null, null, 260, 260, 260, 260, 223, 320, 294, 294, 294, 294 ],
@@ -3100,7 +3101,7 @@
     },
     {
       "name": "North 0 and East 4 to 0",
-      "condition": "true",
+      "condition": "n:c & !e:s2",
       "background": "bg2",
       "screens": [ ],
       "map": {
@@ -3662,7 +3663,7 @@
     },
     {
       "name": "North 3 or North 0 and East 4 to 0",
-      "condition": "(n:s1 | n:c)  & !e:s2",
+      "condition": "(n:s1 | n:c) & !e:s2",
       "background": "bg2",
       "screens": [ ],
       "map": {
