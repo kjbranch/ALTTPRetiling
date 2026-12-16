@@ -1743,7 +1743,13 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ],
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
-      }
+      },
+      "entrances": [
+        { "destination": 88, "kind": "door", "tiles": [ [ 25, 3 ] ] },
+        { "destination": 93, "kind": "door", "tiles": [ [ 42, 25 ] ] },
+        { "destination": 101, "kind": "door", "tiles": [ [ 5, 12 ] ] },
+        { "destination": 108, "kind": "door", "tiles": [ [ 6, 47 ] ] }
+      ]
     },
     {
       "name": "Normalized (Cave moves)",

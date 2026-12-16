@@ -1743,7 +1743,13 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ],
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
-      }
+      },
+      "entrances": [
+        { "destination": 39, "kind": "door", "tiles": [ [ 18, 13 ] ], "exit_offset": [ 8, -9 ] },
+        { "destination": 94, "kind": "door", "tiles": [ [ 27, 12 ] ] },
+        { "destination": 95, "kind": "door", "tiles": [ [ 9, 12 ] ] },
+        { "destination": 98, "kind": "door", "tiles": [ [ 50, 18 ] ] }
+      ]
     }
   ]
 }

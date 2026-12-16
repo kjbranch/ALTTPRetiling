@@ -1743,7 +1743,23 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ],
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
-      }
+      },
+      "entrances": [
+        { "destination": 13, "kind": "door", "tiles": [ [ 38, 10 ] ], "exit_offset": [ 8, -8 ], "door": "wooden" },
+        { "destination": 14, "kind": "door", "tiles": [ [ 42, 10 ] ], "exit_offset": [ 8, -8 ], "door": "wooden" },
+        { "destination": 57, "kind": "door", "tiles": [ [ 11, 12 ] ], "exit_offset": [ 8, -9 ] },
+        { "destination": 62, "kind": "door", "tiles": [ [ 52, 26 ] ], "door": "wooden" },
+        { "destination": 63, "kind": "door", "tiles": [ [ 12, 22 ] ], "door": "wooden" },
+        { "destination": 64, "kind": "door", "tiles": [ [ 39, 40 ] ], "door": "wooden" },
+        { "destination": 66, "kind": "door", "tiles": [ [ 40, 55 ] ], "door": "wooden" },
+        { "destination": 67, "kind": "door", "tiles": [ [ 40, 49 ] ] },
+        { "destination": 68, "kind": "door", "tiles": [ [ 51, 39 ] ], "door": "wooden" },
+        { "destination": 70, "kind": "door", "tiles": [ [ 27, 52 ] ], "door": "wooden" },
+        { "destination": 74, "kind": "door", "tiles": [ [ 6, 55 ] ], "door": "bombable" },
+        { "destination": 75, "kind": "door", "tiles": [ [ 24, 41 ] ], "door": "wooden" },
+        { "destination": 97, "kind": "door", "tiles": [ [ 32, 10 ] ] },
+        { "destination": 128, "kind": "pit", "tiles": [ [ 5, 4 ], [ 5, 5 ] ] }
+      ]
     }
   ]
 }
