@@ -759,7 +759,7 @@
       ],
       "map": {
         "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, 113, 113 ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, 24, 5 ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, 130, 110 ] ],
         "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, 0, 0 ] ]
       }
     },
@@ -881,7 +881,12 @@
           "tiles": [ [ 53, 137, 60, 62, 60, 136, 25, 17 ], [ 53, 137, 61, 63, 61, 136, 25, 17 ], [ 460, 461, null, null, null, null, null, null ], [ 164, 110, null, null, null, null, null, null ] ],
           "flips": [ [ 0, 0, 1, 1, 1, 2, 0, 2 ], [ 0, 2, 1, 1, 1, 0, 2, 0 ], [ 0, 0, null, null, null, null, null, null ], [ 1, 1, null, null, null, null, null, null ] ]
         }
-      ]
+      ],
+      "map": {
+        "palettes": [ [ 113, 123, null, null ], [ 113, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ 132, 55, null, null ], [ 146, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "flips": [ [ 0, 0, null, null ], [ 0, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
+      }
     },
     {
       "name": "East 4 and South 3 to 0",
@@ -898,7 +903,7 @@
       ],
       "map": {
         "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 113 ], [ null, null, null, 113 ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 16 ], [ null, null, null, 24 ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 16 ], [ null, null, null, 127 ] ],
         "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 0 ], [ null, null, null, 0 ] ]
       }
     }
