@@ -442,7 +442,7 @@
       ],
       "map": {
         "palettes": [ [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ], [ 123, 113, 113, 113 ], [ 113, 113, 113, 113 ] ],
-        "tiles": [ [ 45, 17, 16, 14 ], [ 38, 93, 77, 18 ], [ 65, 77, 93, 18 ], [ 8, 38, 38, 18 ] ],
+        "tiles": [ [ 45, 17, 228, 14 ], [ 38, 93, 77, 18 ], [ 65, 77, 93, 18 ], [ 8, 38, 38, 18 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
       "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 24, 6 ] ] } ]
@@ -651,7 +651,7 @@
       ],
       "map": {
         "palettes": [ [ 113, 113, 113, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ 17, 16, 45, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ 17, 16, 63, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
         "flips": [ [ 0, 0, 0, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
       }
     },
@@ -844,7 +844,7 @@
       ],
       "map": {
         "palettes": [ [ null, 113, 113, 113 ], [ null, 113, 113, 113 ], [ null, 113, 113, null ], [ null, 113, 113, null ] ],
-        "tiles": [ [ null, 38, 7, 5 ], [ null, 38, 16, 14 ], [ null, 93, 77, null ], [ null, 77, 93, null ] ],
+        "tiles": [ [ null, 38, 225, 5 ], [ null, 38, 226, 227 ], [ null, 93, 77, null ], [ null, 77, 93, null ] ],
         "flips": [ [ null, 0, 0, 0 ], [ null, 0, 0, 0 ], [ null, 0, 0, null ], [ null, 0, 0, null ] ]
       }
     },
@@ -1131,7 +1131,7 @@
       ],
       "map": {
         "palettes": [ [ null, null, 113, 113 ], [ null, null, 113, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ null, null, 38, 16 ], [ null, null, 38, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ null, null, 231, 232 ], [ null, null, 38, null ], [ null, null, null, null ], [ null, null, null, null ] ],
         "flips": [ [ null, null, 0, 0 ], [ null, null, 0, null ], [ null, null, null, null ], [ null, null, null, null ] ]
       }
     },
