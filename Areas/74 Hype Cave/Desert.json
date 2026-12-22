@@ -1130,9 +1130,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ null, null, 119, 119 ], [ null, null, 117, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ null, null, 182, 183 ], [ null, null, 4, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "flips": [ [ null, null, 0, 0 ], [ null, null, 0, null ], [ null, null, null, null ], [ null, null, null, null ] ]
+        "palettes": [ [ null, null, 119, 119 ], [ null, 128, 128, null ], [ null, null, null, null ], [ null, 117, 117, null ] ],
+        "tiles": [ [ null, null, 182, 183 ], [ null, 32, 32, null ], [ null, null, null, null ], [ null, 4, 4, null ] ],
+        "flips": [ [ null, null, 0, 0 ], [ null, 0, 0, null ], [ null, null, null, null ], [ null, 0, 0, null ] ]
       }
     }
   ]
