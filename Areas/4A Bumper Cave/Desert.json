@@ -442,7 +442,7 @@
       ],
       "map": {
         "palettes": [ [ 119, 119, 119, 119 ], [ 119, 128, 119, 119 ], [ 119, 119, 119, 119 ], [ 119, 117, 128, 119 ] ],
-        "tiles": [ [ 13, 81, 3, 5 ], [ 13, 32, 19, 14 ], [ 13, 9, 10, 12 ], [ 13, 4, 32, 12 ] ],
+        "tiles": [ [ 13, 81, 177, 188 ], [ 13, 32, 178, 179 ], [ 13, 9, 10, 12 ], [ 13, 4, 32, 12 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
       "entrances": [
@@ -1578,9 +1578,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ 119, 119, 119, 119 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ 15, 22, 14, 14 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "flips": [ [ 0, 0, 0, 0 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
+        "palettes": [ [ 119, 119, 119, 119 ], [ null, null, null, 119 ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ 15, 22, 186, 187 ], [ null, null, null, 185 ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "flips": [ [ 0, 0, 0, 0 ], [ null, null, null, 0 ], [ null, null, null, null ], [ null, null, null, null ] ]
       }
     },
     {
@@ -2516,9 +2516,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ null, 119, 119, 119 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ null, 19, 14, 14 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "flips": [ [ null, 0, 0, 0 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
+        "palettes": [ [ null, 119, 119, 119 ], [ null, null, null, 119 ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ null, 19, 186, 187 ], [ null, null, null, 185 ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "flips": [ [ null, 0, 0, 0 ], [ null, null, null, 0 ], [ null, null, null, null ], [ null, null, null, null ] ]
       }
     },
     {
