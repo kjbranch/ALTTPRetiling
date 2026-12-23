@@ -1715,7 +1715,7 @@
     },
     {
       "name": "Main",
-      "condition": "",
+      "condition": "true",
       "background": "bg2",
       "screens": [
         {
