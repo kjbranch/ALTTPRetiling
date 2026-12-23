@@ -1746,7 +1746,7 @@
       },
       "entrances": [
         { "destination": 3, "kind": "door", "tiles": [ [ 18, 2 ] ], "exit_offset": [ 8, -28 ], "door": "castle" },
-        { "destination": 4, "kind": "door", "tiles": [ [ 31, 15 ] ], "exit_offset": [ 8, -28 ], "door": "castle" },
+        { "destination": 4, "kind": "door", "tiles": [ [ 31, 15 ] ], "exit_offset": [ 8, -36 ], "door": "castle" },
         { "destination": 5, "kind": "door", "tiles": [ [ 44, 2 ] ], "exit_offset": [ 8, -28 ], "door": "castle" },
         { "destination": 36, "kind": "door", "tiles": [ [ 31, 5 ] ], "exit_offset": [ 8, -28 ], "door": "castle" },
         { "destination": 50, "kind": "door", "tiles": [ [ 44, 13 ] ], "exit_offset": [ 8, -8 ] },
