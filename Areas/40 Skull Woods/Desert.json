@@ -1715,8 +1715,8 @@
       "map": {
         "palettes": [
           [ 119, 119, 119, 119, 119, 119, 119, 119 ],
-          [ 119, 119, 119, 119, 119, 119, 128, 119 ],
-          [ 119, 119, 119, 119, 119, 119, 119, 119 ],
+          [ 119, 128, 119, 119, 119, 119, 128, 119 ],
+          [ 128, 128, 119, 119, 119, 119, 119, 119 ],
           [ 119, 119, 119, 119, 128, 119, 119, 119 ],
           [ 119, 128, 119, 119, 128, 128, 119, 119 ],
           [ 119, 119, 119, 119, 119, 119, 119, 119 ],
@@ -1725,12 +1725,12 @@
         ],
         "tiles": [
           [ 0, 0, 15, 14, 0, 15, 22, 22 ],
-          [ 15, 14, 117, 118, 14, 13, 32, 3 ],
-          [ 13, 12, 12, 13, 19, 117, 124, 5 ],
-          [ 13, 19, 12, 13, 32, 19, 22, 14 ],
+          [ 15, 42, 117, 118, 14, 13, 32, 3 ],
+          [ 40, 41, 12, 13, 19, 117, 124, 5 ],
+          [ 13, 149, 12, 13, 32, 19, 22, 14 ],
           [ 13, 33, 19, 20, 33, 33, 3, 5 ],
-          [ 6, 4, 3, 21, 4, 4, 12, 0 ],
-          [ 15, 20, 19, 22, 20, 117, 118, 14 ],
+          [ 6, 4, 3, 21, 4, 81, 12, 0 ],
+          [ 15, 20, 19, 22, 20, 28, 118, 14 ],
           [ 13, 3, 4, 3, 21, 5, 13, 12 ]
         ],
         "flips": [
@@ -2628,8 +2628,8 @@
         "tiles": [
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, 28, 124 ],
-          [ null, null, null, null, null, null, 2, 22 ],
-          [ null, null, null, null, null, null, 22, 3 ],
+          [ null, null, null, null, null, null, 2, 226 ],
+          [ null, null, null, null, null, null, 224, 225 ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
@@ -3276,7 +3276,7 @@
         "palettes": [
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
-          [ 119, null, null, null, null, null, null, null ],
+          [ 128, null, null, null, null, null, null, null ],
           [ 119, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
@@ -3286,7 +3286,7 @@
         "tiles": [
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
-          [ 20, null, null, null, null, null, null, null ],
+          [ 43, null, null, null, null, null, null, null ],
           [ 4, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
