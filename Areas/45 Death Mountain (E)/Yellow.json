@@ -1725,9 +1725,9 @@
         ],
         "tiles": [
           [ 82, 4, 20, 3, 14, 15, 22, 22 ],
-          [ 4, 90, 91, 92, 19, 20, 3, 21 ],
-          [ 192, 20, 47, 16, 18, 22, 18, 14 ],
-          [ 24, 8, 47, 15, 1, 18, 1, 176 ],
+          [ 4, 90, 91, 92, 19, 20, 182, 207 ],
+          [ 192, 20, 47, 16, 18, 22, 18, 176 ],
+          [ 24, 24, 47, 15, 1, 18, 1, 176 ],
           [ 80, 24, 47, 192, 22, 22, 18, 176 ],
           [ 15, 80, 47, 20, 19, 20, 3, 5 ],
           [ 20, 96, 46, 98, 4, 4, 19, 14 ],
@@ -2375,7 +2375,7 @@
         ],
         "tiles": [
           [ null, null, null, null, null, null, null, 14 ],
-          [ null, null, null, null, null, null, null, 5 ],
+          [ null, null, null, null, null, null, null, 214 ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],

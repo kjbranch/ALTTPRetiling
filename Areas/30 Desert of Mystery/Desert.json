@@ -1730,7 +1730,7 @@
           [ 65, 65, 71, 15, 17, 38, 38, 18 ],
           [ 65, 65, 16, 17, 38, 38, 38, 18 ],
           [ 240, 17, 38, 38, 38, 38, 7, 5 ],
-          [ 65, 107, 114, 38, 38, 38, 16, 45 ],
+          [ 288, 107, 114, 38, 38, 38, 16, 45 ],
           [ 109, 127, 24, 24, 130, 107, 107, 127 ]
         ],
         "flips": [
@@ -3636,7 +3636,7 @@
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ 17, null, null, null, null, null, null, null ],
-          [ 8, null, null, null, null, null, null, null ],
+          [ 289, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ]
         ],
@@ -3852,7 +3852,7 @@
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
-          [ 17, null, null, null, null, null, null, null ],
+          [ 290, null, null, null, null, null, null, null ],
           [ 130, null, null, null, null, null, null, null ]
         ],
         "flips": [
