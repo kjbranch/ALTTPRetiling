@@ -1875,7 +1875,7 @@
       ],
       "map": {
         "palettes": [ [ null, 117, 119, 119 ], [ null, null, 119, 119 ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ null, 4, 3, 5 ], [ null, null, 19, 14 ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ null, 4, 177, 5 ], [ null, null, 178, 179 ], [ null, null, null, null ], [ null, null, null, null ] ],
         "flips": [ [ null, 0, 0, 0 ], [ null, null, 0, 0 ], [ null, null, null, null ], [ null, null, null, null ] ]
       },
       "entrances": [ { "destination": 94, "tiles": [ [ 20, 7 ] ] } ]
