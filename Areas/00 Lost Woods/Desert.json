@@ -2818,7 +2818,7 @@
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
-          [ 6, 24, null, null, null, null, null, null ]
+          [ 109, 127, null, null, null, null, null, null ]
         ],
         "flips": [
           [ null, null, null, null, null, null, null, null ],
@@ -2897,7 +2897,7 @@
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
-          [ null, null, 24, 5, null, null, null, null ]
+          [ null, null, 130, 110, null, null, null, null ]
         ],
         "flips": [
           [ null, null, null, null, null, null, null, null ],
@@ -3073,7 +3073,7 @@
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
-          [ null, null, null, null, null, null, 6, 5 ]
+          [ null, null, null, null, null, null, 109, 110 ]
         ],
         "flips": [
           [ null, null, null, null, null, null, null, null ],
