@@ -3456,6 +3456,18 @@
         { "destination": 119, "kind": "pit", "tiles": [ [ 39, 37 ], [ 39, 36 ] ] },
         { "destination": 120, "kind": "pit", "tiles": [ [ 49, 35 ], [ 49, 34 ] ] },
         { "destination": 121, "kind": "pit", "tiles": [ [ 30, 15 ], [ 30, 14 ] ] }
+      ],
+      "secrets": [
+        { "tile": [ 10, 50 ], "kind": "bee" },
+        { "tile": [ 28, 6 ], "kind": "random_pack" },
+        { "tile": [ 28, 58 ], "kind": "heart" },
+        { "tile": [ 30, 59 ], "kind": "bomb" },
+        { "tile": [ 47, 32 ], "kind": "random_pack" },
+        { "tile": [ 48, 33 ], "kind": "hole" },
+        { "tile": [ 49, 34 ], "kind": "green_rupee" },
+        { "tile": [ 53, 6 ], "kind": "green_rupee" },
+        { "tile": [ 56, 10 ], "kind": "bee" },
+        { "tile": [ 57, 11 ], "kind": "random_pack" }
       ]
     },
     {

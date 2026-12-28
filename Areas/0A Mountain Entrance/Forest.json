@@ -445,7 +445,8 @@
         "tiles": [ [ 4, 53, 5, 18 ], [ 2, 4, 17, 22 ], [ 6, 3, 3, 3 ], [ 6, 52, 60, 4 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 6, "kind": "door", "tiles": [ [ 26, 12 ] ], "exit_offset": [ 8, -8 ] }, { "destination": 46, "kind": "door", "tiles": [ [ 27, 6 ] ], "exit_offset": [ 8, -9 ] } ]
+      "entrances": [ { "destination": 6, "kind": "door", "tiles": [ [ 26, 12 ] ], "exit_offset": [ 8, -8 ] }, { "destination": 46, "kind": "door", "tiles": [ [ 27, 6 ] ], "exit_offset": [ 8, -9 ] } ],
+      "secrets": [ { "tile": [ 24, 14 ], "kind": "hoarder" } ]
     }
   ]
 }

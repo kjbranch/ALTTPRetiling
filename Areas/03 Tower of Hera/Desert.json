@@ -1753,6 +1753,13 @@
         { "destination": 48, "kind": "door", "tiles": [ [ 18, 59 ] ], "exit_offset": [ 8, -9 ] },
         { "destination": 49, "kind": "door", "tiles": [ [ 40, 40 ] ], "exit_offset": [ 8, -8 ] },
         { "destination": 51, "kind": "door", "tiles": [ [ 47, 7 ] ], "exit_offset": [ 0, -8 ] }
+      ],
+      "secrets": [
+        { "tile": [ 53, 48 ], "kind": "bomb" },
+        { "tile": [ 53, 52 ], "kind": "bomb" },
+        { "tile": [ 55, 50 ], "kind": "random_pack" },
+        { "tile": [ 57, 48 ], "kind": "bomb" },
+        { "tile": [ 57, 52 ], "kind": "bomb" }
       ]
     },
     {

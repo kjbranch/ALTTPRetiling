@@ -445,7 +445,8 @@
         "tiles": [ [ 15, 25, 23, 12 ], [ 13, 1, 3, 5 ], [ 13, 6, 22, 14 ], [ 34, 35, 35, 2 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 85, "kind": "door", "tiles": [ [ 26, 18 ] ] } ]
+      "entrances": [ { "destination": 85, "kind": "door", "tiles": [ [ 26, 18 ] ] } ],
+      "secrets": [ { "tile": [ 9, 26 ], "kind": "bomb" }, { "tile": [ 25, 23 ], "kind": "portal" } ]
     }
   ]
 }

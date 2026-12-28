@@ -445,7 +445,8 @@
         "tiles": [ [ 15, 20, 10, 10 ], [ 13, 10, 10, 10 ], [ 20, 10, 19, 20 ], [ 10, 10, 10, 10 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 37, "kind": "door", "tiles": [ [ 23, 14 ] ], "exit_offset": [ 8, -8 ] } ]
+      "entrances": [ { "destination": 37, "kind": "door", "tiles": [ [ 23, 14 ] ], "exit_offset": [ 8, -8 ] } ],
+      "secrets": [ { "tile": [ 11, 13 ], "kind": "random_pack" }, { "tile": [ 13, 12 ], "kind": "random_pack" }, { "tile": [ 16, 8 ], "kind": "heart" } ]
     },
     {
       "name": "Drained",

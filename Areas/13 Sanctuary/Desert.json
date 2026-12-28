@@ -445,7 +445,15 @@
         "tiles": [ [ 45, 253, 0, 1 ], [ 85, 65, 38, 38 ], [ 45, 17, 38, 38 ], [ 84, 84, 84, 84 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 2, "kind": "door", "tiles": [ [ 21, 3 ] ], "exit_offset": [ 8, -28 ], "door": "sanctuary" }, { "destination": 110, "kind": "door", "tiles": [ [ 3, 10 ] ] } ]
+      "entrances": [ { "destination": 2, "kind": "door", "tiles": [ [ 21, 3 ] ], "exit_offset": [ 8, -28 ], "door": "sanctuary" }, { "destination": 110, "kind": "door", "tiles": [ [ 3, 10 ] ] } ],
+      "secrets": [
+        { "tile": [ 3, 10 ], "kind": "stairs" },
+        { "tile": [ 16, 15 ], "kind": "bee" },
+        { "tile": [ 17, 19 ], "kind": "heart" },
+        { "tile": [ 20, 17 ], "kind": "random_pack" },
+        { "tile": [ 26, 16 ], "kind": "random_pack" },
+        { "tile": [ 27, 19 ], "kind": "random_pack" }
+      ]
     },
     {
       "name": "Normalized",

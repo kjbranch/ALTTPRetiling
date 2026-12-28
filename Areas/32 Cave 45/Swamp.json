@@ -445,7 +445,8 @@
         "tiles": [ [ 9, 11, 9, 10 ], [ 4, 17, 17, 17 ], [ 34, 35, 36, 53 ], [ 0, 0, 34, 35 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 81, "kind": "door", "tiles": [ [ 3, 18 ] ] } ]
+      "entrances": [ { "destination": 81, "kind": "door", "tiles": [ [ 3, 18 ] ] } ],
+      "secrets": [ { "tile": [ 14, 11 ], "kind": "bomb" }, { "tile": [ 15, 10 ], "kind": "bomb" }, { "tile": [ 21, 10 ], "kind": "random_pack" } ]
     }
   ]
 }

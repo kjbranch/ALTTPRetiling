@@ -459,7 +459,8 @@
           ]
         }
       ],
-      "entrances": [ { "destination": 85, "kind": "door", "tiles": [ [ 26, 18 ] ] } ]
+      "entrances": [ { "destination": 85, "kind": "door", "tiles": [ [ 26, 18 ] ] } ],
+      "secrets": [ { "tile": [ 9, 26 ], "kind": "bomb" }, { "tile": [ 25, 23 ], "kind": "portal" } ]
     }
   ]
 }

@@ -1751,7 +1751,8 @@
         { "destination": 12, "kind": "door", "tiles": [ [ 18, 3 ] ], "exit_offset": [ 8, -8 ] },
         { "destination": 77, "kind": "door", "tiles": [ [ 50, 18 ] ] },
         { "destination": 114, "kind": "door", "tiles": [ [ 44, 6 ] ] }
-      ]
+      ],
+      "secrets": [ { "tile": [ 3, 40 ], "kind": "heart" }, { "tile": [ 10, 59 ], "kind": "portal" }, { "tile": [ 40, 20 ], "kind": "random_pack" }, { "tile": [ 44, 6 ], "kind": "stairs" } ]
     },
     {
       "name": "Normalized",

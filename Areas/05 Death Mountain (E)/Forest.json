@@ -3457,7 +3457,8 @@
         { "destination": 32, "kind": "door", "tiles": [ [ 59, 15 ] ], "exit_offset": [ 8, -9 ] },
         { "destination": 79, "kind": "door", "tiles": [ [ 55, 22 ] ] },
         { "destination": 80, "kind": "door", "tiles": [ [ 55, 36 ] ] }
-      ]
+      ],
+      "secrets": [ { "tile": [ 37, 58 ], "kind": "portal" } ]
     }
   ]
 }

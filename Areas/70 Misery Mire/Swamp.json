@@ -1749,7 +1749,8 @@
         { "destination": 94, "kind": "door", "tiles": [ [ 27, 12 ] ] },
         { "destination": 95, "kind": "door", "tiles": [ [ 9, 12 ] ] },
         { "destination": 98, "kind": "door", "tiles": [ [ 50, 18 ] ] }
-      ]
+      ],
+      "secrets": [ { "tile": [ 3, 40 ], "kind": "heart" }, { "tile": [ 3, 41 ], "kind": "heart" } ]
     }
   ]
 }

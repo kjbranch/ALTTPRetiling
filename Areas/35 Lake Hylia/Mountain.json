@@ -1749,6 +1749,13 @@
         { "destination": 93, "kind": "door", "tiles": [ [ 42, 25 ] ] },
         { "destination": 101, "kind": "door", "tiles": [ [ 5, 12 ] ] },
         { "destination": 108, "kind": "door", "tiles": [ [ 6, 47 ] ] }
+      ],
+      "secrets": [
+        { "tile": [ 6, 48 ], "kind": "bombable_entrance" },
+        { "tile": [ 8, 24 ], "kind": "heart" },
+        { "tile": [ 24, 20 ], "kind": "random_pack" },
+        { "tile": [ 43, 30 ], "kind": "portal" },
+        { "tile": [ 47, 57 ], "kind": "bee" }
       ]
     }
   ]

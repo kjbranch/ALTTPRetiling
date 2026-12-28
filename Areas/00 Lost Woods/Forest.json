@@ -5155,7 +5155,8 @@
         { "destination": 60, "kind": "door", "tiles": [ [ 47, 1 ] ] },
         { "destination": 122, "kind": "pit", "tiles": [ [ 48, 25 ] ] },
         { "destination": 384, "kind": "special", "tiles": [ [ 10, 10 ] ], "direction": "up" }
-      ]
+      ],
+      "secrets": [ { "tile": [ 10, 50 ], "kind": "random_pack" }, { "tile": [ 40, 53 ], "kind": "green_rupee" }, { "tile": [ 48, 33 ], "kind": "hole" }, { "tile": [ 53, 6 ], "kind": "random_pack" } ]
     }
   ]
 }

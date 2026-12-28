@@ -3451,6 +3451,18 @@
         { "destination": 55, "kind": "door", "tiles": [ [ 47, 3 ] ], "exit_offset": [ 8, -8 ] },
         { "destination": 65, "kind": "door", "tiles": [ [ 50, 36 ] ] },
         { "destination": 94, "kind": "door", "tiles": [ [ 7, 47 ] ] }
+      ],
+      "secrets": [
+        { "tile": [ 2, 52 ], "kind": "random_pack" },
+        { "tile": [ 16, 50 ], "kind": "green_rupee" },
+        { "tile": [ 45, 23 ], "kind": "random_pack" },
+        { "tile": [ 48, 20 ], "kind": "random_pack" },
+        { "tile": [ 48, 26 ], "kind": "random_pack" },
+        { "tile": [ 51, 23 ], "kind": "random_pack" },
+        { "tile": [ 52, 50 ], "kind": "heart" },
+        { "tile": [ 55, 47 ], "kind": "heart" },
+        { "tile": [ 55, 53 ], "kind": "heart" },
+        { "tile": [ 58, 50 ], "kind": "heart" }
       ]
     },
     {

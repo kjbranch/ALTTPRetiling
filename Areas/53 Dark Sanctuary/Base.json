@@ -445,7 +445,25 @@
         "tiles": [ [ 14, 15, 24, 15 ], [ 0, 19, 7, 8 ], [ 5, 4, 7, 4 ], [ 9, 9, 8, 9 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 90, "kind": "door", "tiles": [ [ 21, 5 ] ] } ]
+      "entrances": [ { "destination": 90, "kind": "door", "tiles": [ [ 21, 5 ] ] } ],
+      "secrets": [
+        { "tile": [ 2, 11 ], "kind": "bomb" },
+        { "tile": [ 3, 12 ], "kind": "bomb" },
+        { "tile": [ 4, 13 ], "kind": "bomb" },
+        { "tile": [ 5, 14 ], "kind": "bomb" },
+        { "tile": [ 6, 15 ], "kind": "bomb" },
+        { "tile": [ 16, 15 ], "kind": "green_rupee" },
+        { "tile": [ 16, 18 ], "kind": "random_pack" },
+        { "tile": [ 17, 16 ], "kind": "green_rupee" },
+        { "tile": [ 19, 17 ], "kind": "green_rupee" },
+        { "tile": [ 20, 18 ], "kind": "green_rupee" },
+        { "tile": [ 23, 16 ], "kind": "green_rupee" },
+        { "tile": [ 24, 17 ], "kind": "green_rupee" },
+        { "tile": [ 26, 18 ], "kind": "green_rupee" },
+        { "tile": [ 27, 15 ], "kind": "bee" },
+        { "tile": [ 27, 19 ], "kind": "green_rupee" },
+        { "tile": [ 28, 11 ], "kind": "random_pack" }
+      ]
     }
   ]
 }

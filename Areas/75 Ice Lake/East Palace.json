@@ -1744,7 +1744,8 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
       },
-      "entrances": [ { "destination": 45, "kind": "door", "tiles": [ [ 43, 28 ] ], "exit_offset": [ 8, -8 ] }, { "destination": 96, "kind": "door", "tiles": [ [ 5, 12 ] ] } ]
+      "entrances": [ { "destination": 45, "kind": "door", "tiles": [ [ 43, 28 ] ], "exit_offset": [ 8, -8 ] }, { "destination": 96, "kind": "door", "tiles": [ [ 5, 12 ] ] } ],
+      "secrets": [ { "tile": [ 8, 24 ], "kind": "random_pack" }, { "tile": [ 12, 5 ], "kind": "heart" } ]
     }
   ]
 }

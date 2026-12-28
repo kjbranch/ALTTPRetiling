@@ -445,7 +445,8 @@
         "tiles": [ [ 65, 38, 38, 16 ], [ 65, 38, 153, 154 ], [ 17, 38, 38, 38 ], [ 130, 127, 24, 24 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 78, "kind": "door", "tiles": [ [ 23, 14 ] ] } ]
+      "entrances": [ { "destination": 78, "kind": "door", "tiles": [ [ 23, 14 ] ] } ],
+      "secrets": [ { "tile": [ 13, 12 ], "kind": "bee" } ]
     },
     {
       "name": "Drained",

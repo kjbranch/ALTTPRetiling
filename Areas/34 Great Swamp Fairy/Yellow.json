@@ -445,7 +445,8 @@
         "tiles": [ [ 45, 17, 228, 229 ], [ 38, 93, 77, 18 ], [ 65, 77, 93, 18 ], [ 8, 38, 38, 18 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 24, 6 ] ] } ]
+      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 24, 6 ] ] } ],
+      "secrets": [ { "tile": [ 6, 9 ], "kind": "random_pack" }, { "tile": [ 24, 7 ], "kind": "bombable_entrance" } ]
     },
     {
       "name": "Normalized",

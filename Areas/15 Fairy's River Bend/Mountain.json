@@ -445,7 +445,8 @@
         "tiles": [ [ 11, 16, 55, 20 ], [ 32, 47, 35, 42 ], [ 41, 36, 49, 52 ], [ 17, 37, 35, 31 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 56, "kind": "door", "tiles": [ [ 10, 5 ] ], "exit_offset": [ 8, -8 ] }, { "destination": 124, "kind": "pit", "tiles": [ [ 4, 7 ] ] } ]
+      "entrances": [ { "destination": 56, "kind": "door", "tiles": [ [ 10, 5 ] ], "exit_offset": [ 8, -8 ] }, { "destination": 124, "kind": "pit", "tiles": [ [ 4, 7 ] ] } ],
+      "secrets": [ { "tile": [ 4, 15 ], "kind": "hole" }, { "tile": [ 8, 7 ], "kind": "bomb" } ]
     }
   ]
 }

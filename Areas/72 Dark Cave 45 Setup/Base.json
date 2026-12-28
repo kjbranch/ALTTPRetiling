@@ -444,7 +444,18 @@
         "palettes": [ [ 116, 116, 116, 116 ], [ 119, 117, 117, 117 ], [ 119, 119, 119, 120 ], [ 119, 119, 119, 119 ] ],
         "tiles": [ [ 8, 10, 8, 9 ], [ 4, 9, 9, 9 ], [ 13, 28, 29, 13 ], [ 30, 2, 30, 31 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "secrets": [
+        { "tile": [ 4, 24 ], "kind": "green_rupee" },
+        { "tile": [ 6, 21 ], "kind": "green_rupee" },
+        { "tile": [ 6, 26 ], "kind": "green_rupee" },
+        { "tile": [ 8, 23 ], "kind": "green_rupee" },
+        { "tile": [ 14, 10 ], "kind": "random_pack" },
+        { "tile": [ 14, 11 ], "kind": "random_pack" },
+        { "tile": [ 15, 10 ], "kind": "random_pack" },
+        { "tile": [ 15, 11 ], "kind": "random_pack" },
+        { "tile": [ 19, 12 ], "kind": "bee" }
+      ]
     }
   ]
 }

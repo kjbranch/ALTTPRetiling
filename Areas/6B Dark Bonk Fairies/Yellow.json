@@ -445,7 +445,15 @@
         "tiles": [ [ 13, 19, 22, 22 ], [ 13, 3, 4, 3 ], [ 13, 19, 20, 19 ], [ 13, 28, 124, 21 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 113, "kind": "door", "tiles": [ [ 24, 6 ] ] } ]
+      "entrances": [ { "destination": 113, "kind": "door", "tiles": [ [ 24, 6 ] ] } ],
+      "secrets": [
+        { "tile": [ 7, 24 ], "kind": "green_rupee" },
+        { "tile": [ 9, 24 ], "kind": "green_rupee" },
+        { "tile": [ 11, 25 ], "kind": "green_rupee" },
+        { "tile": [ 13, 25 ], "kind": "green_rupee" },
+        { "tile": [ 16, 6 ], "kind": "random_pack" },
+        { "tile": [ 24, 6 ], "kind": "stairs" }
+      ]
     },
     {
       "name": "Normalized",

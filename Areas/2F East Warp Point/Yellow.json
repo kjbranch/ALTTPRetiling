@@ -445,7 +445,8 @@
         "tiles": [ [ 15, 45, 17, 18 ], [ 65, 38, 225, 5 ], [ 65, 38, 226, 227 ], [ 109, 107, 107, 110 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 85, "kind": "door", "tiles": [ [ 26, 18 ] ] } ]
+      "entrances": [ { "destination": 85, "kind": "door", "tiles": [ [ 26, 18 ] ] } ],
+      "secrets": [ { "tile": [ 9, 26 ], "kind": "bomb" }, { "tile": [ 25, 23 ], "kind": "portal" } ]
     },
     {
       "name": "Normalized",

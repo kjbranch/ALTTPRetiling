@@ -445,7 +445,8 @@
         "tiles": [ [ 15, 45, 45, 14 ], [ 65, 40, 40, 16 ], [ 240, 45, 45, 37 ], [ 109, 107, 107, 127 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 15, "kind": "door", "tiles": [ [ 27, 22 ] ], "exit_offset": [ 8, -8 ], "door": "wooden" } ]
+      "entrances": [ { "destination": 15, "kind": "door", "tiles": [ [ 27, 22 ] ], "exit_offset": [ 8, -8 ], "door": "wooden" } ],
+      "secrets": [ { "tile": [ 21, 14 ], "kind": "random_pack" } ]
     },
     {
       "name": "Normalized",
