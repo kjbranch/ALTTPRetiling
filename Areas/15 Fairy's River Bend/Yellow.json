@@ -446,7 +446,15 @@
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
       "entrances": [ { "destination": 56, "kind": "door", "tiles": [ [ 10, 5 ] ], "exit_offset": [ 8, -8 ] }, { "destination": 124, "kind": "pit", "tiles": [ [ 4, 7 ] ] } ],
-      "secrets": [ { "tile": [ 4, 15 ], "kind": "hole" }, { "tile": [ 8, 7 ], "kind": "bomb" } ]
+      "secrets": [ { "tile": [ 4, 15 ], "kind": "hole" }, { "tile": [ 8, 7 ], "kind": "bomb" } ],
+      "sprites": [ { "tile": [ 11, 23 ], "kind": "blue_guard" }, { "tile": [ 17, 9 ], "kind": "whirlpool" }, { "tile": [ 22, 14 ], "kind": "blue_guard" }, { "tile": [ 27, 15 ], "kind": "fairy" } ],
+      "sprites_after_agahnim": [
+        { "tile": [ 4, 26 ], "kind": "apple" },
+        { "tile": [ 11, 23 ], "kind": "red_spear_guard" },
+        { "tile": [ 17, 9 ], "kind": "whirlpool" },
+        { "tile": [ 22, 14 ], "kind": "charging_guard" },
+        { "tile": [ 27, 15 ], "kind": "fairy" }
+      ]
     },
     {
       "name": "Normalized",

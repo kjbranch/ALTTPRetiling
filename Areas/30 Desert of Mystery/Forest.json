@@ -1752,7 +1752,54 @@
         { "destination": 77, "kind": "door", "tiles": [ [ 50, 18 ] ] },
         { "destination": 114, "kind": "door", "tiles": [ [ 44, 6 ] ] }
       ],
-      "secrets": [ { "tile": [ 3, 40 ], "kind": "heart" }, { "tile": [ 10, 59 ], "kind": "portal" }, { "tile": [ 40, 20 ], "kind": "random_pack" }, { "tile": [ 44, 6 ], "kind": "stairs" } ]
+      "secrets": [ { "tile": [ 3, 40 ], "kind": "heart" }, { "tile": [ 10, 59 ], "kind": "portal" }, { "tile": [ 40, 20 ], "kind": "random_pack" }, { "tile": [ 44, 6 ], "kind": "stairs" } ],
+      "sprites": [
+        { "tile": [ 6, 42 ], "kind": "heart_piece" },
+        { "tile": [ 7, 41 ], "kind": "vulture" },
+        { "tile": [ 10, 48 ], "kind": "geldman" },
+        { "tile": [ 14, 28 ], "kind": "desert_statue" },
+        { "tile": [ 15, 41 ], "kind": "geldman" },
+        { "tile": [ 18, 20 ], "kind": "desert_statue" },
+        { "tile": [ 18, 25 ], "kind": "pedestal_plaque" },
+        { "tile": [ 20, 53 ], "kind": "geldman" },
+        { "tile": [ 22, 28 ], "kind": "desert_statue" },
+        { "tile": [ 27, 44 ], "kind": "geldman" },
+        { "tile": [ 29, 38 ], "kind": "geldman" },
+        { "tile": [ 32, 44 ], "kind": "geldman" },
+        { "tile": [ 34, 28 ], "kind": "vulture" },
+        { "tile": [ 34, 36 ], "kind": "geldman" },
+        { "tile": [ 35, 50 ], "kind": "geldman" },
+        { "tile": [ 39, 25 ], "kind": "geldman" },
+        { "tile": [ 41, 37 ], "kind": "landmine" },
+        { "tile": [ 42, 31 ], "kind": "geldman" },
+        { "tile": [ 45, 59 ], "kind": "landmine" },
+        { "tile": [ 48, 50 ], "kind": "landmine" },
+        { "tile": [ 52, 51 ], "kind": "vulture" },
+        { "tile": [ 54, 33 ], "kind": "landmine" },
+        { "tile": [ 55, 43 ], "kind": "medallion_tablet" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 6, 42 ], "kind": "heart_piece" },
+        { "tile": [ 7, 41 ], "kind": "vulture" },
+        { "tile": [ 10, 48 ], "kind": "geldman" },
+        { "tile": [ 12, 35 ], "kind": "landmine" },
+        { "tile": [ 14, 28 ], "kind": "desert_statue" },
+        { "tile": [ 15, 41 ], "kind": "geldman" },
+        { "tile": [ 18, 20 ], "kind": "desert_statue" },
+        { "tile": [ 18, 25 ], "kind": "pedestal_plaque" },
+        { "tile": [ 20, 53 ], "kind": "geldman" },
+        { "tile": [ 22, 28 ], "kind": "desert_statue" },
+        { "tile": [ 27, 44 ], "kind": "geldman" },
+        { "tile": [ 29, 38 ], "kind": "geldman" },
+        { "tile": [ 34, 28 ], "kind": "vulture" },
+        { "tile": [ 34, 36 ], "kind": "geldman" },
+        { "tile": [ 35, 50 ], "kind": "geldman" },
+        { "tile": [ 39, 25 ], "kind": "geldman" },
+        { "tile": [ 40, 42 ], "kind": "geldman" },
+        { "tile": [ 42, 31 ], "kind": "geldman" },
+        { "tile": [ 52, 51 ], "kind": "vulture" },
+        { "tile": [ 55, 43 ], "kind": "medallion_tablet" }
+      ]
     }
   ]
 }

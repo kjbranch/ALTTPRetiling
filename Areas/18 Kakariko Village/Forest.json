@@ -1779,6 +1779,35 @@
         { "tile": [ 55, 43 ], "kind": "random_pack" },
         { "tile": [ 60, 21 ], "kind": "random_pack" },
         { "tile": [ 61, 21 ], "kind": "bomb" }
+      ],
+      "sprites": [
+        { "tile": [ 12, 23 ], "kind": "position_marker" },
+        { "tile": [ 14, 28 ], "kind": "old_snitch" },
+        { "tile": [ 22, 53 ], "kind": "cucco" },
+        { "tile": [ 24, 10 ], "kind": "fairy" },
+        { "tile": [ 24, 22 ], "kind": "bottle_merchant" },
+        { "tile": [ 24, 49 ], "kind": "kakariko_kid" },
+        { "tile": [ 24, 54 ], "kind": "cucco" },
+        { "tile": [ 25, 44 ], "kind": "sweeping_lady" },
+        { "tile": [ 29, 46 ], "kind": "running_boy" },
+        { "tile": [ 32, 24 ], "kind": "flute_quest" },
+        { "tile": [ 51, 32 ], "kind": "young_snitch" },
+        { "tile": [ 52, 27 ], "kind": "position_marker" },
+        { "tile": [ 54, 51 ], "kind": "blue_rupee" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 7, 28 ], "kind": "blue_guard" },
+        { "tile": [ 18, 8 ], "kind": "blue_guard" },
+        { "tile": [ 18, 46 ], "kind": "blue_guard" },
+        { "tile": [ 20, 52 ], "kind": "cucco" },
+        { "tile": [ 22, 53 ], "kind": "cucco" },
+        { "tile": [ 24, 10 ], "kind": "red_rupee" },
+        { "tile": [ 24, 22 ], "kind": "bottle_merchant" },
+        { "tile": [ 32, 24 ], "kind": "flute_quest" },
+        { "tile": [ 32, 46 ], "kind": "blue_guard" },
+        { "tile": [ 53, 11 ], "kind": "blue_guard" },
+        { "tile": [ 54, 51 ], "kind": "bee" },
+        { "tile": [ 57, 34 ], "kind": "red_spear_guard" }
       ]
     },
     {

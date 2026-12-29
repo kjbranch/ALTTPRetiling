@@ -454,6 +454,15 @@
         { "tile": [ 15, 27 ], "kind": "random_pack" },
         { "tile": [ 20, 14 ], "kind": "heart" },
         { "tile": [ 24, 7 ], "kind": "bombable_entrance" }
+      ],
+      "sprites": [
+        { "tile": [ 10, 18 ], "kind": "pikit" },
+        { "tile": [ 11, 13 ], "kind": "moblin" },
+        { "tile": [ 14, 20 ], "kind": "apple" },
+        { "tile": [ 16, 17 ], "kind": "green_zirro" },
+        { "tile": [ 17, 23 ], "kind": "moblin" },
+        { "tile": [ 21, 17 ], "kind": "moblin" },
+        { "tile": [ 23, 14 ], "kind": "rupee_pull" }
       ]
     }
   ]

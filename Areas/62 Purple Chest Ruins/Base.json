@@ -453,6 +453,14 @@
         { "tile": [ 9, 27 ], "kind": "green_rupee" },
         { "tile": [ 11, 25 ], "kind": "green_rupee" },
         { "tile": [ 20, 8 ], "kind": "random_pack" }
+      ],
+      "sprites": [
+        { "tile": [ 9, 22 ], "kind": "cucco" },
+        { "tile": [ 13, 5 ], "kind": "purple_chest" },
+        { "tile": [ 17, 19 ], "kind": "cucco" },
+        { "tile": [ 17, 23 ], "kind": "cucco" },
+        { "tile": [ 19, 17 ], "kind": "cucco" },
+        { "tile": [ 21, 21 ], "kind": "cucco" }
       ]
     },
     {

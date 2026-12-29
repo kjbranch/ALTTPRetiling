@@ -445,7 +445,21 @@
         "tiles": [ [ 49, 43, 17, 18 ], [ 97, 112, 38, 18 ], [ 8, 16, 17, 18 ], [ 109, 107, 107, 110 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "secrets": [ { "tile": [ 14, 28 ], "kind": "heart" } ]
+      "secrets": [ { "tile": [ 14, 28 ], "kind": "heart" } ],
+      "sprites": [
+        { "tile": [ 8, 22 ], "kind": "buzzblob" },
+        { "tile": [ 13, 11 ], "kind": "buzzblob" },
+        { "tile": [ 22, 12 ], "kind": "buzzblob" },
+        { "tile": [ 23, 10 ], "kind": "buzzblob" },
+        { "tile": [ 24, 8 ], "kind": "buzzblob" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 8, 22 ], "kind": "buzzblob" },
+        { "tile": [ 13, 11 ], "kind": "charging_guard" },
+        { "tile": [ 22, 12 ], "kind": "buzzblob" },
+        { "tile": [ 23, 10 ], "kind": "buzzblob" },
+        { "tile": [ 24, 8 ], "kind": "buzzblob" }
+      ]
     },
     {
       "name": "Normalized",

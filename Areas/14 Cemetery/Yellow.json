@@ -457,6 +457,21 @@
         { "tile": [ 9, 9 ], "kind": "green_rupee" },
         { "tile": [ 14, 14 ], "kind": "bee" },
         { "tile": [ 28, 15 ], "kind": "random_pack" }
+      ],
+      "sprites": [
+        { "tile": [ 8, 12 ], "kind": "medusa" },
+        { "tile": [ 17, 25 ], "kind": "green_guard" },
+        { "tile": [ 18, 14 ], "kind": "medusa" },
+        { "tile": [ 21, 17 ], "kind": "red_javelin_guard" },
+        { "tile": [ 23, 17 ], "kind": "medusa" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 8, 16 ], "kind": "poe" },
+        { "tile": [ 13, 13 ], "kind": "poe" },
+        { "tile": [ 17, 25 ], "kind": "blue_guard" },
+        { "tile": [ 19, 20 ], "kind": "poe" },
+        { "tile": [ 20, 17 ], "kind": "poe" },
+        { "tile": [ 25, 15 ], "kind": "poe" }
       ]
     },
     {

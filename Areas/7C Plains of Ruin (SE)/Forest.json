@@ -445,7 +445,15 @@
         "tiles": [ [ 10, 10, 10, 12 ], [ 10, 0, 3, 12 ], [ 10, 2, 4, 19 ], [ 0, 5, 4, 10 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "secrets": [ { "tile": [ 10, 14 ], "kind": "random_pack" }, { "tile": [ 11, 6 ], "kind": "heart" }, { "tile": [ 12, 13 ], "kind": "heart" }, { "tile": [ 20, 5 ], "kind": "bomb" } ]
+      "secrets": [ { "tile": [ 10, 14 ], "kind": "random_pack" }, { "tile": [ 11, 6 ], "kind": "heart" }, { "tile": [ 12, 13 ], "kind": "heart" }, { "tile": [ 20, 5 ], "kind": "bomb" } ],
+      "sprites": [
+        { "tile": [ 3, 5 ], "kind": "stal" },
+        { "tile": [ 7, 6 ], "kind": "blue_guard" },
+        { "tile": [ 15, 6 ], "kind": "rupee_pull" },
+        { "tile": [ 17, 17 ], "kind": "hinox" },
+        { "tile": [ 22, 25 ], "kind": "ropa" },
+        { "tile": [ 24, 21 ], "kind": "ropa" }
+      ]
     }
   ]
 }

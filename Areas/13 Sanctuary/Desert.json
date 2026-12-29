@@ -453,6 +453,13 @@
         { "tile": [ 20, 17 ], "kind": "random_pack" },
         { "tile": [ 26, 16 ], "kind": "random_pack" },
         { "tile": [ 27, 19 ], "kind": "random_pack" }
+      ],
+      "sprites": [ { "tile": [ 17, 23 ], "kind": "green_guard" }, { "tile": [ 24, 9 ], "kind": "apple" } ],
+      "sprites_after_agahnim": [
+        { "tile": [ 7, 12 ], "kind": "eight_bombs" },
+        { "tile": [ 13, 23 ], "kind": "blue_guard" },
+        { "tile": [ 18, 26 ], "kind": "blue_guard" },
+        { "tile": [ 24, 9 ], "kind": "bee" }
       ]
     },
     {

@@ -1765,6 +1765,28 @@
         { "tile": [ 53, 6 ], "kind": "green_rupee" },
         { "tile": [ 56, 10 ], "kind": "bee" },
         { "tile": [ 57, 11 ], "kind": "random_pack" }
+      ],
+      "sprites": [
+        { "tile": [ 10, 30 ], "kind": "ropa" },
+        { "tile": [ 10, 33 ], "kind": "ropa" },
+        { "tile": [ 11, 40 ], "kind": "pikit" },
+        { "tile": [ 14, 56 ], "kind": "ropa" },
+        { "tile": [ 17, 56 ], "kind": "ropa" },
+        { "tile": [ 18, 17 ], "kind": "ropa" },
+        { "tile": [ 26, 7 ], "kind": "ropa" },
+        { "tile": [ 26, 37 ], "kind": "ropa" },
+        { "tile": [ 26, 57 ], "kind": "ropa" },
+        { "tile": [ 30, 48 ], "kind": "ropa" },
+        { "tile": [ 35, 22 ], "kind": "ropa" },
+        { "tile": [ 40, 55 ], "kind": "pikit" },
+        { "tile": [ 41, 20 ], "kind": "ropa" },
+        { "tile": [ 45, 33 ], "kind": "ropa" },
+        { "tile": [ 47, 9 ], "kind": "ropa" },
+        { "tile": [ 49, 10 ], "kind": "snapdragon" },
+        { "tile": [ 50, 40 ], "kind": "ropa" },
+        { "tile": [ 51, 11 ], "kind": "ropa" },
+        { "tile": [ 55, 50 ], "kind": "ropa" },
+        { "tile": [ 57, 23 ], "kind": "pikit" }
       ]
     },
     {

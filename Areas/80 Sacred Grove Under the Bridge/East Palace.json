@@ -1301,6 +1301,16 @@
       "entrances": [
         { "destination": 384, "kind": "return", "tiles": [ [ 8, 31 ] ], "direction": "down" },
         { "destination": 385, "kind": "return", "tiles": [ [ 31, 6 ], [ 31, 7 ], [ 31, 8 ], [ 31, 9 ], [ 31, 10 ], [ 31, 11 ], [ 31, 12 ] ], "direction": "right" }
+      ],
+      "sprites": [
+        { "tile": [ 0, 22 ], "kind": "lost_woods_bird" },
+        { "tile": [ 2, 24 ], "kind": "lost_woods_squirrel" },
+        { "tile": [ 7, 8 ], "kind": "master_sword" },
+        { "tile": [ 7, 10 ], "kind": "pedestal_plaque" },
+        { "tile": [ 14, 26 ], "kind": "lost_woods_bird" },
+        { "tile": [ 15, 20 ], "kind": "lost_woods_squirrel" },
+        { "tile": [ 15, 27 ], "kind": "lost_woods_squirrel" },
+        { "tile": [ 22, 4 ], "kind": "hobo" }
       ]
     }
   ]

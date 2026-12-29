@@ -445,7 +445,20 @@
         "tiles": [ [ 17, 18, 15, 45 ], [ 38, 18, 17, 38 ], [ 141, 142, 65, 65 ], [ 140, 143, 85, 7 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "secrets": [ { "tile": [ 10, 22 ], "kind": "hoarder" }, { "tile": [ 20, 5 ], "kind": "portal" } ]
+      "secrets": [ { "tile": [ 10, 22 ], "kind": "hoarder" }, { "tile": [ 20, 5 ], "kind": "portal" } ],
+      "sprites": [
+        { "tile": [ 9, 14 ], "kind": "blue_archer" },
+        { "tile": [ 21, 11 ], "kind": "green_bush_guard" },
+        { "tile": [ 23, 18 ], "kind": "whirlpool" },
+        { "tile": [ 26, 27 ], "kind": "octorok" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 18, 22 ], "kind": "octorok" },
+        { "tile": [ 19, 6 ], "kind": "octorok" },
+        { "tile": [ 20, 11 ], "kind": "four_way_octorok" },
+        { "tile": [ 23, 18 ], "kind": "whirlpool" },
+        { "tile": [ 26, 27 ], "kind": "octorok" }
+      ]
     },
     {
       "name": "Normalized",

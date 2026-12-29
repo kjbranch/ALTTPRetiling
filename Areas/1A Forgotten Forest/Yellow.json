@@ -445,7 +445,22 @@
         "tiles": [ [ 17, 16, 17, 98 ], [ 111, 93, 85, 98 ], [ 111, 93, 77, 100 ], [ 116, 127, 24, 87 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "secrets": [ { "tile": [ 12, 21 ], "kind": "bomb" }, { "tile": [ 21, 9 ], "kind": "bee" }, { "tile": [ 21, 27 ], "kind": "random_pack" } ]
+      "secrets": [ { "tile": [ 12, 21 ], "kind": "bomb" }, { "tile": [ 21, 9 ], "kind": "bee" }, { "tile": [ 21, 27 ], "kind": "random_pack" } ],
+      "sprites": [
+        { "tile": [ 10, 24 ], "kind": "heart" },
+        { "tile": [ 12, 14 ], "kind": "green_guard" },
+        { "tile": [ 13, 17 ], "kind": "fairy" },
+        { "tile": [ 15, 24 ], "kind": "red_spear_guard" },
+        { "tile": [ 20, 12 ], "kind": "blue_guard" },
+        { "tile": [ 23, 23 ], "kind": "blue_rupee" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 10, 24 ], "kind": "heart" },
+        { "tile": [ 12, 14 ], "kind": "blue_guard" },
+        { "tile": [ 13, 17 ], "kind": "fairy" },
+        { "tile": [ 15, 8 ], "kind": "blue_guard" },
+        { "tile": [ 15, 24 ], "kind": "charging_guard" }
+      ]
     },
     {
       "name": "Normalized",

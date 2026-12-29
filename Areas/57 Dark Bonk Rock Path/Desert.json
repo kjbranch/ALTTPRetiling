@@ -445,7 +445,16 @@
         "tiles": [ [ 37, 33, 20, 12 ], [ 106, 128, 4, 12 ], [ 4, 19, 20, 12 ], [ 30, 31, 31, 2 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "secrets": [ { "tile": [ 14, 28 ], "kind": "heart" }, { "tile": [ 16, 28 ], "kind": "heart" } ]
+      "secrets": [ { "tile": [ 14, 28 ], "kind": "heart" }, { "tile": [ 16, 28 ], "kind": "heart" } ],
+      "sprites": [
+        { "tile": [ 12, 4 ], "kind": "zora" },
+        { "tile": [ 13, 27 ], "kind": "octorok" },
+        { "tile": [ 14, 14 ], "kind": "octorok" },
+        { "tile": [ 14, 16 ], "kind": "stal" },
+        { "tile": [ 14, 26 ], "kind": "octorok" },
+        { "tile": [ 22, 8 ], "kind": "octorok" },
+        { "tile": [ 24, 10 ], "kind": "octorok" }
+      ]
     },
     {
       "name": "Normalized",

@@ -457,6 +457,13 @@
         { "tile": [ 25, 22 ], "kind": "green_rupee" },
         { "tile": [ 26, 17 ], "kind": "green_rupee" },
         { "tile": [ 26, 25 ], "kind": "green_rupee" }
+      ],
+      "sprites": [
+        { "tile": [ 11, 15 ], "kind": "hinox" },
+        { "tile": [ 14, 25 ], "kind": "moblin" },
+        { "tile": [ 15, 8 ], "kind": "moblin" },
+        { "tile": [ 18, 13 ], "kind": "stal" },
+        { "tile": [ 21, 12 ], "kind": "moblin" }
       ]
     },
     {

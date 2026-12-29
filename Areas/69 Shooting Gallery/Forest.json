@@ -453,7 +453,8 @@
         { "tile": [ 19, 18 ], "kind": "green_rupee" },
         { "tile": [ 19, 19 ], "kind": "green_rupee" },
         { "tile": [ 20, 14 ], "kind": "random_pack" }
-      ]
+      ],
+      "sprites": [ { "tile": [ 6, 9 ], "kind": "smithy" } ]
     }
   ]
 }

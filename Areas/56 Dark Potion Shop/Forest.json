@@ -454,6 +454,13 @@
         { "tile": [ 19, 18 ], "kind": "green_rupee" },
         { "tile": [ 19, 19 ], "kind": "green_rupee" },
         { "tile": [ 19, 20 ], "kind": "green_rupee" }
+      ],
+      "sprites": [
+        { "tile": [ 4, 14 ], "kind": "bee" },
+        { "tile": [ 5, 26 ], "kind": "ropa" },
+        { "tile": [ 10, 6 ], "kind": "zora" },
+        { "tile": [ 17, 23 ], "kind": "ropa" },
+        { "tile": [ 19, 10 ], "kind": "zora" }
       ]
     }
   ]

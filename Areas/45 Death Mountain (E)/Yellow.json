@@ -1754,7 +1754,8 @@
         { "destination": 59, "kind": "door", "tiles": [ [ 44, 3 ] ], "exit_offset": [ 8, 8 ] },
         { "destination": 88, "kind": "door", "tiles": [ [ 58, 36 ] ] }
       ],
-      "secrets": [ { "tile": [ 44, 39 ], "kind": "bomb" }, { "tile": [ 45, 40 ], "kind": "bomb" }, { "tile": [ 52, 16 ], "kind": "stairs" } ]
+      "secrets": [ { "tile": [ 44, 39 ], "kind": "bomb" }, { "tile": [ 45, 40 ], "kind": "bomb" }, { "tile": [ 52, 16 ], "kind": "stairs" } ],
+      "sprites": [ { "tile": [ 6, 12 ], "kind": "lynel" }, { "tile": [ 29, 14 ], "kind": "lynel" }, { "tile": [ 32, 11 ], "kind": "lynel" } ]
     },
     {
       "name": "Normalized",

@@ -463,6 +463,13 @@
         { "tile": [ 27, 15 ], "kind": "bee" },
         { "tile": [ 27, 19 ], "kind": "green_rupee" },
         { "tile": [ 28, 11 ], "kind": "random_pack" }
+      ],
+      "sprites": [
+        { "tile": [ 6, 11 ], "kind": "stal" },
+        { "tile": [ 8, 13 ], "kind": "ropa" },
+        { "tile": [ 13, 21 ], "kind": "moblin" },
+        { "tile": [ 21, 12 ], "kind": "hinox" },
+        { "tile": [ 22, 24 ], "kind": "snapdragon" }
       ]
     },
     {

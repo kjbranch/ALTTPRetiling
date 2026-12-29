@@ -446,7 +446,16 @@
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
       "entrances": [ { "destination": 81, "kind": "door", "tiles": [ [ 3, 18 ] ] } ],
-      "secrets": [ { "tile": [ 14, 11 ], "kind": "bomb" }, { "tile": [ 15, 10 ], "kind": "bomb" }, { "tile": [ 21, 10 ], "kind": "random_pack" } ]
+      "secrets": [ { "tile": [ 14, 11 ], "kind": "bomb" }, { "tile": [ 15, 10 ], "kind": "bomb" }, { "tile": [ 21, 10 ], "kind": "random_pack" } ],
+      "sprites": [ { "tile": [ 11, 11 ], "kind": "blue_guard" }, { "tile": [ 18, 11 ], "kind": "blue_guard" }, { "tile": [ 25, 18 ], "kind": "fairy" }, { "tile": [ 26, 9 ], "kind": "heart" } ],
+      "sprites_after_agahnim": [
+        { "tile": [ 8, 21 ], "kind": "landmine" },
+        { "tile": [ 11, 12 ], "kind": "green_guard" },
+        { "tile": [ 18, 12 ], "kind": "blue_guard" },
+        { "tile": [ 19, 16 ], "kind": "green_guard" },
+        { "tile": [ 25, 18 ], "kind": "four_bombs" },
+        { "tile": [ 26, 9 ], "kind": "heart" }
+      ]
     },
     {
       "name": "Normalized",

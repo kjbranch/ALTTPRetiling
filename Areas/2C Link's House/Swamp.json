@@ -455,7 +455,9 @@
         { "tile": [ 15, 17 ], "kind": "green_rupee" },
         { "tile": [ 26, 21 ], "kind": "heart" },
         { "tile": [ 27, 23 ], "kind": "green_rupee" }
-      ]
+      ],
+      "sprites": [ { "tile": [ 9, 25 ], "kind": "blue_guard" }, { "tile": [ 24, 20 ], "kind": "green_guard" } ],
+      "sprites_after_agahnim": [ { "tile": [ 9, 25 ], "kind": "blue_guard" }, { "tile": [ 24, 20 ], "kind": "blue_guard" } ]
     }
   ]
 }

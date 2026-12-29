@@ -455,7 +455,8 @@
         { "tile": [ 15, 10 ], "kind": "random_pack" },
         { "tile": [ 15, 11 ], "kind": "random_pack" },
         { "tile": [ 19, 12 ], "kind": "bee" }
-      ]
+      ],
+      "sprites": [ { "tile": [ 11, 23 ], "kind": "ropa" }, { "tile": [ 16, 13 ], "kind": "blue_guard" }, { "tile": [ 19, 14 ], "kind": "blue_guard" } ]
     },
     {
       "name": "Normalized",

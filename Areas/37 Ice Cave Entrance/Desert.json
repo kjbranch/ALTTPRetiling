@@ -450,7 +450,22 @@
         { "destination": 111, "kind": "door", "tiles": [ [ 6, 8 ] ] },
         { "destination": 132, "kind": "door", "tiles": [ [ 4, 4 ] ] }
       ],
-      "secrets": [ { "tile": [ 4, 5 ], "kind": "bombable_entrance" }, { "tile": [ 6, 8 ], "kind": "stairs" }, { "tile": [ 21, 7 ], "kind": "bomb" } ]
+      "secrets": [ { "tile": [ 4, 5 ], "kind": "bombable_entrance" }, { "tile": [ 6, 8 ], "kind": "stairs" }, { "tile": [ 21, 7 ], "kind": "bomb" } ],
+      "sprites": [
+        { "tile": [ 8, 8 ], "kind": "crab" },
+        { "tile": [ 12, 21 ], "kind": "raven" },
+        { "tile": [ 15, 11 ], "kind": "crab" },
+        { "tile": [ 16, 8 ], "kind": "crab" },
+        { "tile": [ 18, 25 ], "kind": "zora" },
+        { "tile": [ 22, 17 ], "kind": "crab" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 8, 8 ], "kind": "crab" },
+        { "tile": [ 15, 11 ], "kind": "crab" },
+        { "tile": [ 16, 8 ], "kind": "crab" },
+        { "tile": [ 18, 25 ], "kind": "zora" },
+        { "tile": [ 22, 17 ], "kind": "crab" }
+      ]
     },
     {
       "name": "Normalized",

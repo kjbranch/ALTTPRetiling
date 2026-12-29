@@ -446,7 +446,15 @@
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
       "entrances": [ { "destination": 37, "kind": "door", "tiles": [ [ 23, 14 ] ], "exit_offset": [ 8, -8 ] } ],
-      "secrets": [ { "tile": [ 11, 13 ], "kind": "random_pack" }, { "tile": [ 13, 12 ], "kind": "random_pack" }, { "tile": [ 16, 8 ], "kind": "heart" } ]
+      "secrets": [ { "tile": [ 11, 13 ], "kind": "random_pack" }, { "tile": [ 13, 12 ], "kind": "random_pack" }, { "tile": [ 16, 8 ], "kind": "heart" } ],
+      "sprites": [
+        { "tile": [ 10, 16 ], "kind": "stal" },
+        { "tile": [ 13, 15 ], "kind": "moblin" },
+        { "tile": [ 18, 6 ], "kind": "blue_zirro" },
+        { "tile": [ 19, 20 ], "kind": "moblin" },
+        { "tile": [ 22, 10 ], "kind": "pikit" },
+        { "tile": [ 22, 24 ], "kind": "ropa" }
+      ]
     },
     {
       "name": "Drained",

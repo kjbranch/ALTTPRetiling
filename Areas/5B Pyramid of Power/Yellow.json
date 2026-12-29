@@ -3460,6 +3460,19 @@
         { "tile": [ 45, 59 ], "kind": "green_rupee" },
         { "tile": [ 48, 60 ], "kind": "green_rupee" },
         { "tile": [ 57, 60 ], "kind": "bee" }
+      ],
+      "sprites": [
+        { "tile": [ 12, 42 ], "kind": "moblin" },
+        { "tile": [ 15, 39 ], "kind": "moblin" },
+        { "tile": [ 19, 36 ], "kind": "rupee_pull" },
+        { "tile": [ 21, 23 ], "kind": "ropa" },
+        { "tile": [ 23, 42 ], "kind": "fairy" },
+        { "tile": [ 30, 44 ], "kind": "hinox" },
+        { "tile": [ 33, 44 ], "kind": "hinox" },
+        { "tile": [ 48, 41 ], "kind": "moblin" },
+        { "tile": [ 50, 39 ], "kind": "moblin" },
+        { "tile": [ 52, 18 ], "kind": "heart_piece" },
+        { "tile": [ 52, 37 ], "kind": "snapdragon" }
       ]
     },
     {

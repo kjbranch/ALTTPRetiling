@@ -445,7 +445,16 @@
         "tiles": [ [ 22, 22, 127, 127 ], [ 96, 104, 99, 106 ], [ 105, 100, 108, 32 ], [ 98, 101, 99, 3 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "secrets": [ { "tile": [ 4, 15 ], "kind": "random_pack" }, { "tile": [ 5, 7 ], "kind": "bomb" } ]
+      "secrets": [ { "tile": [ 4, 15 ], "kind": "random_pack" }, { "tile": [ 5, 7 ], "kind": "bomb" } ],
+      "sprites": [
+        { "tile": [ 7, 23 ], "kind": "hinox" },
+        { "tile": [ 10, 26 ], "kind": "bee" },
+        { "tile": [ 17, 9 ], "kind": "whirlpool" },
+        { "tile": [ 22, 14 ], "kind": "hinox" },
+        { "tile": [ 24, 14 ], "kind": "stal" },
+        { "tile": [ 26, 27 ], "kind": "ropa" },
+        { "tile": [ 27, 15 ], "kind": "blue_rupee" }
+      ]
     },
     {
       "name": "Normalized",

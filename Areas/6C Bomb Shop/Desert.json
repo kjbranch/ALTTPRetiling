@@ -457,6 +457,13 @@
         { "tile": [ 26, 21 ], "kind": "random_pack" },
         { "tile": [ 27, 22 ], "kind": "random_pack" },
         { "tile": [ 28, 23 ], "kind": "random_pack" }
+      ],
+      "sprites": [
+        { "tile": [ 9, 25 ], "kind": "ropa" },
+        { "tile": [ 20, 13 ], "kind": "moblin" },
+        { "tile": [ 20, 22 ], "kind": "hinox" },
+        { "tile": [ 21, 6 ], "kind": "snapdragon" },
+        { "tile": [ 21, 10 ], "kind": "moblin" }
       ]
     },
     {

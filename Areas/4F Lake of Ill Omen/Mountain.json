@@ -451,7 +451,8 @@
         { "tile": [ 25, 16 ], "kind": "heart" },
         { "tile": [ 25, 20 ], "kind": "heart" },
         { "tile": [ 26, 13 ], "kind": "bomb" }
-      ]
+      ],
+      "sprites": [ { "tile": [ 4, 11 ], "kind": "catfish" }, { "tile": [ 24, 13 ], "kind": "stal" }, { "tile": [ 25, 8 ], "kind": "zora" }, { "tile": [ 26, 17 ], "kind": "ropa" } ]
     }
   ]
 }

@@ -1760,6 +1760,36 @@
         { "tile": [ 55, 50 ], "kind": "random_pack" },
         { "tile": [ 57, 48 ], "kind": "bomb" },
         { "tile": [ 57, 52 ], "kind": "bomb" }
+      ],
+      "sprites": [
+        { "tile": [ 0, 0 ], "kind": "boulder_spawner" },
+        { "tile": [ 6, 54 ], "kind": "deadrock" },
+        { "tile": [ 10, 53 ], "kind": "deadrock" },
+        { "tile": [ 11, 4 ], "kind": "medallion_tablet" },
+        { "tile": [ 13, 59 ], "kind": "deadrock" },
+        { "tile": [ 18, 59 ], "kind": "position_marker" },
+        { "tile": [ 34, 22 ], "kind": "heart_piece" },
+        { "tile": [ 39, 12 ], "kind": "deadrock" },
+        { "tile": [ 44, 45 ], "kind": "deadrock" },
+        { "tile": [ 47, 52 ], "kind": "deadrock" },
+        { "tile": [ 52, 51 ], "kind": "deadrock" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 0, 0 ], "kind": "boulder_spawner" },
+        { "tile": [ 6, 54 ], "kind": "deadrock" },
+        { "tile": [ 10, 53 ], "kind": "deadrock" },
+        { "tile": [ 11, 4 ], "kind": "medallion_tablet" },
+        { "tile": [ 13, 59 ], "kind": "deadrock" },
+        { "tile": [ 16, 26 ], "kind": "tektite" },
+        { "tile": [ 18, 59 ], "kind": "position_marker" },
+        { "tile": [ 26, 30 ], "kind": "tektite" },
+        { "tile": [ 34, 22 ], "kind": "heart_piece" },
+        { "tile": [ 39, 12 ], "kind": "deadrock" },
+        { "tile": [ 40, 25 ], "kind": "tektite" },
+        { "tile": [ 44, 21 ], "kind": "tektite" },
+        { "tile": [ 44, 45 ], "kind": "deadrock" },
+        { "tile": [ 47, 52 ], "kind": "deadrock" },
+        { "tile": [ 52, 51 ], "kind": "deadrock" }
       ]
     },
     {

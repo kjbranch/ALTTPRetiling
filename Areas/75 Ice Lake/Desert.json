@@ -1745,7 +1745,31 @@
         ]
       },
       "entrances": [ { "destination": 45, "kind": "door", "tiles": [ [ 43, 28 ] ], "exit_offset": [ 8, -8 ] }, { "destination": 96, "kind": "door", "tiles": [ [ 5, 12 ] ] } ],
-      "secrets": [ { "tile": [ 8, 24 ], "kind": "random_pack" }, { "tile": [ 12, 5 ], "kind": "heart" } ]
+      "secrets": [ { "tile": [ 8, 24 ], "kind": "random_pack" }, { "tile": [ 12, 5 ], "kind": "heart" } ],
+      "sprites": [
+        { "tile": [ 7, 19 ], "kind": "octorok" },
+        { "tile": [ 8, 57 ], "kind": "ropa" },
+        { "tile": [ 9, 7 ], "kind": "blue_guard" },
+        { "tile": [ 9, 23 ], "kind": "pikit" },
+        { "tile": [ 10, 5 ], "kind": "stal" },
+        { "tile": [ 10, 53 ], "kind": "blue_zirro" },
+        { "tile": [ 11, 9 ], "kind": "blue_guard" },
+        { "tile": [ 20, 40 ], "kind": "green_zirro" },
+        { "tile": [ 22, 46 ], "kind": "pikit" },
+        { "tile": [ 24, 22 ], "kind": "green_zirro" },
+        { "tile": [ 25, 50 ], "kind": "green_zirro" },
+        { "tile": [ 27, 34 ], "kind": "zora" },
+        { "tile": [ 27, 57 ], "kind": "zora" },
+        { "tile": [ 41, 17 ], "kind": "blue_zirro" },
+        { "tile": [ 42, 38 ], "kind": "pikit" },
+        { "tile": [ 42, 44 ], "kind": "zora" },
+        { "tile": [ 48, 12 ], "kind": "zora" },
+        { "tile": [ 49, 31 ], "kind": "pikit" },
+        { "tile": [ 50, 40 ], "kind": "green_zirro" },
+        { "tile": [ 50, 53 ], "kind": "zora" },
+        { "tile": [ 54, 21 ], "kind": "green_zirro" },
+        { "tile": [ 55, 57 ], "kind": "octorok" }
+      ]
     },
     {
       "name": "Normalized",

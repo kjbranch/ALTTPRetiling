@@ -459,7 +459,23 @@
           ]
         }
       ],
-      "secrets": [ { "tile": [ 8, 14 ], "kind": "random_pack" }, { "tile": [ 11, 13 ], "kind": "bee" } ]
+      "secrets": [ { "tile": [ 8, 14 ], "kind": "random_pack" }, { "tile": [ 11, 13 ], "kind": "bee" } ],
+      "sprites": [
+        { "tile": [ 8, 12 ], "kind": "green_bush_guard" },
+        { "tile": [ 9, 17 ], "kind": "bush_hoarder" },
+        { "tile": [ 11, 24 ], "kind": "octorok" },
+        { "tile": [ 14, 15 ], "kind": "raven" },
+        { "tile": [ 20, 15 ], "kind": "octorok" },
+        { "tile": [ 20, 21 ], "kind": "four_way_octorok" },
+        { "tile": [ 22, 23 ], "kind": "crab" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 8, 10 ], "kind": "blue_guard" },
+        { "tile": [ 9, 17 ], "kind": "charging_guard" },
+        { "tile": [ 11, 9 ], "kind": "raven" },
+        { "tile": [ 20, 15 ], "kind": "octorok" },
+        { "tile": [ 20, 21 ], "kind": "four_way_octorok" }
+      ]
     }
   ]
 }

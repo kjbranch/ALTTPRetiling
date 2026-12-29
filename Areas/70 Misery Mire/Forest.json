@@ -1750,7 +1750,21 @@
         { "destination": 95, "kind": "door", "tiles": [ [ 9, 12 ] ] },
         { "destination": 98, "kind": "door", "tiles": [ [ 50, 18 ] ] }
       ],
-      "secrets": [ { "tile": [ 3, 40 ], "kind": "heart" }, { "tile": [ 3, 41 ], "kind": "heart" } ]
+      "secrets": [ { "tile": [ 3, 40 ], "kind": "heart" }, { "tile": [ 3, 41 ], "kind": "heart" } ],
+      "sprites": [
+        { "tile": [ 7, 40 ], "kind": "raven" },
+        { "tile": [ 16, 39 ], "kind": "swamola" },
+        { "tile": [ 17, 56 ], "kind": "zora" },
+        { "tile": [ 18, 33 ], "kind": "zora" },
+        { "tile": [ 22, 43 ], "kind": "zora" },
+        { "tile": [ 23, 51 ], "kind": "swamola" },
+        { "tile": [ 27, 36 ], "kind": "swamola" },
+        { "tile": [ 30, 46 ], "kind": "zora" },
+        { "tile": [ 33, 27 ], "kind": "raven" },
+        { "tile": [ 35, 43 ], "kind": "zora" },
+        { "tile": [ 39, 44 ], "kind": "swamola" },
+        { "tile": [ 43, 28 ], "kind": "zora" }
+      ]
     },
     {
       "name": "Cutscene phase 1",

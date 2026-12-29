@@ -454,6 +454,19 @@
         { "tile": [ 13, 24 ], "kind": "heart" },
         { "tile": [ 15, 6 ], "kind": "green_rupee" },
         { "tile": [ 24, 6 ], "kind": "stairs" }
+      ],
+      "sprites": [
+        { "tile": [ 16, 23 ], "kind": "green_guard" },
+        { "tile": [ 20, 17 ], "kind": "green_guard" },
+        { "tile": [ 20, 21 ], "kind": "green_guard" },
+        { "tile": [ 22, 13 ], "kind": "fairy" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 8, 6 ], "kind": "blue_guard" },
+        { "tile": [ 16, 23 ], "kind": "blue_guard" },
+        { "tile": [ 20, 17 ], "kind": "blue_guard" },
+        { "tile": [ 20, 21 ], "kind": "blue_guard" },
+        { "tile": [ 22, 13 ], "kind": "fairy" }
       ]
     },
     {

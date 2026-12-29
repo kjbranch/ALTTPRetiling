@@ -1778,6 +1778,23 @@
         { "tile": [ 54, 41 ], "kind": "green_rupee" },
         { "tile": [ 60, 21 ], "kind": "random_pack" },
         { "tile": [ 61, 21 ], "kind": "random_pack" }
+      ],
+      "sprites": [
+        { "tile": [ 7, 28 ], "kind": "blue_guard" },
+        { "tile": [ 13, 39 ], "kind": "thief" },
+        { "tile": [ 18, 46 ], "kind": "moblin" },
+        { "tile": [ 19, 6 ], "kind": "moblin" },
+        { "tile": [ 21, 55 ], "kind": "cucco" },
+        { "tile": [ 22, 52 ], "kind": "cucco" },
+        { "tile": [ 24, 37 ], "kind": "poe" },
+        { "tile": [ 29, 40 ], "kind": "poe" },
+        { "tile": [ 32, 28 ], "kind": "thieves_town_grate" },
+        { "tile": [ 40, 39 ], "kind": "cucco" },
+        { "tile": [ 43, 12 ], "kind": "poe" },
+        { "tile": [ 44, 52 ], "kind": "poe" },
+        { "tile": [ 46, 23 ], "kind": "thief" },
+        { "tile": [ 51, 47 ], "kind": "blue_guard" },
+        { "tile": [ 53, 10 ], "kind": "moblin" }
       ]
     }
   ]

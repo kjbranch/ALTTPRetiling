@@ -3463,7 +3463,8 @@
         { "tile": [ 55, 47 ], "kind": "heart" },
         { "tile": [ 55, 53 ], "kind": "heart" },
         { "tile": [ 58, 50 ], "kind": "heart" }
-      ]
+      ],
+      "sprites": [ { "tile": [ 32, 24 ], "kind": "bully" }, { "tile": [ 47, 12 ], "kind": "waterfall" } ]
     },
     {
       "name": "Cutscene phase 1",

@@ -445,7 +445,15 @@
         "tiles": [ [ 107, 4, 136, 14 ], [ 98, 10, 25, 17 ], [ 102, 10, 10, 12 ], [ 102, 10, 10, 12 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "secrets": [ { "tile": [ 4, 18 ], "kind": "heart" } ]
+      "secrets": [ { "tile": [ 4, 18 ], "kind": "heart" } ],
+      "sprites": [
+        { "tile": [ 5, 17 ], "kind": "hinox" },
+        { "tile": [ 10, 22 ], "kind": "moblin" },
+        { "tile": [ 14, 12 ], "kind": "moblin" },
+        { "tile": [ 15, 10 ], "kind": "stal" },
+        { "tile": [ 19, 7 ], "kind": "moblin" },
+        { "tile": [ 19, 22 ], "kind": "moblin" }
+      ]
     },
     {
       "name": "Normalized",

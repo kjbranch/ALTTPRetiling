@@ -1755,7 +1755,39 @@
         { "destination": 79, "kind": "door", "tiles": [ [ 55, 22 ] ] },
         { "destination": 80, "kind": "door", "tiles": [ [ 55, 36 ] ] }
       ],
-      "secrets": [ { "tile": [ 37, 58 ], "kind": "portal" } ]
+      "secrets": [ { "tile": [ 37, 58 ], "kind": "portal" } ],
+      "sprites": [
+        { "tile": [ 30, 14 ], "kind": "deadrock" },
+        { "tile": [ 30, 49 ], "kind": "tektite" },
+        { "tile": [ 31, 15 ], "kind": "tektite" },
+        { "tile": [ 41, 15 ], "kind": "tektite" },
+        { "tile": [ 41, 54 ], "kind": "deadrock" },
+        { "tile": [ 42, 47 ], "kind": "deadrock" },
+        { "tile": [ 47, 3 ], "kind": "heart_piece" },
+        { "tile": [ 47, 47 ], "kind": "tektite" },
+        { "tile": [ 52, 16 ], "kind": "fairy" },
+        { "tile": [ 53, 13 ], "kind": "deadrock" },
+        { "tile": [ 53, 15 ], "kind": "deadrock" },
+        { "tile": [ 53, 42 ], "kind": "tektite" },
+        { "tile": [ 54, 54 ], "kind": "deadrock" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 7, 11 ], "kind": "deadrock" },
+        { "tile": [ 8, 13 ], "kind": "tektite" },
+        { "tile": [ 30, 14 ], "kind": "deadrock" },
+        { "tile": [ 30, 49 ], "kind": "tektite" },
+        { "tile": [ 31, 15 ], "kind": "tektite" },
+        { "tile": [ 41, 15 ], "kind": "tektite" },
+        { "tile": [ 41, 54 ], "kind": "deadrock" },
+        { "tile": [ 42, 47 ], "kind": "deadrock" },
+        { "tile": [ 47, 3 ], "kind": "heart_piece" },
+        { "tile": [ 47, 47 ], "kind": "tektite" },
+        { "tile": [ 52, 16 ], "kind": "fairy" },
+        { "tile": [ 53, 13 ], "kind": "deadrock" },
+        { "tile": [ 53, 15 ], "kind": "deadrock" },
+        { "tile": [ 53, 42 ], "kind": "tektite" },
+        { "tile": [ 54, 54 ], "kind": "deadrock" }
+      ]
     },
     {
       "name": "Normalized",

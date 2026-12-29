@@ -453,6 +453,13 @@
         { "tile": [ 24, 10 ], "kind": "heart" },
         { "tile": [ 25, 9 ], "kind": "heart" },
         { "tile": [ 25, 19 ], "kind": "random_pack" }
+      ],
+      "sprites": [
+        { "tile": [ 7, 16 ], "kind": "blue_guard" },
+        { "tile": [ 14, 24 ], "kind": "moblin" },
+        { "tile": [ 18, 9 ], "kind": "stal" },
+        { "tile": [ 20, 23 ], "kind": "blue_guard" },
+        { "tile": [ 21, 13 ], "kind": "moblin" }
       ]
     }
   ]

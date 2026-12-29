@@ -1750,7 +1750,40 @@
         { "destination": 122, "kind": "pit", "tiles": [ [ 48, 25 ] ] },
         { "destination": 384, "kind": "special", "tiles": [ [ 10, 10 ] ], "direction": "up" }
       ],
-      "secrets": [ { "tile": [ 10, 50 ], "kind": "random_pack" }, { "tile": [ 40, 53 ], "kind": "green_rupee" }, { "tile": [ 48, 33 ], "kind": "hole" }, { "tile": [ 53, 6 ], "kind": "random_pack" } ]
+      "secrets": [ { "tile": [ 10, 50 ], "kind": "random_pack" }, { "tile": [ 40, 53 ], "kind": "green_rupee" }, { "tile": [ 48, 33 ], "kind": "hole" }, { "tile": [ 53, 6 ], "kind": "random_pack" } ],
+      "sprites": [
+        { "tile": [ 7, 18 ], "kind": "fake_master_sword" },
+        { "tile": [ 14, 34 ], "kind": "thief" },
+        { "tile": [ 18, 11 ], "kind": "raven" },
+        { "tile": [ 30, 21 ], "kind": "mushroom" },
+        { "tile": [ 30, 45 ], "kind": "bush_hoarder" },
+        { "tile": [ 37, 53 ], "kind": "fake_master_sword" },
+        { "tile": [ 40, 6 ], "kind": "fake_master_sword" },
+        { "tile": [ 41, 37 ], "kind": "bee" },
+        { "tile": [ 41, 53 ], "kind": "thief" },
+        { "tile": [ 42, 16 ], "kind": "bush_hoarder" },
+        { "tile": [ 42, 39 ], "kind": "rupee_pull" },
+        { "tile": [ 45, 10 ], "kind": "raven" },
+        { "tile": [ 49, 10 ], "kind": "buzzblob" },
+        { "tile": [ 54, 45 ], "kind": "raven" },
+        { "tile": [ 57, 21 ], "kind": "fake_master_sword" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 7, 18 ], "kind": "fake_master_sword" },
+        { "tile": [ 9, 51 ], "kind": "blue_guard" },
+        { "tile": [ 13, 31 ], "kind": "thief" },
+        { "tile": [ 13, 44 ], "kind": "bush_hoarder" },
+        { "tile": [ 15, 17 ], "kind": "blue_guard" },
+        { "tile": [ 30, 21 ], "kind": "mushroom" },
+        { "tile": [ 40, 6 ], "kind": "fake_master_sword" },
+        { "tile": [ 40, 47 ], "kind": "bush_hoarder" },
+        { "tile": [ 41, 37 ], "kind": "bee" },
+        { "tile": [ 42, 16 ], "kind": "bush_hoarder" },
+        { "tile": [ 43, 8 ], "kind": "rupee_pull" },
+        { "tile": [ 43, 10 ], "kind": "thief" },
+        { "tile": [ 49, 10 ], "kind": "buzzblob" },
+        { "tile": [ 51, 8 ], "kind": "blue_guard" }
+      ]
     }
   ]
 }

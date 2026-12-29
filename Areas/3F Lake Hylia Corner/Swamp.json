@@ -445,7 +445,20 @@
         "tiles": [ [ 47, 38, 43, 12 ], [ 49, 49, 34, 12 ], [ 3, 35, 43, 12 ], [ 4, 4, 11, 12 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "secrets": [ { "tile": [ 20, 24 ], "kind": "random_pack" } ]
+      "secrets": [ { "tile": [ 20, 24 ], "kind": "random_pack" } ],
+      "sprites": [
+        { "tile": [ 7, 12 ], "kind": "whirlpool" },
+        { "tile": [ 8, 11 ], "kind": "zora" },
+        { "tile": [ 16, 22 ], "kind": "octoballoon" },
+        { "tile": [ 17, 4 ], "kind": "octorok" },
+        { "tile": [ 22, 5 ], "kind": "octorok" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 6, 19 ], "kind": "zora" },
+        { "tile": [ 7, 12 ], "kind": "whirlpool" },
+        { "tile": [ 17, 22 ], "kind": "octoballoon" },
+        { "tile": [ 22, 5 ], "kind": "four_way_octorok" }
+      ]
     }
   ]
 }
