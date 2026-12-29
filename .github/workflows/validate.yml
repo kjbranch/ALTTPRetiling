@@ -1,0 +1,24 @@
+name: Validate project
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Download editor
+        shell: bash
+        run: |
+          version=$(cat editor-version.txt)
+          [[ $version =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          release="https://github.com/blkerby/z3-map-rando/releases/download/editor-v$version"
+          curl -fsSL "$release/z3-overworld-editor-$version-linux-x86_64.tar.gz" |
+            tar -xz -C "$RUNNER_TEMP" z3-overworld-editor
+      - name: Validate project
+        run: '"$RUNNER_TEMP/z3-overworld-editor" validate .'
