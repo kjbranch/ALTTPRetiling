@@ -444,7 +444,17 @@
         "palettes": [ [ 119, 119, 117, 119 ], [ 119, 119, 119, 119 ], [ 119, 119, 119, 119 ], [ 119, 117, 117, 119 ] ],
         "tiles": [ [ 35, 102, 4, 12 ], [ 37, 108, 98, 12 ], [ 99, 106, 107, 12 ], [ 107, 4, 10, 12 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "secrets": [ { "tile": [ 20, 24 ], "kind": "random_pack" }, { "tile": [ 23, 5 ], "kind": "random_pack" } ],
+      "sprites": [
+        { "tile": [ 7, 12 ], "kind": "whirlpool" },
+        { "tile": [ 7, 14 ], "kind": "zora" },
+        { "tile": [ 13, 19 ], "kind": "green_zirro" },
+        { "tile": [ 15, 23 ], "kind": "octorok" },
+        { "tile": [ 16, 6 ], "kind": "green_zirro" },
+        { "tile": [ 22, 6 ], "kind": "octorok" },
+        { "tile": [ 22, 20 ], "kind": "pikit" }
+      ]
     }
   ]
 }

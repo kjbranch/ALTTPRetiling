@@ -445,7 +445,19 @@
         "tiles": [ [ 272, 245, 15, 14 ], [ 65, 16, 17, 18 ], [ 17, 113, 105, 16 ], [ 24, 6, 5, 24 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 6, 3 ] ] }, { "destination": 109, "kind": "door", "tiles": [ [ 15, 20 ] ] } ]
+      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 6, 3 ] ] }, { "destination": 109, "kind": "door", "tiles": [ [ 15, 20 ] ] } ],
+      "secrets": [ { "tile": [ 15, 16 ], "kind": "hoarder" }, { "tile": [ 15, 20 ], "kind": "stairs" }, { "tile": [ 22, 19 ], "kind": "heart" } ],
+      "sprites": [ { "tile": [ 11, 10 ], "kind": "rock_hoarder" }, { "tile": [ 14, 9 ], "kind": "raven" }, { "tile": [ 23, 5 ], "kind": "locksmith" }, { "tile": [ 24, 14 ], "kind": "rock_hoarder" } ],
+      "sprites_after_agahnim": [
+        { "tile": [ 11, 10 ], "kind": "rock_hoarder" },
+        { "tile": [ 17, 15 ], "kind": "charging_guard" },
+        { "tile": [ 19, 14 ], "kind": "raven" },
+        { "tile": [ 19, 16 ], "kind": "raven" },
+        { "tile": [ 20, 13 ], "kind": "raven" },
+        { "tile": [ 20, 15 ], "kind": "raven" },
+        { "tile": [ 23, 5 ], "kind": "locksmith" },
+        { "tile": [ 23, 23 ], "kind": "rock_hoarder" }
+      ]
     },
     {
       "name": "Normalized",

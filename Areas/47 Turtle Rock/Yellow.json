@@ -445,7 +445,8 @@
         "tiles": [ [ 22, 22, 22, 14 ], [ 4, 4, 4, 12 ], [ 13, 34, 35, 12 ], [ 30, 31, 31, 2 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 53, "kind": "door", "tiles": [ [ 16, 19 ] ], "exit_offset": [ 8, -8 ] } ]
+      "entrances": [ { "destination": 53, "kind": "door", "tiles": [ [ 16, 19 ] ], "exit_offset": [ 8, -8 ] } ],
+      "sprites": [ { "tile": [ 22, 20 ], "kind": "rupee_pull" } ]
     },
     {
       "name": "Cutscene phase 1",

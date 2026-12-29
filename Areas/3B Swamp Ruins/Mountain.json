@@ -459,7 +459,26 @@
           ]
         }
       ],
-      "entrances": [ { "destination": 78, "kind": "door", "tiles": [ [ 23, 14 ] ] } ]
+      "entrances": [ { "destination": 78, "kind": "door", "tiles": [ [ 23, 14 ] ] } ],
+      "secrets": [ { "tile": [ 13, 12 ], "kind": "bee" } ],
+      "sprites": [
+        { "tile": [ 8, 11 ], "kind": "raven" },
+        { "tile": [ 12, 10 ], "kind": "blue_archer" },
+        { "tile": [ 15, 20 ], "kind": "toppo" },
+        { "tile": [ 19, 6 ], "kind": "green_bush_guard" },
+        { "tile": [ 19, 13 ], "kind": "flopping_fish" },
+        { "tile": [ 20, 14 ], "kind": "heart_piece" },
+        { "tile": [ 20, 27 ], "kind": "raven" },
+        { "tile": [ 27, 16 ], "kind": "flopping_fish" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 12, 15 ], "kind": "octorok" },
+        { "tile": [ 15, 20 ], "kind": "four_way_octorok" },
+        { "tile": [ 19, 13 ], "kind": "flopping_fish" },
+        { "tile": [ 20, 14 ], "kind": "heart_piece" },
+        { "tile": [ 20, 27 ], "kind": "raven" },
+        { "tile": [ 23, 24 ], "kind": "blue_guard" }
+      ]
     }
   ]
 }

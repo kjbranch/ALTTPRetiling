@@ -444,7 +444,21 @@
         "palettes": [ [ 123, 123, 123, 113 ], [ 123, 123, 123, 113 ], [ 123, 123, 123, 113 ], [ 123, 123, 123, 113 ] ],
         "tiles": [ [ 34, 37, 38, 12 ], [ 38, 37, 38, 12 ], [ 38, 18, 18, 12 ], [ 58, 59, 43, 12 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "secrets": [ { "tile": [ 24, 4 ], "kind": "green_rupee" }, { "tile": [ 26, 4 ], "kind": "bomb" } ],
+      "sprites": [
+        { "tile": [ 7, 13 ], "kind": "blue_guard" },
+        { "tile": [ 7, 18 ], "kind": "crab" },
+        { "tile": [ 11, 6 ], "kind": "apple" },
+        { "tile": [ 27, 12 ], "kind": "blue_archer" },
+        { "tile": [ 27, 15 ], "kind": "blue_archer" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 7, 13 ], "kind": "charging_guard" },
+        { "tile": [ 11, 6 ], "kind": "bee" },
+        { "tile": [ 27, 12 ], "kind": "blue_archer" },
+        { "tile": [ 27, 15 ], "kind": "blue_archer" }
+      ]
     }
   ]
 }

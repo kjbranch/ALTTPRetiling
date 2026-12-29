@@ -445,7 +445,23 @@
         "tiles": [ [ 134, 25, 22, 135 ], [ 134, 88, 22, 135 ], [ 107, 4, 8, 101 ], [ 125, 31, 31, 124 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 131, "kind": "door", "tiles": [ [ 16, 26 ] ] } ]
+      "entrances": [ { "destination": 131, "kind": "door", "tiles": [ [ 16, 26 ] ] } ],
+      "secrets": [
+        { "tile": [ 8, 28 ], "kind": "green_rupee" },
+        { "tile": [ 9, 23 ], "kind": "green_rupee" },
+        { "tile": [ 9, 25 ], "kind": "green_rupee" },
+        { "tile": [ 9, 27 ], "kind": "green_rupee" },
+        { "tile": [ 11, 25 ], "kind": "green_rupee" },
+        { "tile": [ 20, 8 ], "kind": "random_pack" }
+      ],
+      "sprites": [
+        { "tile": [ 9, 22 ], "kind": "cucco" },
+        { "tile": [ 13, 5 ], "kind": "purple_chest" },
+        { "tile": [ 17, 19 ], "kind": "cucco" },
+        { "tile": [ 17, 23 ], "kind": "cucco" },
+        { "tile": [ 19, 17 ], "kind": "cucco" },
+        { "tile": [ 21, 21 ], "kind": "cucco" }
+      ]
     },
     {
       "name": "Hidden Stairs",

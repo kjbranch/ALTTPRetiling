@@ -445,7 +445,17 @@
         "tiles": [ [ 9, 10, 14, 0 ], [ 4, 13, 19, 0 ], [ 13, 4, 22, 5 ], [ 13, 10, 25, 2 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 96, "kind": "door", "tiles": [ [ 21, 13 ] ] } ]
+      "entrances": [ { "destination": 96, "kind": "door", "tiles": [ [ 21, 13 ] ] } ],
+      "secrets": [
+        { "tile": [ 5, 18 ], "kind": "bee" },
+        { "tile": [ 12, 27 ], "kind": "green_rupee" },
+        { "tile": [ 15, 28 ], "kind": "green_rupee" },
+        { "tile": [ 18, 27 ], "kind": "green_rupee" },
+        { "tile": [ 20, 29 ], "kind": "green_rupee" },
+        { "tile": [ 22, 9 ], "kind": "green_rupee" },
+        { "tile": [ 26, 11 ], "kind": "green_rupee" }
+      ],
+      "sprites": [ { "tile": [ 6, 22 ], "kind": "fairy" }, { "tile": [ 12, 17 ], "kind": "snapdragon" }, { "tile": [ 12, 19 ], "kind": "snapdragon" }, { "tile": [ 14, 25 ], "kind": "moblin" } ]
     }
   ]
 }

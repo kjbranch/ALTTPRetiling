@@ -444,7 +444,23 @@
         "palettes": [ [ 119, 117, 117, 119 ], [ 119, 119, 119, 117 ], [ 119, 119, 119, 119 ], [ 119, 119, 119, 119 ] ],
         "tiles": [ [ 20, 4, 4, 19 ], [ 4, 227, 228, 4 ], [ 20, 229, 230, 19 ], [ 4, 3, 4, 96 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "secrets": [
+        { "tile": [ 4, 15 ], "kind": "green_rupee" },
+        { "tile": [ 4, 16 ], "kind": "green_rupee" },
+        { "tile": [ 4, 17 ], "kind": "green_rupee" },
+        { "tile": [ 23, 11 ], "kind": "heart" },
+        { "tile": [ 24, 10 ], "kind": "heart" },
+        { "tile": [ 25, 9 ], "kind": "heart" },
+        { "tile": [ 25, 19 ], "kind": "random_pack" }
+      ],
+      "sprites": [
+        { "tile": [ 7, 16 ], "kind": "blue_guard" },
+        { "tile": [ 14, 24 ], "kind": "moblin" },
+        { "tile": [ 18, 9 ], "kind": "stal" },
+        { "tile": [ 20, 23 ], "kind": "blue_guard" },
+        { "tile": [ 21, 13 ], "kind": "moblin" }
+      ]
     },
     {
       "name": "Normalized",

@@ -445,7 +445,29 @@
         "tiles": [ [ 65, 85, 225, 63 ], [ 65, 38, 226, 227 ], [ 65, 93, 77, 18 ], [ 65, 38, 38, 18 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 6, "kind": "door", "tiles": [ [ 26, 12 ] ], "exit_offset": [ 8, -8 ] }, { "destination": 46, "kind": "door", "tiles": [ [ 27, 6 ] ], "exit_offset": [ 8, -9 ] } ]
+      "entrances": [ { "destination": 6, "kind": "door", "tiles": [ [ 26, 12 ] ], "exit_offset": [ 8, -8 ] }, { "destination": 46, "kind": "door", "tiles": [ [ 27, 6 ] ], "exit_offset": [ 8, -9 ] } ],
+      "secrets": [ { "tile": [ 24, 14 ], "kind": "hoarder" } ],
+      "sprites": [
+        { "tile": [ 5, 9 ], "kind": "raven" },
+        { "tile": [ 11, 14 ], "kind": "buzzblob" },
+        { "tile": [ 14, 4 ], "kind": "bee" },
+        { "tile": [ 14, 6 ], "kind": "rupee_pull" },
+        { "tile": [ 14, 22 ], "kind": "bush_hoarder" },
+        { "tile": [ 16, 13 ], "kind": "buzzblob" },
+        { "tile": [ 17, 23 ], "kind": "raven" },
+        { "tile": [ 19, 22 ], "kind": "raven" },
+        { "tile": [ 22, 22 ], "kind": "buzzblob" },
+        { "tile": [ 25, 26 ], "kind": "apple" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 14, 4 ], "kind": "bee" },
+        { "tile": [ 14, 22 ], "kind": "bush_hoarder" },
+        { "tile": [ 16, 13 ], "kind": "blue_guard" },
+        { "tile": [ 17, 22 ], "kind": "raven" },
+        { "tile": [ 17, 23 ], "kind": "raven" },
+        { "tile": [ 19, 22 ], "kind": "raven" },
+        { "tile": [ 25, 26 ], "kind": "apple" }
+      ]
     },
     {
       "name": "Normalized",

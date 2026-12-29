@@ -2705,7 +2705,50 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
       },
-      "entrances": [ { "destination": 8, "kind": "door", "tiles": [ [ 53, 2 ] ], "exit_offset": [ 0, -8 ] }, { "destination": 69, "kind": "door", "tiles": [ [ 15, 19 ] ] } ]
+      "entrances": [ { "destination": 8, "kind": "door", "tiles": [ [ 53, 2 ] ], "exit_offset": [ 0, -8 ] }, { "destination": 69, "kind": "door", "tiles": [ [ 15, 19 ] ] } ],
+      "sprites": [
+        { "tile": [ 9, 40 ], "kind": "octorok" },
+        { "tile": [ 9, 54 ], "kind": "octorok" },
+        { "tile": [ 14, 14 ], "kind": "armos_statue" },
+        { "tile": [ 15, 37 ], "kind": "four_way_octorok" },
+        { "tile": [ 17, 26 ], "kind": "octorok" },
+        { "tile": [ 19, 8 ], "kind": "armos_statue" },
+        { "tile": [ 20, 51 ], "kind": "armos_statue" },
+        { "tile": [ 21, 44 ], "kind": "octorok" },
+        { "tile": [ 23, 51 ], "kind": "armos_statue" },
+        { "tile": [ 25, 26 ], "kind": "armos_statue" },
+        { "tile": [ 36, 37 ], "kind": "armos_statue" },
+        { "tile": [ 40, 41 ], "kind": "armos_statue" },
+        { "tile": [ 46, 59 ], "kind": "octorok" },
+        { "tile": [ 47, 23 ], "kind": "armos_statue" },
+        { "tile": [ 49, 16 ], "kind": "blue_guard" },
+        { "tile": [ 51, 9 ], "kind": "armos_statue" },
+        { "tile": [ 53, 29 ], "kind": "four_way_octorok" },
+        { "tile": [ 55, 9 ], "kind": "armos_statue" },
+        { "tile": [ 61, 41 ], "kind": "armos_statue" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 9, 40 ], "kind": "charging_guard" },
+        { "tile": [ 14, 14 ], "kind": "armos_statue" },
+        { "tile": [ 15, 37 ], "kind": "blue_guard" },
+        { "tile": [ 17, 26 ], "kind": "charging_guard" },
+        { "tile": [ 20, 51 ], "kind": "armos_statue" },
+        { "tile": [ 21, 44 ], "kind": "red_spear_guard" },
+        { "tile": [ 23, 51 ], "kind": "armos_statue" },
+        { "tile": [ 25, 26 ], "kind": "armos_statue" },
+        { "tile": [ 34, 55 ], "kind": "fairy" },
+        { "tile": [ 36, 37 ], "kind": "armos_statue" },
+        { "tile": [ 40, 41 ], "kind": "armos_statue" },
+        { "tile": [ 45, 58 ], "kind": "charging_guard" },
+        { "tile": [ 47, 23 ], "kind": "armos_statue" },
+        { "tile": [ 49, 16 ], "kind": "charging_guard" },
+        { "tile": [ 49, 40 ], "kind": "armos_statue" },
+        { "tile": [ 51, 4 ], "kind": "rupee_pull" },
+        { "tile": [ 51, 9 ], "kind": "armos_statue" },
+        { "tile": [ 55, 9 ], "kind": "armos_statue" },
+        { "tile": [ 58, 41 ], "kind": "armos_statue" },
+        { "tile": [ 61, 41 ], "kind": "armos_statue" }
+      ]
     },
     {
       "name": "Normalized",
