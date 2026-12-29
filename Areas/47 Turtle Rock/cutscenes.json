@@ -16,7 +16,7 @@
         {
           "action": "wait",
           "frames": 96,
-          "fast_frames": 24
+          "fast_frames": 32
         },
         {
           "action": "play_sound",
@@ -35,7 +35,7 @@
         {
           "action": "wait",
           "frames": 96,
-          "fast_frames": 24
+          "fast_frames": 32
         },
         {
           "action": "play_sound",
@@ -54,7 +54,7 @@
         {
           "action": "wait",
           "frames": 96,
-          "fast_frames": 24
+          "fast_frames": 32
         },
         {
           "action": "play_sound",
@@ -73,7 +73,7 @@
         {
           "action": "wait",
           "frames": 96,
-          "fast_frames": 24
+          "fast_frames": 32
         },
         {
           "action": "play_sound",
@@ -92,7 +92,7 @@
         {
           "action": "wait",
           "frames": 96,
-          "fast_frames": 24
+          "fast_frames": 32
         },
         {
           "action": "play_sound",
