@@ -4,7 +4,7 @@
       "actions": [
         { "action": "set_complete" },
         { "action": "play_sound", "channel": 1, "sound": 7 },
-        { "action": "wait", "frames": 120, "fast_frames": 24 },
+        { "action": "wait", "frames": 120, "fast_frames": 64 },
         { "action": "play_sound", "channel": 2, "sound": 12 },
         { "action": "play_sound", "channel": 3, "sound": 7 },
         { "action": "draw", "layer": "Cutscene phase 1" },
