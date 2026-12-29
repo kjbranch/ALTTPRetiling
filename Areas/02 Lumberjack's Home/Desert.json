@@ -449,7 +449,10 @@
         { "destination": 18, "kind": "door", "tiles": [ [ 20, 7 ] ], "exit_offset": [ 8, -9 ] },
         { "destination": 107, "kind": "door", "tiles": [ [ 21, 14 ] ], "door": "wooden" },
         { "destination": 127, "kind": "pit", "tiles": [ [ 12, 10 ] ] }
-      ]
+      ],
+      "secrets": [ { "tile": [ 11, 26 ], "kind": "bee" }, { "tile": [ 16, 29 ], "kind": "green_rupee" }, { "tile": [ 18, 27 ], "kind": "green_rupee" }, { "tile": [ 23, 9 ], "kind": "green_rupee" } ],
+      "sprites": [ { "tile": [ 4, 19 ], "kind": "buzzblob" }, { "tile": [ 12, 19 ], "kind": "lumberjacks" }, { "tile": [ 13, 26 ], "kind": "bush_hoarder" } ],
+      "sprites_after_agahnim": [ { "tile": [ 13, 18 ], "kind": "bonk_item" } ]
     },
     {
       "name": "Lumberjack",

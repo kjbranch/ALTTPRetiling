@@ -1725,10 +1725,10 @@
         ],
         "tiles": [
           [ 82, 4, 20, 3, 14, 15, 22, 22 ],
-          [ 4, 90, 91, 92, 19, 20, 3, 21 ],
-          [ 24, 20, 47, 16, 18, 22, 18, 14 ],
-          [ 24, 8, 47, 15, 1, 18, 1, 14 ],
-          [ 80, 24, 47, 15, 22, 22, 18, 14 ],
+          [ 4, 90, 91, 92, 19, 20, 182, 207 ],
+          [ 192, 20, 47, 16, 18, 22, 18, 176 ],
+          [ 24, 24, 47, 15, 1, 18, 1, 176 ],
+          [ 80, 24, 47, 192, 22, 22, 18, 176 ],
           [ 15, 80, 47, 20, 19, 20, 3, 5 ],
           [ 20, 96, 46, 98, 32, 32, 19, 14 ],
           [ 97, 104, 0, 103, 97, 97, 97, 112 ]
@@ -1753,7 +1753,9 @@
         { "destination": 58, "kind": "door", "tiles": [ [ 52, 16 ] ], "exit_offset": [ 8, 7 ] },
         { "destination": 59, "kind": "door", "tiles": [ [ 44, 3 ] ], "exit_offset": [ 8, 8 ] },
         { "destination": 88, "kind": "door", "tiles": [ [ 58, 36 ] ] }
-      ]
+      ],
+      "secrets": [ { "tile": [ 44, 39 ], "kind": "bomb" }, { "tile": [ 45, 40 ], "kind": "bomb" }, { "tile": [ 52, 16 ], "kind": "stairs" } ],
+      "sprites": [ { "tile": [ 6, 12 ], "kind": "lynel" }, { "tile": [ 29, 14 ], "kind": "lynel" }, { "tile": [ 32, 11 ], "kind": "lynel" } ]
     },
     {
       "name": "Normalized",
@@ -2375,7 +2377,7 @@
         ],
         "tiles": [
           [ null, null, null, null, null, null, null, 14 ],
-          [ null, null, null, null, null, null, null, 5 ],
+          [ null, null, null, null, null, null, null, 214 ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],

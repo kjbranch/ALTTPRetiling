@@ -442,10 +442,27 @@
       ],
       "map": {
         "palettes": [ [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ], [ 123, 113, 113, 113 ], [ 113, 113, 113, 113 ] ],
-        "tiles": [ [ 45, 17, 16, 14 ], [ 38, 93, 77, 18 ], [ 65, 77, 93, 18 ], [ 8, 38, 38, 18 ] ],
+        "tiles": [ [ 45, 17, 228, 14 ], [ 38, 93, 77, 18 ], [ 65, 77, 93, 18 ], [ 8, 38, 38, 18 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 24, 6 ] ] } ]
+      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 24, 6 ] ] } ],
+      "secrets": [ { "tile": [ 6, 9 ], "kind": "random_pack" }, { "tile": [ 24, 7 ], "kind": "bombable_entrance" } ],
+      "sprites": [
+        { "tile": [ 8, 19 ], "kind": "raven" },
+        { "tile": [ 11, 13 ], "kind": "blue_archer" },
+        { "tile": [ 12, 24 ], "kind": "blue_archer" },
+        { "tile": [ 14, 19 ], "kind": "fairy" },
+        { "tile": [ 17, 18 ], "kind": "green_bush_guard" },
+        { "tile": [ 21, 17 ], "kind": "toppo" },
+        { "tile": [ 21, 23 ], "kind": "green_bush_guard" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 6, 19 ], "kind": "octorok" },
+        { "tile": [ 8, 19 ], "kind": "raven" },
+        { "tile": [ 12, 24 ], "kind": "octorok" },
+        { "tile": [ 17, 18 ], "kind": "blue_guard" },
+        { "tile": [ 23, 14 ], "kind": "rupee_pull" }
+      ]
     },
     {
       "name": "Normalized",
@@ -651,7 +668,7 @@
       ],
       "map": {
         "palettes": [ [ 113, 113, 113, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ 17, 16, 45, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ 17, 16, 63, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
         "flips": [ [ 0, 0, 0, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
       }
     },
@@ -844,7 +861,7 @@
       ],
       "map": {
         "palettes": [ [ null, 113, 113, 113 ], [ null, 113, 113, 113 ], [ null, 113, 113, null ], [ null, 113, 113, null ] ],
-        "tiles": [ [ null, 38, 7, 5 ], [ null, 38, 16, 14 ], [ null, 93, 77, null ], [ null, 77, 93, null ] ],
+        "tiles": [ [ null, 38, 225, 5 ], [ null, 38, 226, 227 ], [ null, 93, 77, null ], [ null, 77, 93, null ] ],
         "flips": [ [ null, 0, 0, 0 ], [ null, 0, 0, 0 ], [ null, 0, 0, null ], [ null, 0, 0, null ] ]
       }
     },
@@ -1130,9 +1147,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ null, null, 113, 113 ], [ null, null, 113, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ null, null, 38, 16 ], [ null, null, 38, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "flips": [ [ null, null, 0, 0 ], [ null, null, 0, null ], [ null, null, null, null ], [ null, null, null, null ] ]
+        "palettes": [ [ null, null, 113, 113 ], [ null, 113, 113, null ], [ null, 113, 113, null ], [ null, 113, 113, null ] ],
+        "tiles": [ [ null, null, 231, 232 ], [ null, 93, 77, null ], [ null, 77, 93, null ], [ null, 38, 38, null ] ],
+        "flips": [ [ null, null, 0, 0 ], [ null, 0, 0, null ], [ null, 0, 0, null ], [ null, 0, 0, null ] ]
       }
     },
     {

@@ -445,7 +445,15 @@
         "tiles": [ [ 20, 19, 18, 14 ], [ 97, 98, 9, 12 ], [ 0, 103, 142, 12 ], [ 21, 21, 43, 23 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 18, 4 ] ] } ]
+      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 18, 4 ] ] } ],
+      "sprites": [
+        { "tile": [ 8, 11 ], "kind": "blue_guard" },
+        { "tile": [ 12, 8 ], "kind": "blue_rupee" },
+        { "tile": [ 16, 9 ], "kind": "bee" },
+        { "tile": [ 16, 14 ], "kind": "blue_guard" },
+        { "tile": [ 20, 10 ], "kind": "apple" },
+        { "tile": [ 26, 24 ], "kind": "ropa" }
+      ]
     },
     {
       "name": "Normalized",
@@ -1875,7 +1883,7 @@
       ],
       "map": {
         "palettes": [ [ null, 117, 119, 119 ], [ null, null, 119, 119 ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ null, 4, 3, 5 ], [ null, null, 19, 14 ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ null, 4, 177, 5 ], [ null, null, 178, 179 ], [ null, null, null, null ], [ null, null, null, null ] ],
         "flips": [ [ null, 0, 0, 0 ], [ null, null, 0, 0 ], [ null, null, null, null ], [ null, null, null, null ] ]
       },
       "entrances": [ { "destination": 94, "tiles": [ [ 20, 7 ] ] } ]

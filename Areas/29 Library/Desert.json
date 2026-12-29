@@ -442,14 +442,16 @@
       ],
       "map": {
         "palettes": [ [ 113, 113, 113, 113 ], [ 113, 109, 113, 113 ], [ 109, 113, 109, 113 ], [ 113, 113, 113, 113 ] ],
-        "tiles": [ [ 15, 17, 38, 18 ], [ 17, 36, 45, 14 ], [ 38, 38, 35, 16 ], [ 130, 107, 107, 127 ] ],
+        "tiles": [ [ 15, 17, 38, 18 ], [ 17, 36, 45, 224 ], [ 38, 38, 35, 16 ], [ 130, 107, 107, 127 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
       "entrances": [
         { "destination": 16, "kind": "door", "tiles": [ [ 3, 22 ] ], "exit_offset": [ 8, -8 ], "door": "wooden" },
         { "destination": 73, "kind": "door", "tiles": [ [ 7, 7 ] ], "door": "wooden" },
         { "destination": 103, "kind": "door", "tiles": [ [ 22, 18 ] ], "door": "wooden" }
-      ]
+      ],
+      "secrets": [ { "tile": [ 4, 6 ], "kind": "green_rupee" }, { "tile": [ 4, 16 ], "kind": "random_pack" }, { "tile": [ 19, 18 ], "kind": "random_pack" }, { "tile": [ 20, 14 ], "kind": "bee" } ],
+      "sprites_after_agahnim": [ { "tile": [ 11, 20 ], "kind": "blue_guard" }, { "tile": [ 12, 12 ], "kind": "charging_guard" }, { "tile": [ 14, 5 ], "kind": "blue_guard" } ]
     },
     {
       "name": "Normalized",
@@ -629,7 +631,7 @@
       ],
       "map": {
         "palettes": [ [ null, null, 113, 113 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ null, null, 45, 45 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ null, null, 45, 14 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
         "flips": [ [ null, null, 0, 0 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
       }
     },
@@ -833,9 +835,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ null, null, null, null ], [ null, null, 113, 113 ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, 38, 7 ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "flips": [ [ null, null, null, null ], [ null, null, 0, 0 ], [ null, null, null, null ], [ null, null, null, null ] ]
+        "palettes": [ [ null, null, null, 113 ], [ null, null, 113, 113 ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ null, null, null, 16 ], [ null, null, 38, 7 ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "flips": [ [ null, null, null, 0 ], [ null, null, 0, 0 ], [ null, null, null, null ], [ null, null, null, null ] ]
       }
     },
     {
@@ -877,7 +879,12 @@
             [ null, null, 0, 0, null, null ]
           ]
         }
-      ]
+      ],
+      "map": {
+        "palettes": [ [ null, null, null, 113 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ null, null, null, 45 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "flips": [ [ null, null, null, 0 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
+      }
     },
     {
       "name": "East 4 to 0",

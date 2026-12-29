@@ -448,6 +448,25 @@
       "entrances": [
         { "destination": 92, "kind": "door", "tiles": [ [ 6, 1 ] ] },
         { "destination": 386, "kind": "special", "tiles": [ [ 20, 0 ], [ 21, 0 ], [ 22, 0 ], [ 20, 1 ], [ 21, 1 ], [ 22, 1 ] ], "direction": "up" }
+      ],
+      "secrets": [ { "tile": [ 12, 12 ], "kind": "heart" } ],
+      "sprites": [
+        { "tile": [ 5, 16 ], "kind": "zora" },
+        { "tile": [ 6, 2 ], "kind": "waterfall" },
+        { "tile": [ 8, 19 ], "kind": "whirlpool" },
+        { "tile": [ 13, 13 ], "kind": "crab" },
+        { "tile": [ 14, 23 ], "kind": "four_way_octorok" },
+        { "tile": [ 17, 18 ], "kind": "crab" },
+        { "tile": [ 28, 21 ], "kind": "raven" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 5, 16 ], "kind": "zora" },
+        { "tile": [ 6, 2 ], "kind": "waterfall" },
+        { "tile": [ 8, 19 ], "kind": "whirlpool" },
+        { "tile": [ 10, 17 ], "kind": "zora" },
+        { "tile": [ 13, 13 ], "kind": "crab" },
+        { "tile": [ 14, 23 ], "kind": "four_way_octorok" },
+        { "tile": [ 17, 18 ], "kind": "crab" }
       ]
     },
     {

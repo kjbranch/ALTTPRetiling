@@ -1712,6 +1712,37 @@
       ],
       "entrances": [
         { "destination": 386, "kind": "return", "tiles": [ [ 9, 63 ], [ 10, 63 ], [ 11, 63 ], [ 12, 63 ] ], "direction": "down" }
+      ],
+      "sprites": [
+        { "tile": [ 4, 28 ], "kind": "walking_zora" },
+        { "tile": [ 7, 19 ], "kind": "walking_zora" },
+        { "tile": [ 8, 24 ], "kind": "walking_zora" },
+        { "tile": [ 8, 49 ], "kind": "walking_zora" },
+        { "tile": [ 8, 56 ], "kind": "walking_zora" },
+        { "tile": [ 9, 12 ], "kind": "zora" },
+        { "tile": [ 10, 6 ], "kind": "walking_zora" },
+        { "tile": [ 12, 51 ], "kind": "walking_zora" },
+        { "tile": [ 13, 32 ], "kind": "walking_zora" },
+        { "tile": [ 14, 53 ], "kind": "zora" },
+        { "tile": [ 17, 7 ], "kind": "zora" },
+        { "tile": [ 18, 13 ], "kind": "zora" },
+        { "tile": [ 20, 19 ], "kind": "walking_zora" },
+        { "tile": [ 20, 49 ], "kind": "zora" },
+        { "tile": [ 22, 10 ], "kind": "walking_zora" },
+        { "tile": [ 26, 10 ], "kind": "zora" },
+        { "tile": [ 26, 18 ], "kind": "walking_zora" },
+        { "tile": [ 27, 38 ], "kind": "heart_piece" },
+        { "tile": [ 28, 6 ], "kind": "walking_zora" },
+        { "tile": [ 33, 20 ], "kind": "zora" },
+        { "tile": [ 34, 14 ], "kind": "walking_zora" },
+        { "tile": [ 39, 8 ], "kind": "zora" },
+        { "tile": [ 45, 8 ], "kind": "zora" },
+        { "tile": [ 45, 14 ], "kind": "zora" },
+        { "tile": [ 45, 53 ], "kind": "walking_zora" },
+        { "tile": [ 55, 54 ], "kind": "walking_zora" },
+        { "tile": [ 58, 43 ], "kind": "walking_zora" },
+        { "tile": [ 59, 4 ], "kind": "king_zora" },
+        { "tile": [ 59, 40 ], "kind": "walking_zora" }
       ]
     }
   ]

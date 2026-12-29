@@ -445,7 +445,26 @@
         "tiles": [ [ 20, 19, 20, 101 ], [ 102, 9, 32, 101 ], [ 102, 32, 18, 101 ], [ 123, 125, 124, 38 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 87, "kind": "door", "tiles": [ [ 20, 20 ] ], "door": "wooden" } ]
+      "entrances": [ { "destination": 87, "kind": "door", "tiles": [ [ 20, 20 ] ], "door": "wooden" } ],
+      "secrets": [
+        { "tile": [ 7, 25 ], "kind": "bomb" },
+        { "tile": [ 13, 8 ], "kind": "heart" },
+        { "tile": [ 17, 24 ], "kind": "green_rupee" },
+        { "tile": [ 19, 24 ], "kind": "green_rupee" },
+        { "tile": [ 22, 24 ], "kind": "green_rupee" },
+        { "tile": [ 24, 24 ], "kind": "green_rupee" },
+        { "tile": [ 25, 20 ], "kind": "green_rupee" },
+        { "tile": [ 25, 22 ], "kind": "green_rupee" },
+        { "tile": [ 26, 17 ], "kind": "green_rupee" },
+        { "tile": [ 26, 25 ], "kind": "green_rupee" }
+      ],
+      "sprites": [
+        { "tile": [ 11, 15 ], "kind": "hinox" },
+        { "tile": [ 14, 25 ], "kind": "moblin" },
+        { "tile": [ 15, 8 ], "kind": "moblin" },
+        { "tile": [ 18, 13 ], "kind": "stal" },
+        { "tile": [ 21, 12 ], "kind": "moblin" }
+      ]
     },
     {
       "name": "Normalized",

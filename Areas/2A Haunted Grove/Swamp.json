@@ -444,7 +444,27 @@
         "palettes": [ [ 123, 123, 123, 123 ], [ 123, 123, 123, 123 ], [ 123, 123, 123, 123 ], [ 123, 123, 123, 123 ] ],
         "tiles": [ [ 12, 10, 10, 13 ], [ 6, 60, 53, 4 ], [ 6, 53, 60, 4 ], [ 14, 2, 0, 15 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "sprites": [
+        { "tile": [ 9, 9 ], "kind": "flute_quest" },
+        { "tile": [ 12, 15 ], "kind": "grove_rabbit" },
+        { "tile": [ 13, 14 ], "kind": "grove_bird" },
+        { "tile": [ 14, 12 ], "kind": "grove_ostrich" },
+        { "tile": [ 14, 14 ], "kind": "flute_kid" },
+        { "tile": [ 17, 14 ], "kind": "grove_bird" },
+        { "tile": [ 17, 16 ], "kind": "grove_rabbit" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 9, 9 ], "kind": "flute_quest" },
+        { "tile": [ 12, 15 ], "kind": "grove_rabbit" },
+        { "tile": [ 13, 14 ], "kind": "grove_bird" },
+        { "tile": [ 14, 12 ], "kind": "grove_ostrich" },
+        { "tile": [ 14, 14 ], "kind": "flute_kid" },
+        { "tile": [ 15, 24 ], "kind": "red_rupee" },
+        { "tile": [ 17, 14 ], "kind": "grove_bird" },
+        { "tile": [ 17, 16 ], "kind": "grove_rabbit" },
+        { "tile": [ 21, 20 ], "kind": "red_rupee" }
+      ]
     }
   ]
 }

@@ -442,10 +442,18 @@
       ],
       "map": {
         "palettes": [ [ 119, 119, 119, 119 ], [ 119, 128, 119, 119 ], [ 119, 117, 119, 119 ], [ 119, 119, 119, 119 ] ],
-        "tiles": [ [ 15, 22, 20, 12 ], [ 13, 32, 3, 5 ], [ 13, 4, 19, 14 ], [ 30, 31, 31, 2 ] ],
+        "tiles": [ [ 15, 22, 20, 12 ], [ 13, 32, 177, 5 ], [ 13, 4, 178, 179 ], [ 30, 31, 31, 2 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 105, "kind": "door", "tiles": [ [ 26, 18 ] ] } ]
+      "entrances": [ { "destination": 105, "kind": "door", "tiles": [ [ 26, 18 ] ] } ],
+      "secrets": [ { "tile": [ 6, 23 ], "kind": "bomb" }, { "tile": [ 9, 26 ], "kind": "bomb" }, { "tile": [ 11, 23 ], "kind": "bomb" }, { "tile": [ 18, 22 ], "kind": "bomb" } ],
+      "sprites": [
+        { "tile": [ 9, 23 ], "kind": "stal" },
+        { "tile": [ 13, 8 ], "kind": "snapdragon" },
+        { "tile": [ 14, 11 ], "kind": "snapdragon" },
+        { "tile": [ 15, 8 ], "kind": "snapdragon" },
+        { "tile": [ 23, 12 ], "kind": "raven" }
+      ]
     },
     {
       "name": "Normalized",
@@ -917,9 +925,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 119 ], [ null, null, null, 119 ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 18 ], [ null, null, null, 124 ] ],
-        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 0 ], [ null, null, null, 0 ] ]
+        "palettes": [ [ null, null, null, null ], [ null, null, 119, null ], [ null, null, 119, 119 ], [ null, null, null, 119 ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, 3, null ], [ null, null, 19, 18 ], [ null, null, null, 124 ] ],
+        "flips": [ [ null, null, null, null ], [ null, null, 0, null ], [ null, null, 0, 0 ], [ null, null, null, 0 ] ]
       }
     },
     {

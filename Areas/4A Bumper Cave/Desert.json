@@ -442,12 +442,23 @@
       ],
       "map": {
         "palettes": [ [ 119, 119, 119, 119 ], [ 119, 128, 119, 119 ], [ 119, 119, 119, 119 ], [ 119, 117, 128, 119 ] ],
-        "tiles": [ [ 13, 81, 3, 5 ], [ 13, 32, 19, 14 ], [ 13, 9, 10, 12 ], [ 13, 4, 32, 12 ] ],
+        "tiles": [ [ 13, 81, 177, 188 ], [ 13, 32, 178, 179 ], [ 13, 9, 10, 12 ], [ 13, 4, 32, 12 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
       "entrances": [
         { "destination": 22, "kind": "door", "tiles": [ [ 26, 12 ] ], "exit_offset": [ 8, -9 ] },
         { "destination": 23, "kind": "door", "tiles": [ [ 27, 6 ] ], "exit_offset": [ 8, -8 ] }
+      ],
+      "sprites": [
+        { "tile": [ 8, 16 ], "kind": "moblin" },
+        { "tile": [ 11, 15 ], "kind": "moblin" },
+        { "tile": [ 14, 6 ], "kind": "rupee_pull" },
+        { "tile": [ 14, 24 ], "kind": "ropa" },
+        { "tile": [ 19, 19 ], "kind": "raven" },
+        { "tile": [ 19, 20 ], "kind": "raven" },
+        { "tile": [ 20, 26 ], "kind": "stal" },
+        { "tile": [ 22, 19 ], "kind": "moblin" },
+        { "tile": [ 24, 8 ], "kind": "heart_piece" }
       ]
     },
     {
@@ -1578,9 +1589,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ 119, 119, 119, 119 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ 15, 22, 14, 14 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "flips": [ [ 0, 0, 0, 0 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
+        "palettes": [ [ 119, 119, 119, 119 ], [ null, null, null, 119 ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ 15, 22, 186, 187 ], [ null, null, null, 185 ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "flips": [ [ 0, 0, 0, 0 ], [ null, null, null, 0 ], [ null, null, null, null ], [ null, null, null, null ] ]
       }
     },
     {
@@ -2516,9 +2527,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ null, 119, 119, 119 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ null, 19, 14, 14 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "flips": [ [ null, 0, 0, 0 ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
+        "palettes": [ [ null, 119, 119, 119 ], [ null, null, null, 119 ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ null, 19, 186, 187 ], [ null, null, null, 185 ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "flips": [ [ null, 0, 0, 0 ], [ null, null, null, 0 ], [ null, null, null, null ], [ null, null, null, null ] ]
       }
     },
     {

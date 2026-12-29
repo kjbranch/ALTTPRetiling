@@ -1744,7 +1744,30 @@
           [ 0, 0, 0, 0, 0, 0, 0, 0 ]
         ]
       },
-      "entrances": [ { "destination": 38, "kind": "door", "tiles": [ [ 53, 3 ] ], "exit_offset": [ 0, -8 ] }, { "destination": 104, "kind": "door", "tiles": [ [ 25, 31 ] ] } ]
+      "entrances": [ { "destination": 38, "kind": "door", "tiles": [ [ 53, 3 ] ], "exit_offset": [ 0, -8 ] }, { "destination": 104, "kind": "door", "tiles": [ [ 25, 31 ] ] } ],
+      "sprites": [
+        { "tile": [ 3, 17 ], "kind": "ropa" },
+        { "tile": [ 7, 53 ], "kind": "ropa" },
+        { "tile": [ 9, 56 ], "kind": "snapdragon" },
+        { "tile": [ 10, 38 ], "kind": "moblin" },
+        { "tile": [ 12, 43 ], "kind": "moblin" },
+        { "tile": [ 13, 4 ], "kind": "ropa" },
+        { "tile": [ 18, 26 ], "kind": "ropa" },
+        { "tile": [ 21, 17 ], "kind": "kiki" },
+        { "tile": [ 22, 55 ], "kind": "hinox" },
+        { "tile": [ 36, 48 ], "kind": "ropa" },
+        { "tile": [ 37, 21 ], "kind": "moblin" },
+        { "tile": [ 38, 23 ], "kind": "hinox" },
+        { "tile": [ 39, 9 ], "kind": "ropa" },
+        { "tile": [ 41, 55 ], "kind": "raven" },
+        { "tile": [ 42, 30 ], "kind": "ropa" },
+        { "tile": [ 47, 16 ], "kind": "ropa" },
+        { "tile": [ 48, 48 ], "kind": "fairy" },
+        { "tile": [ 50, 36 ], "kind": "moblin" },
+        { "tile": [ 53, 24 ], "kind": "ropa" },
+        { "tile": [ 53, 40 ], "kind": "snapdragon" },
+        { "tile": [ 53, 54 ], "kind": "hinox" }
+      ]
     },
     {
       "name": "Cutscene phase 1",

@@ -445,7 +445,29 @@
         "tiles": [ [ 6, 53, 60, 60 ], [ 6, 53, 60, 60 ], [ 6, 53, 52, 4 ], [ 6, 53, 6, 3 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 113, "kind": "door", "tiles": [ [ 24, 6 ] ] } ]
+      "entrances": [ { "destination": 113, "kind": "door", "tiles": [ [ 24, 6 ] ] } ],
+      "secrets": [
+        { "tile": [ 7, 25 ], "kind": "green_rupee" },
+        { "tile": [ 8, 24 ], "kind": "green_rupee" },
+        { "tile": [ 11, 25 ], "kind": "green_rupee" },
+        { "tile": [ 12, 24 ], "kind": "random_pack" },
+        { "tile": [ 13, 24 ], "kind": "heart" },
+        { "tile": [ 15, 6 ], "kind": "green_rupee" },
+        { "tile": [ 24, 6 ], "kind": "stairs" }
+      ],
+      "sprites": [
+        { "tile": [ 16, 23 ], "kind": "green_guard" },
+        { "tile": [ 20, 17 ], "kind": "green_guard" },
+        { "tile": [ 20, 21 ], "kind": "green_guard" },
+        { "tile": [ 22, 13 ], "kind": "fairy" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 8, 6 ], "kind": "blue_guard" },
+        { "tile": [ 16, 23 ], "kind": "blue_guard" },
+        { "tile": [ 20, 17 ], "kind": "blue_guard" },
+        { "tile": [ 20, 21 ], "kind": "blue_guard" },
+        { "tile": [ 22, 13 ], "kind": "fairy" }
+      ]
     }
   ]
 }
