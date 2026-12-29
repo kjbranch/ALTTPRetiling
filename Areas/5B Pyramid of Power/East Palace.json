@@ -3451,6 +3451,28 @@
         { "destination": 54, "kind": "door", "tiles": [ [ 14, 27 ] ], "exit_offset": [ 8, -8 ] },
         { "destination": 99, "kind": "door", "tiles": [ [ 23, 27 ] ] },
         { "destination": 123, "kind": "pit", "tiles": [ [ 31, 0 ], [ 31, 1 ], [ 30, 0 ] ] }
+      ],
+      "secrets": [
+        { "tile": [ 4, 57 ], "kind": "random_pack" },
+        { "tile": [ 7, 60 ], "kind": "green_rupee" },
+        { "tile": [ 9, 60 ], "kind": "green_rupee" },
+        { "tile": [ 23, 28 ], "kind": "bombable_entrance" },
+        { "tile": [ 45, 59 ], "kind": "green_rupee" },
+        { "tile": [ 48, 60 ], "kind": "green_rupee" },
+        { "tile": [ 57, 60 ], "kind": "bee" }
+      ],
+      "sprites": [
+        { "tile": [ 12, 42 ], "kind": "moblin" },
+        { "tile": [ 15, 39 ], "kind": "moblin" },
+        { "tile": [ 19, 36 ], "kind": "rupee_pull" },
+        { "tile": [ 21, 23 ], "kind": "ropa" },
+        { "tile": [ 23, 42 ], "kind": "fairy" },
+        { "tile": [ 30, 44 ], "kind": "hinox" },
+        { "tile": [ 33, 44 ], "kind": "hinox" },
+        { "tile": [ 48, 41 ], "kind": "moblin" },
+        { "tile": [ 50, 39 ], "kind": "moblin" },
+        { "tile": [ 52, 18 ], "kind": "heart_piece" },
+        { "tile": [ 52, 37 ], "kind": "snapdragon" }
       ]
     },
     {

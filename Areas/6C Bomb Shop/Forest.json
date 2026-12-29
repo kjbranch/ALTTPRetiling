@@ -445,7 +445,26 @@
         "tiles": [ [ 19, 13, 7, 101 ], [ 19, 10, 7, 101 ], [ 10, 18, 7, 101 ], [ 3, 3, 8, 105 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 83, "kind": "door", "tiles": [ [ 11, 15 ] ], "door": "wooden" } ]
+      "entrances": [ { "destination": 83, "kind": "door", "tiles": [ [ 11, 15 ] ], "door": "wooden" } ],
+      "secrets": [
+        { "tile": [ 2, 19 ], "kind": "random_pack" },
+        { "tile": [ 3, 18 ], "kind": "green_rupee" },
+        { "tile": [ 8, 17 ], "kind": "green_rupee" },
+        { "tile": [ 9, 18 ], "kind": "green_rupee" },
+        { "tile": [ 14, 17 ], "kind": "green_rupee" },
+        { "tile": [ 15, 18 ], "kind": "green_rupee" },
+        { "tile": [ 19, 4 ], "kind": "green_rupee" },
+        { "tile": [ 26, 21 ], "kind": "random_pack" },
+        { "tile": [ 27, 22 ], "kind": "random_pack" },
+        { "tile": [ 28, 23 ], "kind": "random_pack" }
+      ],
+      "sprites": [
+        { "tile": [ 9, 25 ], "kind": "ropa" },
+        { "tile": [ 20, 13 ], "kind": "moblin" },
+        { "tile": [ 20, 22 ], "kind": "hinox" },
+        { "tile": [ 21, 6 ], "kind": "snapdragon" },
+        { "tile": [ 21, 10 ], "kind": "moblin" }
+      ]
     }
   ]
 }

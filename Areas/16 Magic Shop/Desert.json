@@ -445,7 +445,9 @@
         "tiles": [ [ 96, 96, 96, 96 ], [ 97, 97, 99, 94 ], [ 93, 35, 64, 7 ], [ 130, 107, 127, 5 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 76, "kind": "door", "tiles": [ [ 12, 20 ] ], "door": "wooden" } ]
+      "entrances": [ { "destination": 76, "kind": "door", "tiles": [ [ 12, 20 ] ], "door": "wooden" } ],
+      "secrets": [ { "tile": [ 14, 15 ], "kind": "green_rupee" }, { "tile": [ 19, 16 ], "kind": "bee" }, { "tile": [ 20, 18 ], "kind": "random_pack" }, { "tile": [ 20, 19 ], "kind": "random_pack" } ],
+      "sprites": [ { "tile": [ 6, 24 ], "kind": "buzzblob" }, { "tile": [ 13, 10 ], "kind": "buzzblob" }, { "tile": [ 15, 21 ], "kind": "witch" } ]
     },
     {
       "name": "Normalized",

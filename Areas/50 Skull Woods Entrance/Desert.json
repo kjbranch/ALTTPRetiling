@@ -2,7 +2,7 @@
   "world": "dark",
   "other_world_area": "10 Lost Woods Entrance",
   "vanilla_map_id": 80,
-  "bg_color": [ 18, 17, 10 ],
+  "bg_color": [ 18, 15, 10 ],
   "bg_layering": "none",
   "bg_camera_follow_x": 1.0,
   "bg_camera_drift_x": 0.0,
@@ -444,7 +444,16 @@
         "palettes": [ [ 119, 119, 119, 119 ], [ 119, 119, 119, 119 ], [ 119, 119, 119, 119 ], [ 119, 119, 119, 119 ] ],
         "tiles": [ [ 13, 12, 13, 12 ], [ 13, 19, 20, 12 ], [ 13, 3, 4, 12 ], [ 13, 12, 13, 12 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "secrets": [
+        { "tile": [ 6, 8 ], "kind": "green_rupee" },
+        { "tile": [ 9, 15 ], "kind": "green_rupee" },
+        { "tile": [ 12, 15 ], "kind": "random_pack" },
+        { "tile": [ 15, 15 ], "kind": "random_pack" },
+        { "tile": [ 18, 15 ], "kind": "green_rupee" },
+        { "tile": [ 26, 20 ], "kind": "green_rupee" }
+      ],
+      "sprites": [ { "tile": [ 5, 12 ], "kind": "moblin" }, { "tile": [ 8, 24 ], "kind": "moblin" }, { "tile": [ 22, 11 ], "kind": "poe" }, { "tile": [ 25, 19 ], "kind": "cucco" } ]
     },
     {
       "name": "Normalized",

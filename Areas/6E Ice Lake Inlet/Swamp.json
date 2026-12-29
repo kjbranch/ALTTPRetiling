@@ -445,7 +445,15 @@
         "tiles": [ [ 13, 19, 22, 14 ], [ 20, 12, 12, 12 ], [ 97, 97, 97, 23 ], [ 34, 34, 32, 23 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 18, 4 ] ] } ]
+      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 18, 4 ] ] } ],
+      "sprites": [
+        { "tile": [ 8, 11 ], "kind": "blue_guard" },
+        { "tile": [ 12, 8 ], "kind": "blue_rupee" },
+        { "tile": [ 16, 9 ], "kind": "bee" },
+        { "tile": [ 16, 14 ], "kind": "blue_guard" },
+        { "tile": [ 20, 10 ], "kind": "apple" },
+        { "tile": [ 26, 24 ], "kind": "ropa" }
+      ]
     }
   ]
 }

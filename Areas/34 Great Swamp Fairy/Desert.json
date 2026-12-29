@@ -445,7 +445,24 @@
         "tiles": [ [ 45, 17, 228, 14 ], [ 38, 93, 77, 18 ], [ 65, 77, 93, 18 ], [ 8, 38, 38, 18 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 24, 6 ] ] } ]
+      "entrances": [ { "destination": 94, "kind": "door", "tiles": [ [ 24, 6 ] ] } ],
+      "secrets": [ { "tile": [ 6, 9 ], "kind": "random_pack" }, { "tile": [ 24, 7 ], "kind": "bombable_entrance" } ],
+      "sprites": [
+        { "tile": [ 8, 19 ], "kind": "raven" },
+        { "tile": [ 11, 13 ], "kind": "blue_archer" },
+        { "tile": [ 12, 24 ], "kind": "blue_archer" },
+        { "tile": [ 14, 19 ], "kind": "fairy" },
+        { "tile": [ 17, 18 ], "kind": "green_bush_guard" },
+        { "tile": [ 21, 17 ], "kind": "toppo" },
+        { "tile": [ 21, 23 ], "kind": "green_bush_guard" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 6, 19 ], "kind": "octorok" },
+        { "tile": [ 8, 19 ], "kind": "raven" },
+        { "tile": [ 12, 24 ], "kind": "octorok" },
+        { "tile": [ 17, 18 ], "kind": "blue_guard" },
+        { "tile": [ 23, 14 ], "kind": "rupee_pull" }
+      ]
     },
     {
       "name": "Normalized",

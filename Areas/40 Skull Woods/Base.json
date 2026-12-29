@@ -3456,6 +3456,40 @@
         { "destination": 119, "kind": "pit", "tiles": [ [ 39, 37 ], [ 39, 36 ] ] },
         { "destination": 120, "kind": "pit", "tiles": [ [ 49, 35 ], [ 49, 34 ] ] },
         { "destination": 121, "kind": "pit", "tiles": [ [ 30, 15 ], [ 30, 14 ] ] }
+      ],
+      "secrets": [
+        { "tile": [ 10, 50 ], "kind": "bee" },
+        { "tile": [ 28, 6 ], "kind": "random_pack" },
+        { "tile": [ 28, 58 ], "kind": "heart" },
+        { "tile": [ 30, 59 ], "kind": "bomb" },
+        { "tile": [ 47, 32 ], "kind": "random_pack" },
+        { "tile": [ 48, 33 ], "kind": "hole" },
+        { "tile": [ 49, 34 ], "kind": "green_rupee" },
+        { "tile": [ 53, 6 ], "kind": "green_rupee" },
+        { "tile": [ 56, 10 ], "kind": "bee" },
+        { "tile": [ 57, 11 ], "kind": "random_pack" }
+      ],
+      "sprites": [
+        { "tile": [ 10, 30 ], "kind": "ropa" },
+        { "tile": [ 10, 33 ], "kind": "ropa" },
+        { "tile": [ 11, 40 ], "kind": "pikit" },
+        { "tile": [ 14, 56 ], "kind": "ropa" },
+        { "tile": [ 17, 56 ], "kind": "ropa" },
+        { "tile": [ 18, 17 ], "kind": "ropa" },
+        { "tile": [ 26, 7 ], "kind": "ropa" },
+        { "tile": [ 26, 37 ], "kind": "ropa" },
+        { "tile": [ 26, 57 ], "kind": "ropa" },
+        { "tile": [ 30, 48 ], "kind": "ropa" },
+        { "tile": [ 35, 22 ], "kind": "ropa" },
+        { "tile": [ 40, 55 ], "kind": "pikit" },
+        { "tile": [ 41, 20 ], "kind": "ropa" },
+        { "tile": [ 45, 33 ], "kind": "ropa" },
+        { "tile": [ 47, 9 ], "kind": "ropa" },
+        { "tile": [ 49, 10 ], "kind": "snapdragon" },
+        { "tile": [ 50, 40 ], "kind": "ropa" },
+        { "tile": [ 51, 11 ], "kind": "ropa" },
+        { "tile": [ 55, 50 ], "kind": "ropa" },
+        { "tile": [ 57, 23 ], "kind": "pikit" }
       ]
     },
     {

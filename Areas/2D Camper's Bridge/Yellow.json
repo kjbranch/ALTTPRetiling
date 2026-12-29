@@ -447,6 +447,13 @@
       },
       "entrances": [
         { "destination": 385, "kind": "special", "tiles": [ [ 21, 17 ], [ 21, 18 ], [ 21, 19 ] ], "direction": "left" }
+      ],
+      "sprites": [ { "tile": [ 16, 16 ], "kind": "blue_archer" }, { "tile": [ 18, 22 ], "kind": "blue_guard" }, { "tile": [ 19, 11 ], "kind": "green_guard" } ],
+      "sprites_after_agahnim": [
+        { "tile": [ 15, 8 ], "kind": "four_way_octorok" },
+        { "tile": [ 18, 11 ], "kind": "blue_guard" },
+        { "tile": [ 18, 22 ], "kind": "charging_guard" },
+        { "tile": [ 28, 23 ], "kind": "zora" }
       ]
     },
     {

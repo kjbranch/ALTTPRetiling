@@ -445,7 +445,25 @@
         "tiles": [ [ 0, 15, 20, 19 ], [ 15, 20, 4, 3 ], [ 13, 19, 20, 19 ], [ 30, 29, 28, 124 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [ { "destination": 102, "kind": "door", "tiles": [ [ 15, 17 ] ], "door": "wooden" } ]
+      "entrances": [ { "destination": 102, "kind": "door", "tiles": [ [ 15, 17 ] ], "door": "wooden" } ],
+      "secrets": [
+        { "tile": [ 7, 27 ], "kind": "random_pack" },
+        { "tile": [ 11, 14 ], "kind": "bee" },
+        { "tile": [ 12, 23 ], "kind": "green_rupee" },
+        { "tile": [ 12, 26 ], "kind": "green_rupee" },
+        { "tile": [ 13, 24 ], "kind": "green_rupee" },
+        { "tile": [ 18, 21 ], "kind": "green_rupee" },
+        { "tile": [ 21, 18 ], "kind": "green_rupee" },
+        { "tile": [ 26, 20 ], "kind": "bomb" }
+      ],
+      "sprites": [
+        { "tile": [ 8, 16 ], "kind": "fairy" },
+        { "tile": [ 9, 16 ], "kind": "fairy" },
+        { "tile": [ 14, 23 ], "kind": "moblin" },
+        { "tile": [ 20, 22 ], "kind": "moblin" },
+        { "tile": [ 23, 14 ], "kind": "charging_guard" },
+        { "tile": [ 28, 21 ], "kind": "stal" }
+      ]
     },
     {
       "name": "Normalized",

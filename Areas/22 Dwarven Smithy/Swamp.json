@@ -449,7 +449,16 @@
         { "destination": 17, "kind": "door", "tiles": [ [ 16, 13 ] ], "exit_offset": [ 8, -8 ] },
         { "destination": 100, "kind": "door", "tiles": [ [ 13, 7 ] ], "door": "wooden" },
         { "destination": 126, "kind": "pit", "tiles": [ [ 18, 8 ], [ 18, 7 ] ] }
-      ]
+      ],
+      "secrets": [
+        { "tile": [ 7, 22 ], "kind": "green_rupee" },
+        { "tile": [ 8, 22 ], "kind": "green_rupee" },
+        { "tile": [ 11, 22 ], "kind": "green_rupee" },
+        { "tile": [ 11, 24 ], "kind": "random_pack" },
+        { "tile": [ 20, 8 ], "kind": "bomb" }
+      ],
+      "sprites": [ { "tile": [ 12, 4 ], "kind": "chimney_smoke" }, { "tile": [ 18, 20 ], "kind": "cucco" }, { "tile": [ 23, 18 ], "kind": "green_guard" } ],
+      "sprites_after_agahnim": [ { "tile": [ 12, 4 ], "kind": "chimney_smoke" }, { "tile": [ 12, 20 ], "kind": "cucco" }, { "tile": [ 18, 20 ], "kind": "cucco" } ]
     }
   ]
 }

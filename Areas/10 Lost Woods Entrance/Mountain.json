@@ -444,7 +444,16 @@
         "palettes": [ [ 123, 123, 123, 123 ], [ 123, 123, 123, 123 ], [ 123, 123, 123, 123 ], [ 123, 123, 123, 123 ] ],
         "tiles": [ [ 12, 13, 12, 13 ], [ 6, 4, 6, 4 ], [ 6, 4, 6, 4 ], [ 6, 4, 6, 4 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "secrets": [ { "tile": [ 20, 22 ], "kind": "random_pack" }, { "tile": [ 23, 22 ], "kind": "portal" } ],
+      "sprites": [ { "tile": [ 5, 12 ], "kind": "green_guard" }, { "tile": [ 7, 12 ], "kind": "apple" }, { "tile": [ 8, 24 ], "kind": "green_guard" }, { "tile": [ 23, 15 ], "kind": "large_magic" } ],
+      "sprites_after_agahnim": [
+        { "tile": [ 5, 12 ], "kind": "blue_guard" },
+        { "tile": [ 7, 12 ], "kind": "apple" },
+        { "tile": [ 7, 18 ], "kind": "blue_guard" },
+        { "tile": [ 8, 24 ], "kind": "blue_guard" },
+        { "tile": [ 23, 15 ], "kind": "large_magic" }
+      ]
     }
   ]
 }

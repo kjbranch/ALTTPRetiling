@@ -441,10 +441,23 @@
         }
       ],
       "map": {
-        "palettes": [ [ 113, 113, 113, 113 ], [ 113, 123, 113, 113 ], [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ] ],
-        "tiles": [ [ 17, 38, 38, 16 ], [ 8, 65, 38, 38 ], [ 17, 38, 38, 16 ], [ 8, 7, 8, 103 ] ],
+        "palettes": [ [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ] ],
+        "tiles": [ [ 17, 38, 38, 16 ], [ 8, 314, 315, 38 ], [ 17, 316, 317, 16 ], [ 8, 7, 8, 103 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
-      }
+      },
+      "secrets": [ { "tile": [ 4, 16 ], "kind": "random_pack" }, { "tile": [ 24, 10 ], "kind": "heart" }, { "tile": [ 25, 19 ], "kind": "heart" } ],
+      "sprites": [
+        { "tile": [ 7, 16 ], "kind": "green_guard" },
+        { "tile": [ 15, 16 ], "kind": "whirlpool" },
+        { "tile": [ 21, 14 ], "kind": "green_guard" },
+        { "tile": [ 21, 21 ], "kind": "green_guard" }
+      ],
+      "sprites_after_agahnim": [
+        { "tile": [ 15, 16 ], "kind": "whirlpool" },
+        { "tile": [ 20, 10 ], "kind": "fairy" },
+        { "tile": [ 21, 14 ], "kind": "blue_guard" },
+        { "tile": [ 21, 21 ], "kind": "green_guard" }
+      ]
     },
     {
       "name": "Normalized",
