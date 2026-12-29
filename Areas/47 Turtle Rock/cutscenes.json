@@ -15,7 +15,18 @@
         },
         {
           "action": "wait",
-          "frames": 16
+          "frames": 96,
+          "fast_frames": 24
+        },
+        {
+          "action": "play_sound",
+          "channel": 2,
+          "sound": 12
+        },
+        {
+          "action": "play_sound",
+          "channel": 3,
+          "sound": 7
         },
         {
           "action": "draw",
@@ -23,7 +34,18 @@
         },
         {
           "action": "wait",
-          "frames": 16
+          "frames": 96,
+          "fast_frames": 24
+        },
+        {
+          "action": "play_sound",
+          "channel": 2,
+          "sound": 12
+        },
+        {
+          "action": "play_sound",
+          "channel": 3,
+          "sound": 7
         },
         {
           "action": "draw",
@@ -31,7 +53,18 @@
         },
         {
           "action": "wait",
-          "frames": 16
+          "frames": 96,
+          "fast_frames": 24
+        },
+        {
+          "action": "play_sound",
+          "channel": 2,
+          "sound": 12
+        },
+        {
+          "action": "play_sound",
+          "channel": 3,
+          "sound": 7
         },
         {
           "action": "draw",
@@ -39,7 +72,18 @@
         },
         {
           "action": "wait",
-          "frames": 16
+          "frames": 96,
+          "fast_frames": 24
+        },
+        {
+          "action": "play_sound",
+          "channel": 2,
+          "sound": 12
+        },
+        {
+          "action": "play_sound",
+          "channel": 3,
+          "sound": 7
         },
         {
           "action": "draw",
@@ -47,20 +91,27 @@
         },
         {
           "action": "wait",
-          "frames": 16
+          "frames": 96,
+          "fast_frames": 24
+        },
+        {
+          "action": "play_sound",
+          "channel": 2,
+          "sound": 12
+        },
+        {
+          "action": "play_sound",
+          "channel": 3,
+          "sound": 7
         },
         {
           "action": "draw",
           "layer": "Cutscene open"
         },
         {
-          "action": "play_sound",
-          "channel": 3,
-          "sound": 2
-        },
-        {
           "action": "wait",
-          "frames": 16
+          "frames": 84,
+          "fast_frames": 21
         },
         {
           "action": "play_sound",
