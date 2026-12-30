@@ -3183,7 +3183,7 @@
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
-          [ null, null, null, null, null, null, 6, 5 ]
+          [ null, null, null, null, null, null, 30, 2 ]
         ],
         "flips": [
           [ null, null, null, null, null, null, null, null ],
@@ -3250,7 +3250,7 @@
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
-          [ null, null, null, null, null, null, null, 21 ]
+          [ null, null, null, null, null, null, null, 124 ]
         ],
         "flips": [
           [ null, null, null, null, null, null, null, null ],
