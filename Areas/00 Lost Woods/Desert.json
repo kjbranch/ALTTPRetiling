@@ -3174,7 +3174,7 @@
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
-          [ null, null, null, null, null, null, null, 24 ]
+          [ null, null, null, null, null, null, null, 127 ]
         ],
         "flips": [
           [ null, null, null, null, null, null, null, null ],
