@@ -442,12 +442,10 @@
       ],
       "map": {
         "palettes": [ [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ] ],
-        "tiles": [ [ 111, 38, 38, 16 ], [ 89, 117, 118, 84 ], [ 97, 119, 120, 99 ], [ 8, 38, 38, 7 ] ],
+        "tiles": [ [ 111, 38, 38, 16 ], [ 89, 117, 118, 84 ], [ 97, 119, 120, 99 ], [ 8, 38, 38, 335 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
-      "entrances": [
-        { "destination": 385, "kind": "special", "tiles": [ [ 21, 17 ], [ 21, 18 ], [ 21, 19 ] ], "direction": "left" }
-      ],
+      "entrances": [ { "destination": 385, "kind": "special", "tiles": [ [ 21, 17 ], [ 21, 18 ], [ 21, 19 ] ], "direction": "left" } ],
       "sprites": [ { "tile": [ 16, 16 ], "kind": "blue_archer" }, { "tile": [ 18, 22 ], "kind": "blue_guard" }, { "tile": [ 19, 11 ], "kind": "green_guard" } ],
       "sprites_after_agahnim": [
         { "tile": [ 15, 8 ], "kind": "four_way_octorok" },
@@ -1008,8 +1006,19 @@
       ],
       "map": {
         "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, 113, 113, 113 ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, 115, 107, 110 ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, 115, 107, 340 ] ],
         "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, 0, 0, 0 ] ]
+      }
+    },
+    {
+      "name": "South 3 and Blocked Water",
+      "condition": "s:s1 & e:s1 & !e:horizontal-land-water",
+      "background": "bg2",
+      "screens": [ ],
+      "map": {
+        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 113 ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 110 ] ],
+        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 0 ] ]
       }
     },
     {
@@ -1214,7 +1223,7 @@
       ],
       "map": {
         "palettes": [ [ 113, null, null, null ], [ 113, null, null, null ], [ 113, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ 17, null, null, null ], [ 89, null, null, null ], [ 94, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ 334, null, null, null ], [ 89, null, null, null ], [ 94, null, null, null ], [ null, null, null, null ] ],
         "flips": [ [ 0, null, null, null ], [ 0, null, null, null ], [ 0, null, null, null ], [ null, null, null, null ] ]
       }
     },
@@ -1299,7 +1308,12 @@
             [ null, null, null, null, null, null, null, null, null, null, 2, 3, 0, 0, null, null ]
           ]
         }
-      ]
+      ],
+      "map": {
+        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ 113, null, null, null ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ 339, null, null, null ] ],
+        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ 0, null, null, null ] ]
+      }
     }
   ]
 }

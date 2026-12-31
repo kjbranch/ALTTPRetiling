@@ -442,7 +442,7 @@
       ],
       "map": {
         "palettes": [ [ 119, 128, 128, 119 ], [ 119, 119, 119, 119 ], [ 119, 119, 119, 119 ], [ 119, 117, 117, 119 ] ],
-        "tiles": [ [ 102, 32, 32, 19 ], [ 103, 98, 96, 109 ], [ 106, 107, 105, 100 ], [ 4, 4, 4, 3 ] ],
+        "tiles": [ [ 102, 32, 32, 19 ], [ 103, 98, 96, 109 ], [ 106, 107, 105, 100 ], [ 4, 4, 4, 253 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
       "sprites": [
@@ -1006,8 +1006,19 @@
       ],
       "map": {
         "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, 119, 119, 119 ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, 28, 31, 2 ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, 28, 31, 256 ] ],
         "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, 0, 0, 0 ] ]
+      }
+    },
+    {
+      "name": "South 3 and Blocked Water",
+      "condition": "s:s1 & e:s1 & !e:horizontal-land-water",
+      "background": "bg2",
+      "screens": [ ],
+      "map": {
+        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 119 ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 2 ] ],
+        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 0 ] ]
       }
     },
     {
@@ -1211,9 +1222,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ 119, null, null, null ], [ 119, null, null, null ], [ 119, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ 20, null, null, null ], [ 103, null, null, null ], [ 99, null, null, null ], [ null, null, null, null ] ],
-        "flips": [ [ 0, null, null, null ], [ 0, null, null, null ], [ 0, null, null, null ], [ null, null, null, null ] ]
+        "palettes": [ [ 119, null, null, null ], [ 119, null, null, null ], [ 119, null, null, null ], [ 119, null, null, null ] ],
+        "tiles": [ [ 247, null, null, null ], [ 103, null, null, null ], [ 99, null, null, null ], [ 254, null, null, null ] ],
+        "flips": [ [ 0, null, null, null ], [ 0, null, null, null ], [ 0, null, null, null ], [ 0, null, null, null ] ]
       }
     },
     {
@@ -1297,7 +1308,12 @@
             [ null, null, null, null, null, null, null, null, null, null, 2, 3, 0, 0, null, null ]
           ]
         }
-      ]
+      ],
+      "map": {
+        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ 119, null, null, null ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ 257, null, null, null ] ],
+        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ 0, null, null, null ] ]
+      }
     }
   ]
 }
