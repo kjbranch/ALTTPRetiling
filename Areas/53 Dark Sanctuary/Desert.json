@@ -70,7 +70,7 @@
             [ 70, 71, 70, 71, 70, 71, 70, 71, 70, 71, 70, 71, 70, 71, 67, 66, 65, 454, 213, 253, 249, 137, 85, 66, 74, 75, 74, 75, 74, 75, 65, 454 ],
             [ 72, 73, 72, 73, 72, 73, 72, 73, 72, 73, 72, 73, 72, 73, 69, 68, 455, 213, 213, 213, 220, 137, 61, 68, 245, 246, 245, 246, 245, 246, 455, 213 ],
             [ 74, 75, 74, 75, 74, 75, 74, 75, 74, 75, 74, 75, 74, 75, 65, 454, 213, 213, 213, 213, 220, 137, 60, 225, 213, 213, 213, 213, 213, 213, 213, 213 ],
-            [ 97, 98, 97, 98, 97, 98, 97, 98, 97, 98, 97, 98, 97, 98, 455, 213, 213, 213, 213, 213, 262, 137, 61, 226, 213, 213, 213, 213, 213, 213, 213, 213 ],
+            [ 245, 246, 245, 246, 245, 246, 245, 246, 245, 246, 245, 246, 245, 246, 455, 213, 213, 213, 213, 213, 262, 137, 61, 226, 213, 213, 213, 213, 213, 213, 213, 213 ],
             [ 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 253, 261, 137, 60, 225, 213, 213, 213, 213, 100, 101, 101, 100 ],
             [ 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 253, 249, 53, 137, 61, 226, 213, 213, 213, 213, 102, 71, 71, 102 ],
             [ 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 220, 53, 53, 137, 60, 225, 213, 213, 213, 213, 102, 71, 71, 102 ],
@@ -1162,9 +1162,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 119 ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 104 ] ],
-        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 0 ] ]
+        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 119 ], [ null, null, null, 119 ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 246 ], [ null, null, null, 104 ] ],
+        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 0 ], [ null, null, null, 0 ] ]
       }
     },
     {
@@ -1358,9 +1358,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, 119, 119, 119 ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, 114, 4, 3 ] ],
-        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, 0, 0, 0 ] ]
+        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 119 ], [ null, 119, 119, 119 ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 19 ], [ null, 114, 4, 3 ] ],
+        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, 0 ], [ null, 0, 0, 0 ] ]
       }
     },
     {
