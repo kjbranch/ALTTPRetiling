@@ -1480,9 +1480,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ 113, null, null, null ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ 89, null, null, null ] ],
-        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ 0, null, null, null ] ]
+        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ 113, null, null, null ], [ 113, null, null, null ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ 334, null, null, null ], [ 89, null, null, null ] ],
+        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ 0, null, null, null ], [ 0, null, null, null ] ]
       }
     },
     {
@@ -1562,8 +1562,8 @@
       }
     },
     {
-      "name": "West 0 and South 3",
-      "condition": "w:c & s:s1 & !s:s2",
+      "name": "West 0 and South 3 or South 1",
+      "condition": "w:c & ((s:s1 & !s:s2) | s:w)",
       "background": "bg2",
       "screens": [
         {

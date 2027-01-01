@@ -1761,8 +1761,8 @@
         { "tile": [ 40, 6 ], "kind": "fake_master_sword" },
         { "tile": [ 41, 37 ], "kind": "bee" },
         { "tile": [ 41, 53 ], "kind": "thief" },
-        { "tile": [ 42, 16 ], "kind": "bush_hoarder" },
         { "tile": [ 42, 39 ], "kind": "rupee_pull" },
+        { "tile": [ 43, 16 ], "kind": "bush_hoarder" },
         { "tile": [ 45, 10 ], "kind": "raven" },
         { "tile": [ 49, 10 ], "kind": "buzzblob" },
         { "tile": [ 54, 45 ], "kind": "raven" },
@@ -1778,9 +1778,9 @@
         { "tile": [ 40, 6 ], "kind": "fake_master_sword" },
         { "tile": [ 40, 47 ], "kind": "bush_hoarder" },
         { "tile": [ 41, 37 ], "kind": "bee" },
-        { "tile": [ 42, 16 ], "kind": "bush_hoarder" },
         { "tile": [ 43, 8 ], "kind": "rupee_pull" },
         { "tile": [ 43, 10 ], "kind": "thief" },
+        { "tile": [ 43, 16 ], "kind": "bush_hoarder" },
         { "tile": [ 49, 10 ], "kind": "buzzblob" },
         { "tile": [ 51, 8 ], "kind": "blue_guard" }
       ]
