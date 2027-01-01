@@ -656,7 +656,7 @@
       ],
       "map": {
         "palettes": [ [ 113, 113, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ 17, 16, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
+        "tiles": [ [ 17, 322, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ],
         "flips": [ [ 0, 0, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ] ]
       }
     },
@@ -802,7 +802,7 @@
       ],
       "map": {
         "palettes": [ [ null, null, null, 113 ], [ null, null, null, 113 ], [ null, null, null, 113 ], [ null, null, null, null ] ],
-        "tiles": [ [ null, null, null, 14 ], [ null, null, null, 18 ], [ null, null, null, 16 ], [ null, null, null, null ] ],
+        "tiles": [ [ null, null, null, 14 ], [ null, null, null, 18 ], [ null, null, null, 333 ], [ null, null, null, null ] ],
         "flips": [ [ null, null, null, 0 ], [ null, null, null, 0 ], [ null, null, null, 0 ], [ null, null, null, null ] ]
       }
     },
@@ -1480,9 +1480,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ 113, null, null, null ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ 89, null, null, null ] ],
-        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, null, null, null ], [ 0, null, null, null ] ]
+        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ 113, null, null, null ], [ 113, null, null, null ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ 334, null, null, null ], [ 89, null, null, null ] ],
+        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ 0, null, null, null ], [ 0, null, null, null ] ]
       }
     },
     {
@@ -1562,8 +1562,8 @@
       }
     },
     {
-      "name": "West 0 and South 3",
-      "condition": "w:c & s:s1 & !s:s2",
+      "name": "West 0 and South 3 or South 1",
+      "condition": "w:c & ((s:s1 & !s:s2) | s:w)",
       "background": "bg2",
       "screens": [
         {

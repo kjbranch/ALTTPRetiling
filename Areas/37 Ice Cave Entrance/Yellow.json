@@ -442,7 +442,7 @@
       ],
       "map": {
         "palettes": [ [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ], [ 113, 113, 113, 113 ] ],
-        "tiles": [ [ 15, 63, 45, 14 ], [ 136, 147, 104, 18 ], [ 47, 151, 152, 18 ], [ 6, 92, 111, 18 ] ],
+        "tiles": [ [ 15, 63, 45, 14 ], [ 136, 147, 104, 18 ], [ 47, 211, 212, 18 ], [ 6, 346, 348, 18 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
       "entrances": [
@@ -1204,12 +1204,7 @@
             ]
           ]
         }
-      ],
-      "map": {
-        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ null, 113, 113, null ], [ 113, 113, 113, null ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ null, 151, 152, null ], [ 6, 92, 111, null ] ],
-        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ null, 0, 0, null ], [ 0, 0, 0, null ] ]
-      }
+      ]
     },
     {
       "name": "North 4",

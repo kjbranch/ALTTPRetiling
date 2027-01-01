@@ -442,7 +442,7 @@
       ],
       "map": {
         "palettes": [ [ 119, 117, 119, 119 ], [ 119, 119, 119, 119 ], [ 119, 117, 115, 119 ], [ 119, 119, 119, 119 ] ],
-        "tiles": [ [ 134, 25, 22, 135 ], [ 134, 88, 22, 135 ], [ 107, 4, 8, 101 ], [ 125, 31, 31, 124 ] ],
+        "tiles": [ [ 134, 25, 22, 135 ], [ 134, 88, 22, 135 ], [ 107, 4, 8, 101 ], [ 125, 31, 31, 256 ] ],
         "flips": [ [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ], [ 0, 0, 0, 0 ] ]
       },
       "entrances": [ { "destination": 131, "kind": "door", "tiles": [ [ 16, 26 ] ] } ],
@@ -581,7 +581,7 @@
       ],
       "map": {
         "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ 119, null, null, 119 ], [ null, null, null, 119 ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ 20, null, null, 3 ], [ null, null, null, 2 ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ 20, null, null, 253 ], [ null, null, null, 2 ] ],
         "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ 0, null, null, 0 ], [ null, null, null, 0 ] ]
       }
     },
@@ -897,9 +897,9 @@
         }
       ],
       "map": {
-        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ 119, null, null, null ], [ null, null, null, null ] ],
-        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ 102, null, null, null ], [ null, null, null, null ] ],
-        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ 0, null, null, null ], [ null, null, null, null ] ]
+        "palettes": [ [ null, null, null, null ], [ null, null, null, null ], [ 119, null, null, null ], [ 119, null, null, null ] ],
+        "tiles": [ [ null, null, null, null ], [ null, null, null, null ], [ 102, null, null, null ], [ 257, null, null, null ] ],
+        "flips": [ [ null, null, null, null ], [ null, null, null, null ], [ 0, null, null, null ], [ 0, null, null, null ] ]
       }
     }
   ]

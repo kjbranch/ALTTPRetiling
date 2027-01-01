@@ -1726,7 +1726,7 @@
         "tiles": [
           [ 7, 24, 18, 18, 24, 48, 49, 24 ],
           [ 80, 45, 17, 18, 38, 52, 53, 7 ],
-          [ 65, 24, 231, 280, 284, 284, 284, 224 ],
+          [ 329, 24, 231, 280, 284, 284, 284, 224 ],
           [ 240, 32, 63, 63, 283, 283, 283, 224 ],
           [ 260, 261, 45, 45, 63, 45, 45, 224 ],
           [ 260, 229, 85, 38, 15, 38, 38, 18 ],
@@ -2230,7 +2230,7 @@
           [ null, null, null, null, null, null, null, null ]
         ],
         "tiles": [
-          [ 17, 6, null, null, null, null, null, null ],
+          [ 17, 326, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
@@ -3346,8 +3346,8 @@
           [ null, null, null, null, null, null, null, null ]
         ],
         "tiles": [
-          [ 17, null, null, null, null, null, null, null ],
-          [ 8, 15, null, null, null, null, null, null ],
+          [ 331, null, null, null, null, null, null, null ],
+          [ 330, 45, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
           [ null, null, null, null, null, null, null, null ],
@@ -3412,7 +3412,39 @@
             [ null, null, null, null, null, null, 1, 1, 0, 0, null, null, null, null ]
           ]
         }
-      ]
+      ],
+      "map": {
+        "palettes": [
+          [ 113, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ]
+        ],
+        "tiles": [
+          [ 17, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ]
+        ],
+        "flips": [
+          [ 0, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ],
+          [ null, null, null, null, null, null, null, null ]
+        ]
+      }
     },
     {
       "name": "East 2 4 to 0 and South 2 3",
